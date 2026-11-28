@@ -1,0 +1,11 @@
+{
+ "file": "head-organs.bin",
+ "vertexCount": 5808,
+ "indexCount": 30960,
+ "offsets": {
+  "position": 0,
+  "normal": 69696,
+  "color": 139392,
+  "index": 156816
+ }
+}

@@ -1,0 +1,69 @@
+运动解剖 · 教学工具 —— 授权说明
+================================================================
+
+本仓库包含两类内容，授权不同，请分别遵守。
+
+一、源代码
+----------------------------------------------------------------
+范围：*.js、*.mjs、*.html、*.css、package.json 等程序文件。
+
+    MIT License
+
+    Copyright (c) 2026
+
+    Permission is hereby granted, free of charge, to any person obtaining a copy
+    of this software and associated documentation files (the "Software"), to deal
+    in the Software without restriction, including without limitation the rights
+    to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+    copies of the Software, and to permit persons to whom the Software is
+    furnished to do so, subject to the following conditions:
+
+    The above copyright notice and this permission notice shall be included in
+    all copies or substantial portions of the Software.
+
+    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+    IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+    FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+    AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+    LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+    OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+    THE SOFTWARE.
+
+
+二、三维数据与知识库
+----------------------------------------------------------------
+范围：product/data/ 下的 atlas.json、anatomy.bin、skin.bin、skin-shell.bin、
+      skeleton.json、muscles.json、actions.json 等数据文件。
+
+这些文件是以下开放数据集的整理产物：
+
+  · BodyParts3D 4.0（日本 DBCLS，https://lifesciencedb.jp/bp3d/）
+    授权：CC BY-SA 2.1 Japan
+  · Z-Anatomy（https://www.z-anatomy.com/）
+    授权：CC BY-SA 4.0
+
+依 CC BY-SA 的「相同方式共享」条款，本目录下的数据文件以
+**CC BY-SA 4.0** 分发。您可以复制、修改、再分发，但必须：
+
+  1. 保留上述署名与数据集名称；
+  2. 以相同协议（CC BY-SA 4.0）分发衍生作品；
+  3. 不附加额外限制。
+
+CC BY-SA 4.0 全文：https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+
+三、第三方运行时
+----------------------------------------------------------------
+  · three.js —— MIT，https://threejs.org/
+  · MediaPipe Pose —— Apache License 2.0，
+    https://developers.google.com/mediapipe
+  · Electron —— MIT，https://www.electronjs.org/
+
+这些依赖以各自原有协议分发，详见 node_modules 内各包的 LICENSE。
+
+
+四、免责声明
+----------------------------------------------------------------
+本软件用于解剖学教学演示，不构成医疗器械，不用于疾病诊断、康复评估、
+运动处方或任何临床决策。实景模式输出的是基于关节角度与力矩方向的推断，
+不是肌电测量结果。

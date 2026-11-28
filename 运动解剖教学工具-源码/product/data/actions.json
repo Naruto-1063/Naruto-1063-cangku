@@ -1,0 +1,1682 @@
+{
+  "schema": "action-rules/0.1",
+  "note": "规则 DSL：识别 → 相位 → 角色 → 代偿。role 只给分级（原动/协同/拮抗/固定），不给激活百分比。 priority 用于条件数相同时的优先级（高抬腿是深蹲的子集，必须显式压过）。",
+  "joints": {
+    "knee_flexion": "膝屈角（髋-膝-踝 夹角，伸直达 180°）",
+    "hip_flexion": "髋屈角（肩-髋-膝 夹角）",
+    "trunk_inclination": "躯干前倾角（相对竖直，前倾为正）",
+    "elbow_flexion": "肘屈角（肩-肘-腕）",
+    "shoulder_flexion": "肩屈角（髋-肩-肘 内角，手臂下垂≈0，前平举≈90，过头≈180）",
+    "ankle_dorsiflexion": "踝角（膝-踝-足尖内角），标定后自然站立≈0；**变大=绷脚(跖屈)，变小=勾脚(背屈)**，别被名字骗了",
+    "shoulder_abduction": "肩外展角（上臂相对竖直向下，0=贴身 90=侧平举 180=过头）",
+    "knee_valgus": "膝外翻偏离角（冠状面，正值为膝向内）"
+  },
+  "calibration": "ext 关节（膝/髋/肘/肩）标定后自然站立≈180°；dev 关节（躯干/踝）标定后自然站立≈0°。下面所有阈值都按这个语义写。",
+  "actions": [
+    {
+      "id": "squat",
+      "zh": "深蹲",
+      "en": "Squat",
+      "detect": [
+        {
+          "joint": "knee_flexion",
+          "op": "<=",
+          "value": 140
+        },
+        {
+          "joint": "trunk_inclination",
+          "op": "<",
+          "value": 55
+        },
+        {
+          "joint": "hip_flexion",
+          "op": "<=",
+          "value": 152
+        }
+      ],
+      "phaseDriver": "knee_flexion",
+      "phases": [
+        {
+          "id": "eccentric",
+          "zh": "离心（下蹲）",
+          "when": "velocity < -6"
+        },
+        {
+          "id": "concentric",
+          "zh": "向心（起身）",
+          "when": "velocity > 6"
+        },
+        {
+          "id": "isometric",
+          "zh": "等长（底部）",
+          "when": "abs(velocity) <= 6"
+        }
+      ],
+      "roles": {
+        "eccentric": {
+          "prime": [
+            "muscle.rectus_femoris",
+            "muscle.vastus_lateralis",
+            "muscle.vastus_medialis",
+            "muscle.vastus_intermedius",
+            "muscle.gluteus_maximus"
+          ],
+          "synergist": [
+            "muscle.hamstrings.biceps_femoris",
+            "muscle.hamstrings.semitendinosus",
+            "muscle.hamstrings.semimembranosus",
+            "muscle.adductor_magnus"
+          ],
+          "antagonist": [
+            "muscle.iliopsoas",
+            "muscle.gastrocnemius"
+          ],
+          "fixator": [
+            "muscle.erector_spinae",
+            "muscle.multifidus",
+            "muscle.transversus_abdominis",
+            "muscle.gluteus_medius"
+          ]
+        },
+        "concentric": {
+          "prime": [
+            "muscle.rectus_femoris",
+            "muscle.vastus_lateralis",
+            "muscle.vastus_medialis",
+            "muscle.vastus_intermedius",
+            "muscle.gluteus_maximus"
+          ],
+          "synergist": [
+            "muscle.hamstrings.biceps_femoris",
+            "muscle.hamstrings.semitendinosus",
+            "muscle.adductor_magnus"
+          ],
+          "antagonist": [
+            "muscle.iliopsoas",
+            "muscle.rectus_abdominis"
+          ],
+          "fixator": [
+            "muscle.erector_spinae",
+            "muscle.multifidus",
+            "muscle.transversus_abdominis",
+            "muscle.gluteus_medius"
+          ]
+        },
+        "isometric": {
+          "prime": [
+            "muscle.rectus_femoris",
+            "muscle.vastus_lateralis",
+            "muscle.vastus_medialis",
+            "muscle.gluteus_maximus"
+          ],
+          "synergist": [
+            "muscle.hamstrings.biceps_femoris",
+            "muscle.adductor_magnus"
+          ],
+          "antagonist": [
+            "muscle.iliopsoas"
+          ],
+          "fixator": [
+            "muscle.erector_spinae",
+            "muscle.multifidus",
+            "muscle.transversus_abdominis",
+            "muscle.gluteus_medius"
+          ]
+        }
+      },
+      "compensations": [
+        {
+          "id": "knee_valgus",
+          "zh": "膝内扣",
+          "joint": "knee_valgus",
+          "op": ">",
+          "value": 9,
+          "text": "膝向内偏移，臀中肌离心控制不足，内收肌群过度参与。",
+          "related": [
+            "muscle.gluteus_medius",
+            "muscle.adductor_magnus"
+          ]
+        },
+        {
+          "id": "heel_rise",
+          "zh": "脚跟离地",
+          "joint": "ankle_dorsiflexion",
+          "op": "<",
+          "value": 12,
+          "text": "踝背屈不足，重心前移由小腿三头肌代偿。",
+          "related": [
+            "muscle.gastrocnemius",
+            "muscle.soleus",
+            "muscle.tibialis_anterior"
+          ]
+        },
+        {
+          "id": "trunk_excess",
+          "zh": "躯干过度前倾",
+          "joint": "trunk_inclination",
+          "op": ">",
+          "value": 42,
+          "text": "躯干前倾过多，竖脊肌负荷上升，常见于踝背屈受限或核心控制不足。",
+          "related": [
+            "muscle.erector_spinae",
+            "muscle.multifidus"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hip_hinge",
+      "zh": "髋铰链（硬拉）",
+      "en": "Hip Hinge / Deadlift",
+      "detect": [
+        {
+          "joint": "hip_flexion",
+          "op": "<=",
+          "value": 135
+        },
+        {
+          "joint": "knee_flexion",
+          "op": ">",
+          "value": 140
+        },
+        {
+          "joint": "trunk_inclination",
+          "op": ">=",
+          "value": 18
+        },
+        {
+          "joint": "elbow_flexion",
+          "op": ">",
+          "value": 155
+        }
+      ],
+      "phaseDriver": "hip_flexion",
+      "phases": [
+        {
+          "id": "eccentric",
+          "zh": "离心（下放）",
+          "when": "velocity < -6"
+        },
+        {
+          "id": "concentric",
+          "zh": "向心（起身）",
+          "when": "velocity > 6"
+        },
+        {
+          "id": "isometric",
+          "zh": "等长",
+          "when": "abs(velocity) <= 6"
+        }
+      ],
+      "roles": {
+        "eccentric": {
+          "prime": [
+            "muscle.gluteus_maximus",
+            "muscle.hamstrings.biceps_femoris",
+            "muscle.hamstrings.semitendinosus",
+            "muscle.hamstrings.semimembranosus"
+          ],
+          "synergist": [
+            "muscle.adductor_magnus",
+            "muscle.vastus_lateralis"
+          ],
+          "antagonist": [
+            "muscle.iliopsoas",
+            "muscle.rectus_femoris"
+          ],
+          "fixator": [
+            "muscle.erector_spinae",
+            "muscle.multifidus",
+            "muscle.latissimus_dorsi",
+            "muscle.transversus_abdominis"
+          ]
+        },
+        "concentric": {
+          "prime": [
+            "muscle.gluteus_maximus",
+            "muscle.hamstrings.biceps_femoris",
+            "muscle.hamstrings.semitendinosus",
+            "muscle.hamstrings.semimembranosus"
+          ],
+          "synergist": [
+            "muscle.adductor_magnus",
+            "muscle.vastus_lateralis"
+          ],
+          "antagonist": [
+            "muscle.iliopsoas",
+            "muscle.rectus_abdominis"
+          ],
+          "fixator": [
+            "muscle.erector_spinae",
+            "muscle.multifidus",
+            "muscle.latissimus_dorsi"
+          ]
+        },
+        "isometric": {
+          "prime": [
+            "muscle.gluteus_maximus",
+            "muscle.hamstrings.biceps_femoris"
+          ],
+          "synergist": [
+            "muscle.adductor_magnus"
+          ],
+          "antagonist": [
+            "muscle.iliopsoas"
+          ],
+          "fixator": [
+            "muscle.erector_spinae",
+            "muscle.multifidus"
+          ]
+        }
+      },
+      "compensations": [
+        {
+          "id": "lumbar_extension",
+          "zh": "腰椎过伸",
+          "joint": "trunk_inclination",
+          "op": "<",
+          "value": 6,
+          "text": "起身时腰部先于髋部伸展，竖脊肌代偿，应提示「先伸髋再站直」。",
+          "related": [
+            "muscle.erector_spinae",
+            "muscle.gluteus_maximus"
+          ]
+        },
+        {
+          "id": "knee_dominant",
+          "zh": "膝主导化",
+          "joint": "knee_flexion",
+          "op": "<",
+          "value": 140,
+          "text": "屈膝过多，动作从髋铰链退化为深蹲，股四头肌抢功。",
+          "related": [
+            "muscle.rectus_femoris"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "plank",
+      "zh": "平板支撑",
+      "en": "Plank",
+      "detect": [
+        {
+          "joint": "trunk_inclination",
+          "op": ">=",
+          "value": 62
+        },
+        {
+          "joint": "elbow_flexion",
+          "op": "<=",
+          "value": 110
+        },
+        {
+          "joint": "hip_flexion",
+          "op": ">=",
+          "value": 150
+        }
+      ],
+      "motion": "static",
+      "phaseDriver": null,
+      "phases": [
+        {
+          "id": "isometric",
+          "zh": "等长（保持）",
+          "when": "true"
+        }
+      ],
+      "roles": {
+        "isometric": {
+          "prime": [
+            "muscle.rectus_abdominis",
+            "muscle.transversus_abdominis",
+            "muscle.external_oblique",
+            "muscle.internal_oblique"
+          ],
+          "synergist": [
+            "muscle.gluteus_medius",
+            "muscle.serratus_anterior"
+          ],
+          "antagonist": [
+            "muscle.erector_spinae"
+          ],
+          "fixator": [
+            "muscle.multifidus",
+            "muscle.diaphragm",
+            "muscle.gluteus_maximus"
+          ]
+        }
+      },
+      "compensations": [
+        {
+          "id": "sagging",
+          "zh": "塌腰",
+          "joint": "hip_flexion",
+          "op": "<",
+          "value": 160,
+          "text": "髋部下沉、腰椎过伸，腹横肌与腹直肌等长控制不足。",
+          "related": [
+            "muscle.transversus_abdominis",
+            "muscle.rectus_abdominis"
+          ]
+        },
+        {
+          "id": "hip_pike",
+          "zh": "撅臀",
+          "joint": "hip_flexion",
+          "op": ">",
+          "value": 178,
+          "text": "髋屈过度抬高，负荷从腹部转移到肩部，多因髋屈肌紧张。",
+          "related": [
+            "muscle.iliopsoas"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pushup",
+      "zh": "俯卧撑",
+      "en": "Push-up",
+      "detect": [
+        {
+          "joint": "trunk_inclination",
+          "op": ">=",
+          "value": 60
+        },
+        {
+          "joint": "elbow_flexion",
+          "op": ">",
+          "value": 60
+        },
+        {
+          "joint": "shoulder_flexion",
+          "op": "<=",
+          "value": 95
+        }
+      ],
+      "motion": "dynamic",
+      "phaseDriver": "elbow_flexion",
+      "phases": [
+        {
+          "id": "eccentric",
+          "zh": "离心（下降）",
+          "when": "velocity < -8"
+        },
+        {
+          "id": "concentric",
+          "zh": "向心（推起）",
+          "when": "velocity > 8"
+        },
+        {
+          "id": "isometric",
+          "zh": "等长（底部）",
+          "when": "abs(velocity) <= 8"
+        }
+      ],
+      "roles": {
+        "eccentric": {
+          "prime": [
+            "muscle.pectoralis_major",
+            "muscle.triceps_brachii",
+            "muscle.deltoid"
+          ],
+          "synergist": [
+            "muscle.serratus_anterior",
+            "muscle.biceps_brachii"
+          ],
+          "antagonist": [
+            "muscle.latissimus_dorsi",
+            "muscle.infraspinatus",
+            "muscle.teres_major"
+          ],
+          "fixator": [
+            "muscle.rectus_abdominis",
+            "muscle.transversus_abdominis",
+            "muscle.gluteus_maximus",
+            "muscle.trapezius"
+          ]
+        },
+        "concentric": {
+          "prime": [
+            "muscle.pectoralis_major",
+            "muscle.triceps_brachii",
+            "muscle.deltoid"
+          ],
+          "synergist": [
+            "muscle.serratus_anterior"
+          ],
+          "antagonist": [
+            "muscle.latissimus_dorsi",
+            "muscle.infraspinatus"
+          ],
+          "fixator": [
+            "muscle.rectus_abdominis",
+            "muscle.transversus_abdominis",
+            "muscle.gluteus_maximus"
+          ]
+        },
+        "isometric": {
+          "prime": [
+            "muscle.pectoralis_major",
+            "muscle.triceps_brachii"
+          ],
+          "synergist": [
+            "muscle.serratus_anterior"
+          ],
+          "antagonist": [
+            "muscle.latissimus_dorsi"
+          ],
+          "fixator": [
+            "muscle.rectus_abdominis",
+            "muscle.transversus_abdominis"
+          ]
+        }
+      },
+      "compensations": [
+        {
+          "id": "elbow_flare",
+          "zh": "肘部过度外展",
+          "joint": "shoulder_abduction",
+          "op": ">",
+          "value": 70,
+          "text": "肘与躯干夹角接近 90°，肩关节前侧压力显著上升。",
+          "related": [
+            "muscle.pectoralis_major",
+            "muscle.subscapularis"
+          ]
+        },
+        {
+          "id": "sagging",
+          "zh": "塌腰",
+          "joint": "hip_flexion",
+          "op": "<",
+          "value": 158,
+          "text": "核心未收紧，腰椎过伸。",
+          "related": [
+            "muscle.transversus_abdominis"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "overhead_press",
+      "zh": "过头推举",
+      "en": "Overhead Press",
+      "detect": [
+        {
+          "joint": "shoulder_flexion",
+          "op": ">=",
+          "value": 120
+        },
+        {
+          "joint": "trunk_inclination",
+          "op": "<",
+          "value": 22
+        }
+      ],
+      "phaseDriver": "elbow_flexion",
+      "phases": [
+        {
+          "id": "concentric",
+          "zh": "向心（推起）",
+          "when": "velocity > 8"
+        },
+        {
+          "id": "eccentric",
+          "zh": "离心（下放）",
+          "when": "velocity < -8"
+        },
+        {
+          "id": "isometric",
+          "zh": "等长（顶点）",
+          "when": "abs(velocity) <= 8"
+        }
+      ],
+      "roles": {
+        "concentric": {
+          "prime": [
+            "muscle.deltoid",
+            "muscle.triceps_brachii"
+          ],
+          "synergist": [
+            "muscle.trapezius",
+            "muscle.serratus_anterior"
+          ],
+          "antagonist": [
+            "muscle.latissimus_dorsi",
+            "muscle.pectoralis_major"
+          ],
+          "fixator": [
+            "muscle.rectus_abdominis",
+            "muscle.transversus_abdominis",
+            "muscle.gluteus_maximus",
+            "muscle.erector_spinae"
+          ]
+        },
+        "eccentric": {
+          "prime": [
+            "muscle.deltoid",
+            "muscle.triceps_brachii"
+          ],
+          "synergist": [
+            "muscle.trapezius",
+            "muscle.serratus_anterior"
+          ],
+          "antagonist": [
+            "muscle.latissimus_dorsi"
+          ],
+          "fixator": [
+            "muscle.rectus_abdominis",
+            "muscle.transversus_abdominis",
+            "muscle.erector_spinae"
+          ]
+        },
+        "isometric": {
+          "prime": [
+            "muscle.deltoid",
+            "muscle.triceps_brachii"
+          ],
+          "synergist": [
+            "muscle.serratus_anterior",
+            "muscle.trapezius"
+          ],
+          "antagonist": [
+            "muscle.latissimus_dorsi"
+          ],
+          "fixator": [
+            "muscle.transversus_abdominis",
+            "muscle.erector_spinae"
+          ]
+        }
+      },
+      "compensations": [
+        {
+          "id": "lumbar_extension",
+          "zh": "腰椎过伸代偿",
+          "joint": "trunk_inclination",
+          "op": "<",
+          "value": -8,
+          "text": "躯干后仰把推举变成「斜上推」，竖脊肌代偿，核心失控。",
+          "related": [
+            "muscle.erector_spinae",
+            "muscle.transversus_abdominis"
+          ]
+        },
+        {
+          "id": "shoulder_shrug",
+          "zh": "耸肩",
+          "joint": "neck_shoulder_gap",
+          "op": "<",
+          "value": 30,
+          "text": "上斜方肌主导，肩胛上回旋不足，提示前锯肌参与不够。",
+          "related": [
+            "muscle.trapezius",
+            "muscle.serratus_anterior"
+          ]
+        }
+      ],
+      "priority": 1
+    },
+    {
+      "id": "row",
+      "zh": "划船",
+      "en": "Row",
+      "detect": [
+        {
+          "joint": "trunk_inclination",
+          "op": ">=",
+          "value": 25
+        },
+        {
+          "joint": "trunk_inclination",
+          "op": "<=",
+          "value": 72
+        },
+        {
+          "joint": "elbow_flexion",
+          "op": "<=",
+          "value": 150
+        }
+      ],
+      "phaseDriver": "elbow_flexion",
+      "phases": [
+        {
+          "id": "concentric",
+          "zh": "向心（拉）",
+          "when": "velocity < -10"
+        },
+        {
+          "id": "eccentric",
+          "zh": "离心（放）",
+          "when": "velocity > 10"
+        },
+        {
+          "id": "isometric",
+          "zh": "等长",
+          "when": "abs(velocity) <= 10"
+        }
+      ],
+      "roles": {
+        "concentric": {
+          "prime": [
+            "muscle.latissimus_dorsi",
+            "muscle.teres_major",
+            "muscle.rhomboid",
+            "muscle.biceps_brachii"
+          ],
+          "synergist": [
+            "muscle.trapezius",
+            "muscle.deltoid",
+            "muscle.brachialis"
+          ],
+          "antagonist": [
+            "muscle.pectoralis_major",
+            "muscle.serratus_anterior",
+            "muscle.triceps_brachii"
+          ],
+          "fixator": [
+            "muscle.erector_spinae",
+            "muscle.multifidus",
+            "muscle.hamstrings.biceps_femoris"
+          ]
+        },
+        "eccentric": {
+          "prime": [
+            "muscle.latissimus_dorsi",
+            "muscle.rhomboid",
+            "muscle.biceps_brachii"
+          ],
+          "synergist": [
+            "muscle.trapezius",
+            "muscle.teres_major"
+          ],
+          "antagonist": [
+            "muscle.pectoralis_major",
+            "muscle.serratus_anterior"
+          ],
+          "fixator": [
+            "muscle.erector_spinae",
+            "muscle.multifidus"
+          ]
+        },
+        "isometric": {
+          "prime": [
+            "muscle.latissimus_dorsi",
+            "muscle.rhomboid"
+          ],
+          "synergist": [
+            "muscle.biceps_brachii",
+            "muscle.trapezius"
+          ],
+          "antagonist": [
+            "muscle.pectoralis_major"
+          ],
+          "fixator": [
+            "muscle.erector_spinae"
+          ]
+        }
+      },
+      "compensations": [
+        {
+          "id": "shrug",
+          "zh": "耸肩代偿",
+          "joint": "neck_shoulder_gap",
+          "op": "<",
+          "value": 30,
+          "text": "上斜方肌与肩胛提肌主导，背阔肌与菱形肌参与不足。",
+          "related": [
+            "muscle.trapezius",
+            "muscle.rhomboid"
+          ]
+        },
+        {
+          "id": "round_back",
+          "zh": "圆背",
+          "joint": "trunk_inclination",
+          "op": ">",
+          "value": 60,
+          "text": "胸椎屈曲，竖脊肌等长控制不足。",
+          "related": [
+            "muscle.erector_spinae",
+            "muscle.multifidus"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lunge",
+      "zh": "弓步蹲",
+      "en": "Lunge",
+      "detect": [
+        {
+          "joint": "knee_flexion",
+          "op": "<=",
+          "value": 118
+        },
+        {
+          "joint": "hip_flexion",
+          "op": "<=",
+          "value": 142
+        },
+        {
+          "joint": "trunk_inclination",
+          "op": "<",
+          "value": 26
+        },
+        {
+          "joint": "ankle_dorsiflexion",
+          "op": "<=",
+          "value": -12
+        }
+      ],
+      "phaseDriver": "knee_flexion",
+      "phases": [
+        {
+          "id": "eccentric",
+          "zh": "离心（下沉）",
+          "when": "velocity < -6"
+        },
+        {
+          "id": "concentric",
+          "zh": "向心（蹬起）",
+          "when": "velocity > 6"
+        },
+        {
+          "id": "isometric",
+          "zh": "等长（最低点）",
+          "when": "abs(velocity) <= 6"
+        }
+      ],
+      "roles": {
+        "eccentric": {
+          "prime": [
+            "muscle.gluteus_maximus",
+            "muscle.vastus_lateralis",
+            "muscle.vastus_medialis",
+            "muscle.rectus_femoris"
+          ],
+          "synergist": [
+            "muscle.hamstrings.biceps_femoris",
+            "muscle.hamstrings.semitendinosus",
+            "muscle.adductor_magnus"
+          ],
+          "antagonist": [
+            "muscle.iliopsoas",
+            "muscle.gastrocnemius"
+          ],
+          "fixator": [
+            "muscle.gluteus_medius",
+            "muscle.transversus_abdominis",
+            "muscle.erector_spinae"
+          ]
+        },
+        "concentric": {
+          "prime": [
+            "muscle.gluteus_maximus",
+            "muscle.vastus_lateralis",
+            "muscle.vastus_medialis",
+            "muscle.rectus_femoris"
+          ],
+          "synergist": [
+            "muscle.hamstrings.biceps_femoris",
+            "muscle.adductor_magnus"
+          ],
+          "antagonist": [
+            "muscle.iliopsoas"
+          ],
+          "fixator": [
+            "muscle.gluteus_medius",
+            "muscle.transversus_abdominis",
+            "muscle.erector_spinae"
+          ]
+        },
+        "isometric": {
+          "prime": [
+            "muscle.gluteus_maximus",
+            "muscle.vastus_lateralis",
+            "muscle.vastus_medialis"
+          ],
+          "synergist": [
+            "muscle.hamstrings.biceps_femoris",
+            "muscle.adductor_magnus"
+          ],
+          "antagonist": [
+            "muscle.iliopsoas"
+          ],
+          "fixator": [
+            "muscle.gluteus_medius",
+            "muscle.transversus_abdominis"
+          ]
+        }
+      },
+      "compensations": [
+        {
+          "id": "knee_valgus",
+          "zh": "前膝内扣",
+          "joint": "knee_valgus",
+          "op": ">",
+          "value": 12,
+          "text": "前膝向中线塌，臀中肌控制不足，膝关节内侧压力升高。",
+          "related": [
+            "muscle.gluteus_medius",
+            "muscle.gluteus_maximus"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lateral_raise",
+      "zh": "侧平举",
+      "en": "Lateral Raise",
+      "detect": [
+        {
+          "joint": "shoulder_abduction",
+          "op": ">=",
+          "value": 80
+        },
+        {
+          "joint": "shoulder_abduction",
+          "op": "<=",
+          "value": 110
+        },
+        {
+          "joint": "elbow_flexion",
+          "op": ">=",
+          "value": 145
+        },
+        {
+          "joint": "trunk_inclination",
+          "op": "<",
+          "value": 15
+        }
+      ],
+      "phaseDriver": "shoulder_abduction",
+      "phases": [
+        {
+          "id": "concentric",
+          "zh": "向心（抬起）",
+          "when": "velocity > 8"
+        },
+        {
+          "id": "eccentric",
+          "zh": "离心（下放）",
+          "when": "velocity < -8"
+        },
+        {
+          "id": "isometric",
+          "zh": "等长（平举位）",
+          "when": "abs(velocity) <= 8"
+        }
+      ],
+      "roles": {
+        "concentric": {
+          "prime": [
+            "muscle.deltoid"
+          ],
+          "synergist": [
+            "muscle.trapezius",
+            "muscle.serratus_anterior",
+            "muscle.infraspinatus"
+          ],
+          "antagonist": [
+            "muscle.latissimus_dorsi",
+            "muscle.pectoralis_major"
+          ],
+          "fixator": [
+            "muscle.transversus_abdominis",
+            "muscle.erector_spinae"
+          ]
+        },
+        "eccentric": {
+          "prime": [
+            "muscle.deltoid"
+          ],
+          "synergist": [
+            "muscle.trapezius",
+            "muscle.infraspinatus"
+          ],
+          "antagonist": [
+            "muscle.latissimus_dorsi"
+          ],
+          "fixator": [
+            "muscle.transversus_abdominis",
+            "muscle.erector_spinae"
+          ]
+        },
+        "isometric": {
+          "prime": [
+            "muscle.deltoid"
+          ],
+          "synergist": [
+            "muscle.trapezius",
+            "muscle.serratus_anterior"
+          ],
+          "antagonist": [
+            "muscle.latissimus_dorsi"
+          ],
+          "fixator": [
+            "muscle.transversus_abdominis"
+          ]
+        }
+      },
+      "compensations": [
+        {
+          "id": "shoulder_shrug",
+          "zh": "耸肩",
+          "joint": "neck_shoulder_gap",
+          "op": "<",
+          "value": 32,
+          "text": "上斜方肌主导抬臂，肩胛未下沉，三角肌中束参与不足。",
+          "related": [
+            "muscle.trapezius",
+            "muscle.deltoid"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biceps_curl",
+      "zh": "弯举",
+      "en": "Biceps Curl",
+      "detect": [
+        {
+          "joint": "elbow_flexion",
+          "op": "<=",
+          "value": 95
+        },
+        {
+          "joint": "shoulder_abduction",
+          "op": "<=",
+          "value": 40
+        },
+        {
+          "joint": "shoulder_flexion",
+          "op": "<=",
+          "value": 50
+        },
+        {
+          "joint": "trunk_inclination",
+          "op": "<",
+          "value": 12
+        }
+      ],
+      "phaseDriver": "elbow_flexion",
+      "phases": [
+        {
+          "id": "concentric",
+          "zh": "向心（弯起）",
+          "when": "velocity > 8"
+        },
+        {
+          "id": "eccentric",
+          "zh": "离心（放下）",
+          "when": "velocity < -8"
+        },
+        {
+          "id": "isometric",
+          "zh": "等长（顶点）",
+          "when": "abs(velocity) <= 8"
+        }
+      ],
+      "roles": {
+        "concentric": {
+          "prime": [
+            "muscle.biceps_brachii",
+            "muscle.brachialis"
+          ],
+          "synergist": [],
+          "antagonist": [
+            "muscle.triceps_brachii"
+          ],
+          "fixator": [
+            "muscle.transversus_abdominis",
+            "muscle.erector_spinae",
+            "muscle.trapezius"
+          ]
+        },
+        "eccentric": {
+          "prime": [
+            "muscle.biceps_brachii",
+            "muscle.brachialis"
+          ],
+          "synergist": [],
+          "antagonist": [
+            "muscle.triceps_brachii"
+          ],
+          "fixator": [
+            "muscle.transversus_abdominis",
+            "muscle.trapezius"
+          ]
+        },
+        "isometric": {
+          "prime": [
+            "muscle.biceps_brachii",
+            "muscle.brachialis"
+          ],
+          "synergist": [],
+          "antagonist": [
+            "muscle.triceps_brachii"
+          ],
+          "fixator": [
+            "muscle.transversus_abdominis",
+            "muscle.trapezius"
+          ]
+        }
+      },
+      "compensations": [
+        {
+          "id": "trunk_swing",
+          "zh": "躯干后仰借力",
+          "joint": "trunk_inclination",
+          "op": "<",
+          "value": -6,
+          "text": "靠后仰把重量「甩」上去，竖脊肌代偿，肱二头肌实际负荷下降。",
+          "related": [
+            "muscle.erector_spinae",
+            "muscle.biceps_brachii"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "calf_raise",
+      "zh": "提踵",
+      "en": "Calf Raise",
+      "detect": [
+        {
+          "joint": "ankle_dorsiflexion",
+          "op": ">=",
+          "value": 10
+        },
+        {
+          "joint": "knee_flexion",
+          "op": ">=",
+          "value": 168
+        },
+        {
+          "joint": "hip_flexion",
+          "op": ">=",
+          "value": 168
+        },
+        {
+          "joint": "trunk_inclination",
+          "op": "<",
+          "value": 10
+        }
+      ],
+      "phaseDriver": "ankle_dorsiflexion",
+      "phases": [
+        {
+          "id": "concentric",
+          "zh": "向心（提踵）",
+          "when": "velocity > 5"
+        },
+        {
+          "id": "eccentric",
+          "zh": "离心（落下）",
+          "when": "velocity < -5"
+        },
+        {
+          "id": "isometric",
+          "zh": "等长（最高点）",
+          "when": "abs(velocity) <= 5"
+        }
+      ],
+      "roles": {
+        "concentric": {
+          "prime": [
+            "muscle.gastrocnemius",
+            "muscle.soleus"
+          ],
+          "synergist": [],
+          "antagonist": [
+            "muscle.tibialis_anterior"
+          ],
+          "fixator": [
+            "muscle.transversus_abdominis"
+          ]
+        },
+        "eccentric": {
+          "prime": [
+            "muscle.gastrocnemius",
+            "muscle.soleus"
+          ],
+          "synergist": [],
+          "antagonist": [
+            "muscle.tibialis_anterior"
+          ],
+          "fixator": [
+            "muscle.transversus_abdominis"
+          ]
+        },
+        "isometric": {
+          "prime": [
+            "muscle.gastrocnemius",
+            "muscle.soleus"
+          ],
+          "synergist": [],
+          "antagonist": [
+            "muscle.tibialis_anterior"
+          ],
+          "fixator": [
+            "muscle.transversus_abdominis"
+          ]
+        }
+      },
+      "compensations": [
+        {
+          "id": "ankle_pronation",
+          "zh": "足弓塌陷",
+          "joint": "knee_valgus",
+          "op": ">",
+          "value": 10,
+          "text": "提踵时踝向内倒，胫骨后肌与足内在肌支撑不足。",
+          "related": [
+            "muscle.soleus",
+            "muscle.gastrocnemius"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "glute_bridge",
+      "zh": "臀桥",
+      "en": "Glute Bridge",
+      "detect": [
+        {
+          "joint": "trunk_inclination",
+          "op": ">=",
+          "value": 72
+        },
+        {
+          "joint": "knee_flexion",
+          "op": "<=",
+          "value": 105
+        },
+        {
+          "joint": "hip_flexion",
+          "op": "<=",
+          "value": 120
+        },
+        {
+          "joint": "elbow_flexion",
+          "op": ">=",
+          "value": 150
+        }
+      ],
+      "phaseDriver": "hip_flexion",
+      "phases": [
+        {
+          "id": "concentric",
+          "zh": "向心（顶髋）",
+          "when": "velocity > 5"
+        },
+        {
+          "id": "eccentric",
+          "zh": "离心（落下）",
+          "when": "velocity < -5"
+        },
+        {
+          "id": "isometric",
+          "zh": "等长（顶点）",
+          "when": "abs(velocity) <= 5"
+        }
+      ],
+      "roles": {
+        "concentric": {
+          "prime": [
+            "muscle.gluteus_maximus",
+            "muscle.hamstrings.biceps_femoris"
+          ],
+          "synergist": [
+            "muscle.hamstrings.semitendinosus",
+            "muscle.hamstrings.semimembranosus",
+            "muscle.erector_spinae"
+          ],
+          "antagonist": [
+            "muscle.iliopsoas",
+            "muscle.rectus_femoris"
+          ],
+          "fixator": [
+            "muscle.transversus_abdominis",
+            "muscle.adductor_magnus"
+          ]
+        },
+        "eccentric": {
+          "prime": [
+            "muscle.gluteus_maximus"
+          ],
+          "synergist": [
+            "muscle.hamstrings.biceps_femoris",
+            "muscle.erector_spinae"
+          ],
+          "antagonist": [
+            "muscle.iliopsoas"
+          ],
+          "fixator": [
+            "muscle.transversus_abdominis"
+          ]
+        },
+        "isometric": {
+          "prime": [
+            "muscle.gluteus_maximus",
+            "muscle.hamstrings.biceps_femoris"
+          ],
+          "synergist": [
+            "muscle.erector_spinae"
+          ],
+          "antagonist": [
+            "muscle.iliopsoas"
+          ],
+          "fixator": [
+            "muscle.transversus_abdominis",
+            "muscle.adductor_magnus"
+          ]
+        }
+      },
+      "compensations": [
+        {
+          "id": "lumbar_extension",
+          "zh": "腰椎代偿顶髋",
+          "joint": "hip_flexion",
+          "op": ">",
+          "value": 145,
+          "text": "髋伸不足，用腰椎过伸把骨盆「顶」起来，臀大肌没吃到力。",
+          "related": [
+            "muscle.erector_spinae",
+            "muscle.gluteus_maximus"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crunch",
+      "zh": "卷腹",
+      "en": "Crunch",
+      "detect": [
+        {
+          "joint": "trunk_inclination",
+          "op": ">=",
+          "value": 25
+        },
+        {
+          "joint": "trunk_inclination",
+          "op": "<=",
+          "value": 58
+        },
+        {
+          "joint": "knee_flexion",
+          "op": "<=",
+          "value": 108
+        },
+        {
+          "joint": "ankle_dorsiflexion",
+          "op": ">=",
+          "value": -12
+        },
+        {
+          "joint": "ankle_dorsiflexion",
+          "op": "<=",
+          "value": 8
+        }
+      ],
+      "phaseDriver": "trunk_inclination",
+      "phases": [
+        {
+          "id": "concentric",
+          "zh": "向心（卷起）",
+          "when": "velocity < -5"
+        },
+        {
+          "id": "eccentric",
+          "zh": "离心（躺回）",
+          "when": "velocity > 5"
+        },
+        {
+          "id": "isometric",
+          "zh": "等长（顶端）",
+          "when": "abs(velocity) <= 5"
+        }
+      ],
+      "roles": {
+        "concentric": {
+          "prime": [
+            "muscle.rectus_abdominis"
+          ],
+          "synergist": [
+            "muscle.external_oblique",
+            "muscle.internal_oblique"
+          ],
+          "antagonist": [
+            "muscle.erector_spinae"
+          ],
+          "fixator": [
+            "muscle.transversus_abdominis"
+          ]
+        },
+        "eccentric": {
+          "prime": [
+            "muscle.rectus_abdominis"
+          ],
+          "synergist": [
+            "muscle.external_oblique",
+            "muscle.internal_oblique"
+          ],
+          "antagonist": [
+            "muscle.erector_spinae"
+          ],
+          "fixator": [
+            "muscle.transversus_abdominis"
+          ]
+        },
+        "isometric": {
+          "prime": [
+            "muscle.rectus_abdominis",
+            "muscle.external_oblique"
+          ],
+          "synergist": [
+            "muscle.internal_oblique"
+          ],
+          "antagonist": [
+            "muscle.erector_spinae"
+          ],
+          "fixator": [
+            "muscle.transversus_abdominis"
+          ]
+        }
+      },
+      "compensations": [
+        {
+          "id": "hip_flexor_dominant",
+          "zh": "髂腰肌代偿",
+          "joint": "hip_flexion",
+          "op": "<=",
+          "value": 95,
+          "text": "靠屈髋把上身拉起来，腹直肌离心控制不足，颈部与腰部易代偿。",
+          "related": [
+            "muscle.iliopsoas",
+            "muscle.rectus_abdominis"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jumping_jack",
+      "zh": "开合跳",
+      "en": "Jumping Jack",
+      "motion": "dynamic",
+      "detect": [
+        {
+          "joint": "shoulder_abduction",
+          "op": ">=",
+          "value": 132
+        },
+        {
+          "joint": "knee_flexion",
+          "op": ">=",
+          "value": 160
+        },
+        {
+          "joint": "trunk_inclination",
+          "op": "<",
+          "value": 15
+        }
+      ],
+      "phaseDriver": "shoulder_abduction",
+      "phases": [
+        {
+          "id": "open",
+          "zh": "打开（外展）",
+          "when": "velocity > 30"
+        },
+        {
+          "id": "close",
+          "zh": "合拢（内收）",
+          "when": "velocity < -30"
+        },
+        {
+          "id": "transit",
+          "zh": "过渡",
+          "when": "abs(velocity) <= 30"
+        }
+      ],
+      "roles": {
+        "open": {
+          "prime": [
+            "muscle.deltoid",
+            "muscle.gastrocnemius"
+          ],
+          "synergist": [
+            "muscle.trapezius",
+            "muscle.serratus_anterior",
+            "muscle.gluteus_medius"
+          ],
+          "antagonist": [
+            "muscle.latissimus_dorsi",
+            "muscle.pectoralis_major"
+          ],
+          "fixator": [
+            "muscle.transversus_abdominis",
+            "muscle.erector_spinae"
+          ]
+        },
+        "close": {
+          "prime": [
+            "muscle.deltoid",
+            "muscle.soleus"
+          ],
+          "synergist": [
+            "muscle.gluteus_medius",
+            "muscle.adductor_magnus"
+          ],
+          "antagonist": [
+            "muscle.latissimus_dorsi"
+          ],
+          "fixator": [
+            "muscle.transversus_abdominis"
+          ]
+        },
+        "transit": {
+          "prime": [
+            "muscle.gastrocnemius",
+            "muscle.soleus"
+          ],
+          "synergist": [
+            "muscle.deltoid",
+            "muscle.gluteus_medius"
+          ],
+          "antagonist": [],
+          "fixator": [
+            "muscle.transversus_abdominis",
+            "muscle.erector_spinae"
+          ]
+        }
+      },
+      "compensations": []
+    },
+    {
+      "id": "high_knee",
+      "zh": "高抬腿",
+      "en": "High Knee",
+      "motion": "dynamic",
+      "priority": 1,
+      "detect": [
+        {
+          "joint": "hip_flexion",
+          "op": "<=",
+          "value": 105
+        },
+        {
+          "joint": "knee_flexion",
+          "op": "<=",
+          "value": 125
+        },
+        {
+          "joint": "trunk_inclination",
+          "op": "<",
+          "value": 18
+        }
+      ],
+      "phaseDriver": "hip_flexion",
+      "phases": [
+        {
+          "id": "lift",
+          "zh": "抬腿",
+          "when": "velocity < -25"
+        },
+        {
+          "id": "drop",
+          "zh": "下放",
+          "when": "velocity > 25"
+        },
+        {
+          "id": "transit",
+          "zh": "过渡",
+          "when": "abs(velocity) <= 25"
+        }
+      ],
+      "roles": {
+        "lift": {
+          "prime": [
+            "muscle.iliopsoas",
+            "muscle.rectus_femoris"
+          ],
+          "synergist": [
+            "muscle.rectus_abdominis",
+            "muscle.external_oblique"
+          ],
+          "antagonist": [
+            "muscle.gluteus_maximus",
+            "muscle.hamstrings.biceps_femoris"
+          ],
+          "fixator": [
+            "muscle.transversus_abdominis",
+            "muscle.gluteus_medius"
+          ]
+        },
+        "drop": {
+          "prime": [
+            "muscle.gluteus_maximus",
+            "muscle.hamstrings.biceps_femoris"
+          ],
+          "synergist": [
+            "muscle.hamstrings.semitendinosus"
+          ],
+          "antagonist": [
+            "muscle.iliopsoas"
+          ],
+          "fixator": [
+            "muscle.transversus_abdominis"
+          ]
+        },
+        "transit": {
+          "prime": [
+            "muscle.iliopsoas"
+          ],
+          "synergist": [
+            "muscle.rectus_femoris",
+            "muscle.rectus_abdominis"
+          ],
+          "antagonist": [
+            "muscle.gluteus_maximus"
+          ],
+          "fixator": [
+            "muscle.gluteus_medius",
+            "muscle.transversus_abdominis"
+          ]
+        }
+      },
+      "compensations": [
+        {
+          "id": "trunk_lean_back",
+          "zh": "躯干后仰",
+          "joint": "trunk_inclination",
+          "op": "<",
+          "value": -8,
+          "text": "靠后仰平衡抬腿，说明髂腰肌力量不足或核心没有收紧。",
+          "related": [
+            "muscle.iliopsoas",
+            "muscle.transversus_abdominis"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "standing",
+      "zh": "站立",
+      "en": "Standing",
+      "detect": [
+        {
+          "joint": "knee_flexion",
+          "op": ">=",
+          "value": 155
+        },
+        {
+          "joint": "hip_flexion",
+          "op": ">=",
+          "value": 155
+        },
+        {
+          "joint": "shoulder_abduction",
+          "op": "<=",
+          "value": 75
+        },
+        {
+          "joint": "trunk_inclination",
+          "op": "<",
+          "value": 12
+        }
+      ],
+      "phaseDriver": null,
+      "phases": [
+        {
+          "id": "isometric",
+          "zh": "静立",
+          "when": "true"
+        }
+      ],
+      "roles": {
+        "isometric": {
+          "prime": [
+            "muscle.soleus",
+            "muscle.gluteus_medius"
+          ],
+          "synergist": [
+            "muscle.gastrocnemius",
+            "muscle.tibialis_anterior"
+          ],
+          "antagonist": [],
+          "fixator": [
+            "muscle.transversus_abdominis",
+            "muscle.multifidus",
+            "muscle.erector_spinae"
+          ]
+        }
+      },
+      "compensations": []
+    },
+    {
+      "id": "unknown",
+      "zh": "未识别",
+      "en": "Unrecognized",
+      "detect": [],
+      "phaseDriver": null,
+      "phases": [
+        {
+          "id": "isometric",
+          "zh": "—",
+          "when": "true"
+        }
+      ],
+      "roles": {
+        "isometric": {
+          "prime": [],
+          "synergist": [],
+          "antagonist": [],
+          "fixator": []
+        }
+      },
+      "compensations": []
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "anatomy-atlas",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "description": "运动解剖教学工具 · 渲染层构建与资产工具链",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "build:skeleton": "node tools/build-skeleton.mjs",
+    "dev": "node tools/build.mjs && node tools/dev-sync.mjs",
+    "skin": "node tools/build-skeleton.mjs && node tools/build.mjs && node tools/dev-sync.mjs",
+    "sync": "node tools/dev-sync.mjs",
+    "fetch": "node tools/fetch-assets.mjs",
+    "inventory": "node tools/inventory-names.mjs",
+    "atlas": "node tools/prepare-assets.mjs",
+    "snapshot": "node tools/snapshot-data.mjs",
+    "promote": "node tools/promote-data.mjs",
+    "verify": "node tools/verify-atlas.mjs",
+    "pack": "node tools/pack.mjs",
+    "pack:app": "node tools/pack.mjs --app-only"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.0",
+    "three": "^0.171.0"
+  }
+}

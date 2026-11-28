@@ -1,0 +1,6695 @@
+{
+ "schema": "muscle-kb/0.1",
+ "updated": "2026-11-25",
+ "terminology": {
+  "primary": "原动肌",
+  "synergist": "协同肌",
+  "antagonist": "拮抗肌",
+  "fixator": "固定肌",
+  "note": "主用中文运动解剖学四分类；括号内为国际/康复常用别名（主动肌/稳定肌）"
+ },
+ "layers": {
+  "0": "皮肤",
+  "10": "皮下组织/浅筋膜",
+  "20": "深筋膜",
+  "30": "肌肉·浅层",
+  "40": "肌肉·中层",
+  "50": "肌肉·深层",
+  "60": "骨与关节",
+  "70": "血管神经（独立轴）"
+ },
+ "muscles": [
+  {
+   "id": "muscle.gluteus_maximus",
+   "zh": "臀大肌",
+   "en": "Gluteus Maximus",
+   "la": "Musculus gluteus maximus",
+   "group": "髋后群（臀肌群·浅层）",
+   "layer": 30,
+   "region": "hip",
+   "origin": "髂骨翼外面后部、骶骨与尾骨背面、骶结节韧带",
+   "insertion": "臀肌粗隆、髂胫束",
+   "innervation": "臀下神经（L5–S2）",
+   "joints": [
+    "hip"
+   ],
+   "actions": [
+    {
+     "joint": "hip",
+     "motion": "伸",
+     "role": "primary"
+    },
+    {
+     "joint": "hip",
+     "motion": "外旋",
+     "role": "primary"
+    },
+    {
+     "joint": "hip",
+     "motion": "外展（上部纤维）",
+     "role": "synergist"
+    }
+   ],
+   "momentArms": {
+    "hip_extension": 1,
+    "hip_external_rotation": 1
+   },
+   "synergists": [
+    "muscle.hamstrings.biceps_femoris",
+    "muscle.adductor_magnus"
+   ],
+   "antagonists": [
+    "muscle.iliopsoas",
+    "muscle.rectus_femoris"
+   ],
+   "commonIssues": [
+    "久坐后髋伸启动延迟，深蹲起身时先伸膝后伸髋",
+    "臀大肌无力时腰椎代偿性过伸"
+   ],
+   "palpation": "俯卧、屈膝抗阻伸髋，臀部最外上方的隆起即为其肌腹",
+   "notes": "人体体积最大的肌。上部纤维偏外展、下部纤维偏内收，是深蹲与硬拉的主要髋伸动力源。",
+   "evidence": [
+    "人卫《运动解剖学》",
+    "Gray's Anatomy 42e",
+    "Neumann 4e Ch.14"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.gluteus_medius",
+   "zh": "臀中肌",
+   "en": "Gluteus Medius",
+   "la": "Musculus gluteus medius",
+   "group": "髋外侧群（臀肌群·中层）",
+   "layer": 40,
+   "region": "hip",
+   "origin": "髂骨翼外面，前、后臀线之间",
+   "insertion": "股骨大转子外侧面",
+   "innervation": "臀上神经（L4–S1）",
+   "joints": [
+    "hip"
+   ],
+   "actions": [
+    {
+     "joint": "hip",
+     "motion": "外展",
+     "role": "primary"
+    },
+    {
+     "joint": "hip",
+     "motion": "单腿支撑期维持骨盆水平（闭链稳定）",
+     "role": "primary"
+    },
+    {
+     "joint": "hip",
+     "motion": "前部纤维 屈+内旋",
+     "role": "synergist",
+     "disputed": true
+    },
+    {
+     "joint": "hip",
+     "motion": "后部纤维 伸+外旋",
+     "role": "synergist"
+    }
+   ],
+   "momentArms": {
+    "hip_abduction": 1
+   },
+   "synergists": [
+    "muscle.gluteus_minimus",
+    "muscle.tensor_fasciae_latae"
+   ],
+   "antagonists": [
+    "muscle.adductor_magnus",
+    "muscle.adductor_longus"
+   ],
+   "commonIssues": [
+    "单腿站立骨盆下沉（Trendelenburg 征）",
+    "深蹲/落地时膝外翻（knee valgus）",
+    "跑步时骨盆过度旋转"
+   ],
+   "palpation": "侧卧、髋外展抗阻，髂嵴下方、大转子上方可触及收缩",
+   "notes": "前部纤维的内旋作用在文献中存在分歧，教学时宜标注「存在不同观点」。",
+   "evidence": [
+    "人卫《运动解剖学》",
+    "Neumann 4e Ch.14",
+    "Kendall 5e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.rectus_femoris",
+   "zh": "股直肌",
+   "en": "Rectus Femoris",
+   "la": "Musculus rectus femoris",
+   "group": "股四头肌",
+   "layer": 30,
+   "region": "thigh",
+   "origin": "髂前下棘、髋臼上缘",
+   "insertion": "经髌骨、髌韧带至胫骨粗隆",
+   "innervation": "股神经（L2–L4）",
+   "joints": [
+    "hip",
+    "knee"
+   ],
+   "actions": [
+    {
+     "joint": "knee",
+     "motion": "伸",
+     "role": "primary"
+    },
+    {
+     "joint": "hip",
+     "motion": "屈",
+     "role": "synergist"
+    }
+   ],
+   "momentArms": {
+    "knee_extension": 1,
+    "hip_flexion": 1
+   },
+   "synergists": [
+    "muscle.vastus_lateralis",
+    "muscle.vastus_medialis",
+    "muscle.vastus_intermedius"
+   ],
+   "antagonists": [
+    "muscle.hamstrings.biceps_femoris"
+   ],
+   "commonIssues": [
+    "双关节肌：深蹲底部被拉长，产力效率下降",
+    "屈髋位伸膝无力（如坐姿踢腿末端）",
+    "短跑/踢球时易拉伤"
+   ],
+   "palpation": "大腿前正中，屈髋伸膝抗阻时最明显",
+   "notes": "股四头肌中唯一跨髋关节的头。坐姿伸膝（髋屈）时被主动不足，是教学中解释「双关节肌主动不足」的标准例子。",
+   "evidence": [
+    "人卫《运动解剖学》",
+    "Neumann 4e Ch.17"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.vastus_lateralis",
+   "zh": "股外侧肌",
+   "en": "Vastus Lateralis",
+   "la": "Musculus vastus lateralis",
+   "group": "股四头肌",
+   "layer": 30,
+   "region": "thigh",
+   "origin": "股骨大转子、臀肌粗隆、粗线外侧唇",
+   "insertion": "髌骨外侧缘、经髌韧带至胫骨粗隆",
+   "innervation": "股神经（L2–L4）",
+   "joints": [
+    "knee"
+   ],
+   "actions": [
+    {
+     "joint": "knee",
+     "motion": "伸",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {
+    "knee_extension": 1
+   },
+   "synergists": [
+    "muscle.rectus_femoris",
+    "muscle.vastus_medialis",
+    "muscle.vastus_intermedius"
+   ],
+   "antagonists": [
+    "muscle.hamstrings.biceps_femoris"
+   ],
+   "commonIssues": [
+    "体积过大导致髌骨外侧牵拉（髌骨轨迹异常）",
+    "与股内侧肌力量失衡"
+   ],
+   "palpation": "大腿前外侧，伸膝抗阻时隆起明显",
+   "notes": "股四头肌中体积最大者，伸膝力矩贡献约占一半。",
+   "evidence": [
+    "人卫《运动解剖学》",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.vastus_medialis",
+   "zh": "股内侧肌",
+   "en": "Vastus Medialis",
+   "la": "Musculus vastus medialis",
+   "group": "股四头肌",
+   "layer": 30,
+   "region": "thigh",
+   "origin": "股骨粗线内侧唇、内侧髁上线",
+   "insertion": "髌骨内侧缘、经髌韧带至胫骨粗隆",
+   "innervation": "股神经（L2–L4）",
+   "joints": [
+    "knee"
+   ],
+   "actions": [
+    {
+     "joint": "knee",
+     "motion": "伸（末端伸直）",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {
+    "knee_extension": 1
+   },
+   "synergists": [
+    "muscle.vastus_lateralis",
+    "muscle.vastus_intermedius",
+    "muscle.rectus_femoris"
+   ],
+   "antagonists": [
+    "muscle.hamstrings.biceps_femoris"
+   ],
+   "commonIssues": [
+    "膝最后 15° 伸直无力",
+    "髌骨外移（斜行纤维 VMO 牵拉不足）"
+   ],
+   "palpation": "髌骨内上方泪滴状隆起",
+   "notes": "远端斜行纤维（常称 VMO）在膝末端伸直与髌骨内侧稳定中作用突出，但其独立选择性训练存在争议。",
+   "evidence": [
+    "人卫《运动解剖学》",
+    "Neumann 4e Ch.17"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.vastus_intermedius",
+   "zh": "股中间肌",
+   "en": "Vastus Intermedius",
+   "la": "Musculus vastus intermedius",
+   "group": "股四头肌",
+   "layer": 50,
+   "region": "thigh",
+   "origin": "股骨体前面上 2/3",
+   "insertion": "髌骨底、经髌韧带至胫骨粗隆",
+   "innervation": "股神经（L2–L4）",
+   "joints": [
+    "knee"
+   ],
+   "actions": [
+    {
+     "joint": "knee",
+     "motion": "伸",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {
+    "knee_extension": 1
+   },
+   "synergists": [
+    "muscle.vastus_lateralis",
+    "muscle.vastus_medialis",
+    "muscle.rectus_femoris"
+   ],
+   "antagonists": [
+    "muscle.hamstrings.biceps_femoris"
+   ],
+   "commonIssues": [
+    "位于股直肌深面，体表不可触及，肌力评估需整体判断"
+   ],
+   "palpation": "不可直接触及（被股直肌覆盖）",
+   "notes": "深层的纯单关节伸膝肌，是体表不可触及肌肉的典型教学例子。",
+   "evidence": [
+    "人卫《运动解剖学》",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.hamstrings.biceps_femoris",
+   "zh": "股二头肌",
+   "en": "Biceps Femoris",
+   "la": "Musculus biceps femoris",
+   "group": "股后肌群（腘绳肌）",
+   "layer": 30,
+   "region": "thigh",
+   "origin": "长头：坐骨结节；短头：股骨粗线外侧唇",
+   "insertion": "腓骨头",
+   "innervation": "长头：胫神经（L5–S2）；短头：腓总神经（L5–S2）",
+   "joints": [
+    "hip",
+    "knee"
+   ],
+   "actions": [
+    {
+     "joint": "knee",
+     "motion": "屈",
+     "role": "primary"
+    },
+    {
+     "joint": "hip",
+     "motion": "伸（长头）",
+     "role": "primary"
+    },
+    {
+     "joint": "knee",
+     "motion": "外旋（屈膝位）",
+     "role": "synergist"
+    }
+   ],
+   "momentArms": {
+    "knee_flexion": 1,
+    "hip_extension": 1
+   },
+   "synergists": [
+    "muscle.hamstrings.semitendinosus",
+    "muscle.hamstrings.semimembranosus"
+   ],
+   "antagonists": [
+    "muscle.rectus_femoris",
+    "muscle.vastus_lateralis"
+   ],
+   "commonIssues": [
+    "冲刺/硬拉离心期拉伤（最常见拉伤肌）",
+    "骨盆前倾伴腘绳肌紧张",
+    "深蹲时过早屈膝"
+   ],
+   "palpation": "大腿后外侧，屈膝抗阻时肌腱在腓骨头处明显",
+   "notes": "双关节肌。长短头神经支配不同，是教学中讲解「同一肌肉不同头可受不同神经支配」的经典例子。",
+   "evidence": [
+    "人卫《运动解剖学》",
+    "Gray's Anatomy 42e",
+    "Neumann 4e Ch.17"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.hamstrings.semitendinosus",
+   "zh": "半腱肌",
+   "en": "Semitendinosus",
+   "la": "Musculus semitendinosus",
+   "group": "股后肌群（腘绳肌）",
+   "layer": 30,
+   "region": "thigh",
+   "origin": "坐骨结节（与股二头肌长头共同腱）",
+   "insertion": "胫骨上端内侧（鹅足）",
+   "innervation": "胫神经（L5–S2）",
+   "joints": [
+    "hip",
+    "knee"
+   ],
+   "actions": [
+    {
+     "joint": "knee",
+     "motion": "屈",
+     "role": "primary"
+    },
+    {
+     "joint": "hip",
+     "motion": "伸",
+     "role": "primary"
+    },
+    {
+     "joint": "knee",
+     "motion": "内旋（屈膝位）",
+     "role": "synergist"
+    }
+   ],
+   "momentArms": {
+    "knee_flexion": 1,
+    "hip_extension": 1
+   },
+   "synergists": [
+    "muscle.hamstrings.semimembranosus",
+    "muscle.hamstrings.biceps_femoris"
+   ],
+   "antagonists": [
+    "muscle.rectus_femoris"
+   ],
+   "commonIssues": [
+    "腘绳肌拉伤",
+    "鹅足区疼痛（与缝匠肌、股薄肌共同附着）"
+   ],
+   "palpation": "膝后内侧，屈膝抗阻时条索状肌腱清晰可触",
+   "notes": "与半膜肌、股二头肌长头共同起自坐骨结节，合称腘绳肌。",
+   "evidence": [
+    "人卫《运动解剖学》",
+    "Neumann 4e Ch.17"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.hamstrings.semimembranosus",
+   "zh": "半膜肌",
+   "en": "Semimembranosus",
+   "la": "Musculus semimembranosus",
+   "group": "股后肌群（腘绳肌）",
+   "layer": 40,
+   "region": "thigh",
+   "origin": "坐骨结节",
+   "insertion": "胫骨内侧髁后面",
+   "innervation": "胫神经（L5–S2）",
+   "joints": [
+    "hip",
+    "knee"
+   ],
+   "actions": [
+    {
+     "joint": "knee",
+     "motion": "屈",
+     "role": "primary"
+    },
+    {
+     "joint": "hip",
+     "motion": "伸",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {
+    "knee_flexion": 1,
+    "hip_extension": 1
+   },
+   "synergists": [
+    "muscle.hamstrings.semitendinosus",
+    "muscle.hamstrings.biceps_femoris"
+   ],
+   "antagonists": [
+    "muscle.rectus_femoris"
+   ],
+   "commonIssues": [
+    "深层，损伤后不易触及",
+    "膝后内侧不适"
+   ],
+   "palpation": "半腱肌深面，不易单独触及",
+   "notes": "腘绳肌中位置最深者，位于半腱肌深面。",
+   "evidence": [
+    "人卫《运动解剖学》",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.adductor_magnus",
+   "zh": "大收肌",
+   "en": "Adductor Magnus",
+   "la": "Musculus adductor magnus",
+   "group": "股内收肌群",
+   "layer": 40,
+   "region": "thigh",
+   "origin": "闭孔前下缘、坐骨结节、坐骨支",
+   "insertion": "股骨粗线内侧唇、收肌结节",
+   "innervation": "闭孔神经（L2–L4）；坐骨部由胫神经（L4）支配",
+   "joints": [
+    "hip"
+   ],
+   "actions": [
+    {
+     "joint": "hip",
+     "motion": "内收",
+     "role": "primary"
+    },
+    {
+     "joint": "hip",
+     "motion": "伸（后部纤维）",
+     "role": "synergist"
+    }
+   ],
+   "momentArms": {
+    "hip_adduction": 1,
+    "hip_extension": 1
+   },
+   "synergists": [
+    "muscle.adductor_longus",
+    "muscle.gracilis",
+    "muscle.pectineus"
+   ],
+   "antagonists": [
+    "muscle.gluteus_medius",
+    "muscle.tensor_fasciae_latae"
+   ],
+   "commonIssues": [
+    "内收肌拉伤（变向运动）",
+    "髋内侧紧张限制深蹲深度"
+   ],
+   "palpation": "大腿内侧上段，抗阻内收时明显",
+   "notes": "内收肌群中最大者，后部纤维实际起伸髋作用，是「内收肌也参与伸髋」这一常被忽视知识点的来源。",
+   "evidence": [
+    "人卫《运动解剖学》",
+    "Neumann 4e Ch.14"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.iliopsoas",
+   "zh": "髂腰肌",
+   "en": "Iliopsoas",
+   "la": "Musculus iliopsoas",
+   "group": "髋前群（腰大肌+髂肌）",
+   "layer": 50,
+   "region": "hip",
+   "origin": "腰大肌：T12–L5 椎体与横突；髂肌：髂窝",
+   "insertion": "股骨小转子",
+   "innervation": "腰大肌：腰丛分支（L1–L3）；髂肌：股神经（L2–L3）",
+   "joints": [
+    "hip",
+    "spine"
+   ],
+   "actions": [
+    {
+     "joint": "hip",
+     "motion": "屈",
+     "role": "primary"
+    },
+    {
+     "joint": "spine",
+     "motion": "腰椎侧屈（单侧）",
+     "role": "synergist"
+    }
+   ],
+   "momentArms": {
+    "hip_flexion": 1
+   },
+   "synergists": [
+    "muscle.rectus_femoris",
+    "muscle.tensor_fasciae_latae",
+    "muscle.sartorius"
+   ],
+   "antagonists": [
+    "muscle.gluteus_maximus"
+   ],
+   "commonIssues": [
+    "久坐缩短导致骨盆前倾",
+    "深层不可触及，体表无法直接评估",
+    "仰卧起坐类动作中腰椎负荷来源"
+   ],
+   "palpation": "深藏于腹后壁，体表不可触及；仅可在腹股沟韧带下方间接感受",
+   "notes": "深层肌的典型代表。摄像头与触诊都无法直接观察，任何「看到它在发力」的说法都不成立——软件中应只作解剖知识呈现，不做实时高亮。",
+   "evidence": [
+    "人卫《运动解剖学》",
+    "Neumann 4e Ch.14"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.gastrocnemius",
+   "zh": "腓肠肌",
+   "en": "Gastrocnemius",
+   "la": "Musculus gastrocnemius",
+   "group": "小腿三头肌",
+   "layer": 30,
+   "region": "leg",
+   "origin": "股骨内、外侧髁后面（内、外侧头）",
+   "insertion": "经跟腱至跟骨结节",
+   "innervation": "胫神经（S1–S2）",
+   "joints": [
+    "knee",
+    "ankle"
+   ],
+   "actions": [
+    {
+     "joint": "ankle",
+     "motion": "跖屈",
+     "role": "primary"
+    },
+    {
+     "joint": "knee",
+     "motion": "屈",
+     "role": "synergist"
+    }
+   ],
+   "momentArms": {
+    "ankle_plantarflexion": 1,
+    "knee_flexion": 1
+   },
+   "synergists": [
+    "muscle.soleus"
+   ],
+   "antagonists": [
+    "muscle.tibialis_anterior"
+   ],
+   "commonIssues": [
+    "踝背屈受限（深蹲重心前移/脚跟离地）",
+    "跟腱负荷过大",
+    "运动中抽筋"
+   ],
+   "palpation": "小腿后侧最表浅的肌腹，提踵时明显隆起",
+   "notes": "双关节肌，跨膝与踝；比目鱼肌为单关节，两者合称小腿三头肌。",
+   "evidence": [
+    "人卫《运动解剖学》",
+    "Neumann 4e Ch.18"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.soleus",
+   "zh": "比目鱼肌",
+   "en": "Soleus",
+   "la": "Musculus soleus",
+   "group": "小腿三头肌",
+   "layer": 40,
+   "region": "leg",
+   "origin": "胫骨比目鱼肌线、腓骨后面上部",
+   "insertion": "经跟腱至跟骨结节",
+   "innervation": "胫神经（S1–S2）",
+   "joints": [
+    "ankle"
+   ],
+   "actions": [
+    {
+     "joint": "ankle",
+     "motion": "跖屈",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {
+    "ankle_plantarflexion": 1
+   },
+   "synergists": [
+    "muscle.gastrocnemius"
+   ],
+   "antagonists": [
+    "muscle.tibialis_anterior"
+   ],
+   "commonIssues": [
+    "站立位踝稳定不足",
+    "久站小腿酸胀"
+   ],
+   "palpation": "腓肠肌两侧下方，屈膝提踵时仍可收缩者为比目鱼肌",
+   "notes": "单关节跖屈肌，是「屈膝提踵可孤立比目鱼肌」这一测试的原理，教学中非常实用。",
+   "evidence": [
+    "人卫《运动解剖学》",
+    "Neumann 4e Ch.18"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.tibialis_anterior",
+   "zh": "胫骨前肌",
+   "en": "Tibialis Anterior",
+   "la": "Musculus tibialis anterior",
+   "group": "小腿前群",
+   "layer": 30,
+   "region": "leg",
+   "origin": "胫骨外侧面上 2/3、骨间膜",
+   "insertion": "内侧楔骨、第 1 跖骨底",
+   "innervation": "腓深神经（L4–L5）",
+   "joints": [
+    "ankle"
+   ],
+   "actions": [
+    {
+     "joint": "ankle",
+     "motion": "背屈",
+     "role": "primary"
+    },
+    {
+     "joint": "ankle",
+     "motion": "内翻",
+     "role": "synergist"
+    }
+   ],
+   "momentArms": {
+    "ankle_dorsiflexion": 1
+   },
+   "synergists": [
+    "muscle.extensor_digitorum_longus"
+   ],
+   "antagonists": [
+    "muscle.gastrocnemius",
+    "muscle.soleus"
+   ],
+   "commonIssues": [
+    "足下垂/跨阈步态（腓深神经损伤）",
+    "深蹲时踝背屈不足"
+   ],
+   "palpation": "胫骨外侧，足背屈抗阻时肌腱在踝前方隆起",
+   "notes": "踝背屈的唯一主要动力肌，神经损伤定位的常用检查肌。",
+   "evidence": [
+    "人卫《运动解剖学》",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.erector_spinae",
+   "zh": "竖脊肌",
+   "en": "Erector Spinae",
+   "la": "Musculus erector spinae",
+   "group": "背部深层（脊柱伸肌群）",
+   "layer": 30,
+   "region": "trunk",
+   "origin": "骶骨背面、髂嵴后部、腰椎棘突与胸腰筋膜",
+   "insertion": "沿途止于肋骨、椎骨横突与棘突，上达乳突",
+   "innervation": "脊神经后支（节段性）",
+   "joints": [
+    "spine"
+   ],
+   "actions": [
+    {
+     "joint": "spine",
+     "motion": "伸（双侧）",
+     "role": "primary"
+    },
+    {
+     "joint": "spine",
+     "motion": "侧屈（单侧）",
+     "role": "primary"
+    },
+    {
+     "joint": "spine",
+     "motion": "躯干前屈时离心控制",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {
+    "spine_extension": 1
+   },
+   "synergists": [
+    "muscle.multifidus",
+    "muscle.gluteus_maximus"
+   ],
+   "antagonists": [
+    "muscle.rectus_abdominis"
+   ],
+   "commonIssues": [
+    "硬拉时腰椎过伸代偿",
+    "久坐导致的持续等长负荷",
+    "与腹肌力量失衡"
+   ],
+   "palpation": "脊柱两侧纵行肌柱，躯干后伸抗阻时明显",
+   "notes": "躯干前屈时并非「放松」，而是做离心收缩控制下放——这是最常被讲错的知识点。",
+   "evidence": [
+    "人卫《运动解剖学》",
+    "Neumann 4e Ch.9"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.multifidus",
+   "zh": "多裂肌",
+   "en": "Multifidus",
+   "la": "Musculus multifidus",
+   "group": "背部深层（横突棘肌群）",
+   "layer": 50,
+   "region": "trunk",
+   "origin": "骶骨背面、乳突、腰椎横突、胸椎横突",
+   "insertion": "上位椎骨棘突（跨越 2–4 节）",
+   "innervation": "脊神经后支",
+   "joints": [
+    "spine"
+   ],
+   "actions": [
+    {
+     "joint": "spine",
+     "motion": "节段稳定",
+     "role": "primary"
+    },
+    {
+     "joint": "spine",
+     "motion": "伸、对侧旋转",
+     "role": "synergist"
+    }
+   ],
+   "momentArms": {
+    "spine_extension": 1
+   },
+   "synergists": [
+    "muscle.erector_spinae",
+    "muscle.transversus_abdominis"
+   ],
+   "antagonists": [
+    "muscle.rectus_abdominis"
+   ],
+   "commonIssues": [
+    "腰痛后快速萎缩且恢复慢",
+    "节段稳定性下降"
+   ],
+   "palpation": "棘突旁开约 2 cm 深层，需超声评估，体表难以单独触及",
+   "notes": "深层稳定肌，摄像头不可见、触诊也难，只宜作知识呈现。",
+   "evidence": [
+    "Neumann 4e Ch.9",
+    "Kendall 5e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.rectus_abdominis",
+   "zh": "腹直肌",
+   "en": "Rectus Abdominis",
+   "la": "Musculus rectus abdominis",
+   "group": "腹前外侧群",
+   "layer": 30,
+   "region": "trunk",
+   "origin": "耻骨联合与耻骨嵴",
+   "insertion": "第 5–7 肋软骨、剑突",
+   "innervation": "肋间神经（T7–T11）、肋下神经（T12）",
+   "joints": [
+    "spine"
+   ],
+   "actions": [
+    {
+     "joint": "spine",
+     "motion": "屈（双侧）",
+     "role": "primary"
+    },
+    {
+     "joint": "spine",
+     "motion": "侧屈（单侧）",
+     "role": "synergist"
+    },
+    {
+     "joint": "spine",
+     "motion": "增加腹内压",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {
+    "spine_flexion": 1
+   },
+   "synergists": [
+    "muscle.external_oblique",
+    "muscle.internal_oblique"
+   ],
+   "antagonists": [
+    "muscle.erector_spinae"
+   ],
+   "commonIssues": [
+    "平板支撑时塌腰（离心控制不足）",
+    "卷腹时颈部代偿",
+    "腹直肌分离"
+   ],
+   "palpation": "腹前正中线两侧，屈颈抬头时条索明显",
+   "notes": "被腹直肌鞘包裹，腱划将其分为数段。等长收缩（平板支撑）时不产生明显关节运动。",
+   "evidence": [
+    "人卫《运动解剖学》",
+    "Neumann 4e Ch.9"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.external_oblique",
+   "zh": "腹外斜肌",
+   "en": "External Oblique",
+   "la": "Musculus obliquus externus abdominis",
+   "group": "腹前外侧群",
+   "layer": 30,
+   "region": "trunk",
+   "origin": "第 5–12 肋骨外面",
+   "insertion": "髂嵴、腹白线、腹股沟韧带",
+   "innervation": "肋间神经（T7–T11）、肋下神经（T12）",
+   "joints": [
+    "spine"
+   ],
+   "actions": [
+    {
+     "joint": "spine",
+     "motion": "对侧旋转",
+     "role": "primary"
+    },
+    {
+     "joint": "spine",
+     "motion": "侧屈（同侧）",
+     "role": "primary"
+    },
+    {
+     "joint": "spine",
+     "motion": "屈（双侧）",
+     "role": "synergist"
+    }
+   ],
+   "momentArms": {
+    "spine_rotation_left": 1
+   },
+   "synergists": [
+    "muscle.internal_oblique",
+    "muscle.rectus_abdominis"
+   ],
+   "antagonists": [
+    "muscle.erector_spinae"
+   ],
+   "commonIssues": [
+    "旋转动作中与腹内斜肌失衡",
+    "肋骨外翻"
+   ],
+   "palpation": "侧腹壁浅层，向对侧旋转抗阻时可触及",
+   "notes": "纤维方向如「手插口袋」（内上→外下），故收缩时使躯干向对侧旋转。",
+   "evidence": [
+    "人卫《运动解剖学》",
+    "Neumann 4e Ch.9"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.internal_oblique",
+   "zh": "腹内斜肌",
+   "en": "Internal Oblique",
+   "la": "Musculus obliquus internus abdominis",
+   "group": "腹前外侧群",
+   "layer": 40,
+   "region": "trunk",
+   "origin": "胸腰筋膜、髂嵴、腹股沟韧带外侧半",
+   "insertion": "第 10–12 肋、腹白线、耻骨梳",
+   "innervation": "肋间神经（T7–T11）、肋下神经（T12）、髂腹下/髂腹股沟神经（L1）",
+   "joints": [
+    "spine"
+   ],
+   "actions": [
+    {
+     "joint": "spine",
+     "motion": "同侧旋转",
+     "role": "primary"
+    },
+    {
+     "joint": "spine",
+     "motion": "侧屈（同侧）",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {
+    "spine_rotation_right": 1
+   },
+   "synergists": [
+    "muscle.external_oblique",
+    "muscle.transversus_abdominis"
+   ],
+   "antagonists": [
+    "muscle.erector_spinae"
+   ],
+   "commonIssues": [
+    "核心旋转力量不足",
+    "与腹横肌协同稳定失效"
+   ],
+   "palpation": "腹外斜肌深面，髂前上棘内侧可间接触及",
+   "notes": "纤维方向与外斜肌垂直，与其他腹肌共同形成「交叉支撑」结构。",
+   "evidence": [
+    "人卫《运动解剖学》",
+    "Neumann 4e Ch.9"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.transversus_abdominis",
+   "zh": "腹横肌",
+   "en": "Transversus Abdominis",
+   "la": "Musculus transversus abdominis",
+   "group": "腹前外侧群（最深层）",
+   "layer": 50,
+   "region": "trunk",
+   "origin": "第 7–12 肋软骨内面、胸腰筋膜、髂嵴、腹股沟韧带",
+   "insertion": "腹白线、耻骨梳",
+   "innervation": "肋间神经（T7–T11）、肋下神经（T12）、L1 分支",
+   "joints": [
+    "spine"
+   ],
+   "actions": [
+    {
+     "joint": "spine",
+     "motion": "增加腹内压、稳定腰椎（不产生明显运动）",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [
+    "muscle.multifidus",
+    "muscle.diaphragm",
+    "muscle.pelvic_floor"
+   ],
+   "antagonists": [],
+   "commonIssues": [
+    "腰痛患者激活延迟",
+    "平板支撑时腹部塌陷"
+   ],
+   "palpation": "腹壁最深层，不可直接触及；可用超声或「收腹不吸气」的指令间接训练",
+   "notes": "典型的「稳定肌」——不产生关节运动，只增加腹内压。它是解释「固定肌/稳定肌」与「原动肌」区别的最佳例子。",
+   "evidence": [
+    "Neumann 4e Ch.9",
+    "Kendall 5e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.deltoid",
+   "zh": "三角肌",
+   "en": "Deltoid",
+   "la": "Musculus deltoideus",
+   "group": "肩带肌（浅层）",
+   "layer": 30,
+   "region": "shoulder",
+   "origin": "锁骨外侧 1/3、肩峰、肩胛冈",
+   "insertion": "肱骨三角肌粗隆",
+   "innervation": "腋神经（C5–C6）",
+   "joints": [
+    "shoulder"
+   ],
+   "actions": [
+    {
+     "joint": "shoulder",
+     "motion": "外展（中束为主）",
+     "role": "primary"
+    },
+    {
+     "joint": "shoulder",
+     "motion": "屈+内旋（前束）",
+     "role": "primary"
+    },
+    {
+     "joint": "shoulder",
+     "motion": "伸+外旋（后束）",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {
+    "shoulder_abduction": 1,
+    "shoulder_flexion": 1,
+    "shoulder_extension": 1
+   },
+   "synergists": [
+    "muscle.supraspinatus",
+    "muscle.trapezius"
+   ],
+   "antagonists": [
+    "muscle.latissimus_dorsi",
+    "muscle.pectoralis_major"
+   ],
+   "commonIssues": [
+    "外展 15–30° 后由三角肌接管，形成「肩袖—三角肌力偶」",
+    "过头动作时耸肩代偿"
+   ],
+   "palpation": "肩部外侧丰满隆起，外展抗阻时最明显",
+   "notes": "分前、中、后三束，功能差异大，教学中必须分束讲，不能笼统说「三角肌外展」。",
+   "evidence": [
+    "人卫《运动解剖学》",
+    "Neumann 4e Ch.5"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.pectoralis_major",
+   "zh": "胸大肌",
+   "en": "Pectoralis Major",
+   "la": "Musculus pectoralis major",
+   "group": "胸上肢肌",
+   "layer": 30,
+   "region": "chest",
+   "origin": "锁骨内侧半、胸骨与第 1–6 肋软骨、腹外斜肌腱膜",
+   "insertion": "肱骨大结节嵴",
+   "innervation": "胸外侧神经（C5–C7）、胸内侧神经（C8–T1）",
+   "joints": [
+    "shoulder"
+   ],
+   "actions": [
+    {
+     "joint": "shoulder",
+     "motion": "内收",
+     "role": "primary"
+    },
+    {
+     "joint": "shoulder",
+     "motion": "内旋",
+     "role": "primary"
+    },
+    {
+     "joint": "shoulder",
+     "motion": "屈（锁骨部）",
+     "role": "primary"
+    },
+    {
+     "joint": "shoulder",
+     "motion": "伸（胸肋部，从屈曲位拉回）",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {
+    "shoulder_adduction": 1,
+    "shoulder_internal_rotation": 1
+   },
+   "synergists": [
+    "muscle.latissimus_dorsi",
+    "muscle.teres_major",
+    "muscle.anterior_deltoid"
+   ],
+   "antagonists": [
+    "muscle.infraspinatus",
+    "muscle.teres_minor",
+    "muscle.posterior_deltoid"
+   ],
+   "commonIssues": [
+    "俯卧撑时塌腰",
+    "卧推时肩胛未后缩（肩前侧压力）",
+    "上交叉综合征中的圆肩短缩"
+   ],
+   "palpation": "胸前壁，肩水平内收抗阻时明显",
+   "notes": "锁骨部与胸肋部功能相反（屈/伸），是按「起止点分区功能」教学的典型肌肉。",
+   "evidence": [
+    "人卫《运动解剖学》",
+    "Neumann 4e Ch.5"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.latissimus_dorsi",
+   "zh": "背阔肌",
+   "en": "Latissimus Dorsi",
+   "la": "Musculus latissimus dorsi",
+   "group": "背浅层（肩胛下肌群）",
+   "layer": 30,
+   "region": "back",
+   "origin": "T7–L5 棘突、胸腰筋膜、髂嵴后部、下 3–4 肋",
+   "insertion": "肱骨小结节嵴（结节间沟底）",
+   "innervation": "胸背神经（C6–C8）",
+   "joints": [
+    "shoulder"
+   ],
+   "actions": [
+    {
+     "joint": "shoulder",
+     "motion": "伸",
+     "role": "primary"
+    },
+    {
+     "joint": "shoulder",
+     "motion": "内收",
+     "role": "primary"
+    },
+    {
+     "joint": "shoulder",
+     "motion": "内旋",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {
+    "shoulder_extension": 1,
+    "shoulder_adduction": 1
+   },
+   "synergists": [
+    "muscle.teres_major",
+    "muscle.pectoralis_major",
+    "muscle.triceps_brachii"
+   ],
+   "antagonists": [
+    "muscle.deltoid",
+    "muscle.infraspinatus"
+   ],
+   "commonIssues": [
+    "引体向上时耸肩代偿（上斜方肌主导）",
+    "圆肩",
+    "下背痛时的胸腰筋膜张力异常"
+   ],
+   "palpation": "背下部外侧，肩伸抗阻时最明显",
+   "notes": "全身最宽的肌，止点靠近肩关节旋转中心，故力矩臂在肩内旋/内收方向占优。",
+   "evidence": [
+    "人卫《运动解剖学》",
+    "Neumann 4e Ch.5"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.teres_major",
+   "zh": "大圆肌",
+   "en": "Teres Major",
+   "la": "Musculus teres major",
+   "group": "肩胛下肌群（背浅层）",
+   "layer": 40,
+   "region": "back",
+   "origin": "肩胛骨下角背面",
+   "insertion": "肱骨小结节嵴",
+   "innervation": "肩胛下神经（C5–C6）",
+   "joints": [
+    "shoulder"
+   ],
+   "actions": [
+    {
+     "joint": "shoulder",
+     "motion": "伸",
+     "role": "primary"
+    },
+    {
+     "joint": "shoulder",
+     "motion": "内收",
+     "role": "primary"
+    },
+    {
+     "joint": "shoulder",
+     "motion": "内旋",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {
+    "shoulder_extension": 1,
+    "shoulder_adduction": 1
+   },
+   "synergists": [
+    "muscle.latissimus_dorsi"
+   ],
+   "antagonists": [
+    "muscle.deltoid"
+   ],
+   "commonIssues": [
+    "与背阔肌功能重叠，常被一并评估"
+   ],
+   "palpation": "腋窝后壁，肩伸抗阻时可触及",
+   "notes": "常被称为「背阔肌的小助手」（lat's little helper），两者止点相邻。",
+   "evidence": [
+    "人卫《运动解剖学》",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.trapezius",
+   "zh": "斜方肌",
+   "en": "Trapezius",
+   "la": "Musculus trapezius",
+   "group": "背浅层（棘突肌）",
+   "layer": 30,
+   "region": "back",
+   "origin": "上项线、枕外隆凸、项韧带、C7–T12 棘突",
+   "insertion": "锁骨外侧 1/3、肩峰、肩胛冈",
+   "innervation": "副神经（第 XI 脑神经）+ C3–C4 本体感觉支",
+   "joints": [
+    "scapula"
+   ],
+   "actions": [
+    {
+     "joint": "scapula",
+     "motion": "上提（上束）",
+     "role": "primary"
+    },
+    {
+     "joint": "scapula",
+     "motion": "后缩（中束）",
+     "role": "primary"
+    },
+    {
+     "joint": "scapula",
+     "motion": "上回旋（上+下束协同，配合前锯肌）",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {
+    "scapular_elevation": 1,
+    "scapular_retraction": 1,
+    "scapular_upward_rotation": 1
+   },
+   "synergists": [
+    "muscle.rhomboid",
+    "muscle.levator_scapulae",
+    "muscle.serratus_anterior"
+   ],
+   "antagonists": [
+    "muscle.pectoralis_minor",
+    "muscle.serratus_anterior"
+   ],
+   "commonIssues": [
+    "上交叉综合征中上束过度紧张",
+    "肩胛上回旋不足导致过度过顶动作受限",
+    "耸肩代偿"
+   ],
+   "palpation": "颈后与背上部，耸肩抗阻时明显",
+   "notes": "上、中、下三束功能并不相同，上束与下束在肩胛上回旋中是协同关系——这是最容易被讲错的地方。",
+   "evidence": [
+    "人卫《运动解剖学》",
+    "Neumann 4e Ch.5"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.rhomboid",
+   "zh": "菱形肌",
+   "en": "Rhomboid Major and Minor",
+   "la": "Musculi rhomboidei",
+   "group": "背浅层",
+   "layer": 40,
+   "region": "back",
+   "origin": "大菱形肌：T2–T5 棘突；小菱形肌：C6–C7 棘突与项韧带",
+   "insertion": "肩胛骨内侧缘（脊柱缘）",
+   "innervation": "肩胛背神经（C4–C5）",
+   "joints": [
+    "scapula"
+   ],
+   "actions": [
+    {
+     "joint": "scapula",
+     "motion": "后缩",
+     "role": "primary"
+    },
+    {
+     "joint": "scapula",
+     "motion": "下回旋",
+     "role": "primary"
+    },
+    {
+     "joint": "scapula",
+     "motion": "上提",
+     "role": "synergist"
+    }
+   ],
+   "momentArms": {
+    "scapular_retraction": 1
+   },
+   "synergists": [
+    "muscle.trapezius"
+   ],
+   "antagonists": [
+    "muscle.serratus_anterior"
+   ],
+   "commonIssues": [
+    "圆肩后菱形肌被拉长无力",
+    "肩胛内侧疼痛"
+   ],
+   "palpation": "斜方肌深面，肩胛内侧缘旁；肩胛后缩抗阻时可间接感知",
+   "notes": "位于斜方肌深面，是「分层解剖中中层肌」的典型例子——剖开斜方肌才能看到它。",
+   "evidence": [
+    "人卫《运动解剖学》",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.serratus_anterior",
+   "zh": "前锯肌",
+   "en": "Serratus Anterior",
+   "la": "Musculus serratus anterior",
+   "group": "胸上肢肌（深层）",
+   "layer": 40,
+   "region": "chest",
+   "origin": "第 1–9 肋骨外面",
+   "insertion": "肩胛骨内侧缘前面（下角处最厚）",
+   "innervation": "胸长神经（C5–C7）",
+   "joints": [
+    "scapula"
+   ],
+   "actions": [
+    {
+     "joint": "scapula",
+     "motion": "前伸（protraction）",
+     "role": "primary"
+    },
+    {
+     "joint": "scapula",
+     "motion": "上回旋（与斜方肌协同）",
+     "role": "primary"
+    },
+    {
+     "joint": "scapula",
+     "motion": "贴附胸壁（防止翼状肩）",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {
+    "scapular_protraction": 1,
+    "scapular_upward_rotation": 1
+   },
+   "synergists": [
+    "muscle.trapezius",
+    "muscle.pectoralis_minor"
+   ],
+   "antagonists": [
+    "muscle.rhomboid",
+    "muscle.trapezius"
+   ],
+   "commonIssues": [
+    "翼状肩（胸长神经损伤）",
+    "俯卧撑时肩胛前伸不足",
+    "推举时肩峰撞击风险上升"
+   ],
+   "palpation": "腋中线肋骨表面，拳击式前伸抗阻时可触及锯齿状肌束",
+   "notes": "肩胛上回旋的另一半动力（与斜方肌形成力偶），在过顶动作中至关重要。",
+   "evidence": [
+    "人卫《运动解剖学》",
+    "Neumann 4e Ch.5"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.infraspinatus",
+   "zh": "冈下肌",
+   "en": "Infraspinatus",
+   "la": "Musculus infraspinatus",
+   "group": "肩袖（旋转肌群）",
+   "layer": 40,
+   "region": "shoulder",
+   "origin": "肩胛骨冈下窝",
+   "insertion": "肱骨大结节中面",
+   "innervation": "肩胛上神经（C5–C6）",
+   "joints": [
+    "shoulder"
+   ],
+   "actions": [
+    {
+     "joint": "shoulder",
+     "motion": "外旋",
+     "role": "primary"
+    },
+    {
+     "joint": "shoulder",
+     "motion": "肩关节稳定（压入关节盂）",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {
+    "shoulder_external_rotation": 1
+   },
+   "synergists": [
+    "muscle.teres_minor",
+    "muscle.posterior_deltoid"
+   ],
+   "antagonists": [
+    "muscle.pectoralis_major",
+    "muscle.latissimus_dorsi",
+    "muscle.subscapularis"
+   ],
+   "commonIssues": [
+    "外旋肌群无力导致肩峰下撞击",
+    "投掷动作中的离心负荷过大"
+   ],
+   "palpation": "肩胛冈下方，外旋抗阻时明显",
+   "notes": "肩袖四肌之一。肩袖的作用是「把肱骨头压向关节盂」，而不是产生大幅运动。",
+   "evidence": [
+    "人卫《运动解剖学》",
+    "Neumann 4e Ch.5"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.subscapularis",
+   "zh": "肩胛下肌",
+   "en": "Subscapularis",
+   "la": "Musculus subscapularis",
+   "group": "肩袖（旋转肌群）",
+   "layer": 50,
+   "region": "shoulder",
+   "origin": "肩胛骨肩胛下窝（前面）",
+   "insertion": "肱骨小结节",
+   "innervation": "肩胛下神经（C5–C6）",
+   "joints": [
+    "shoulder"
+   ],
+   "actions": [
+    {
+     "joint": "shoulder",
+     "motion": "内旋",
+     "role": "primary"
+    },
+    {
+     "joint": "shoulder",
+     "motion": "肩关节稳定",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {
+    "shoulder_internal_rotation": 1
+   },
+   "synergists": [
+    "muscle.pectoralis_major",
+    "muscle.latissimus_dorsi",
+    "muscle.teres_major"
+   ],
+   "antagonists": [
+    "muscle.infraspinatus",
+    "muscle.teres_minor"
+   ],
+   "commonIssues": [
+    "深层，体表不可触及；紧张时限制外旋"
+   ],
+   "palpation": "位于肩胛骨前面，体表不可触及（需经腋窝深层）",
+   "notes": "肩袖中唯一的内旋肌，也是唯一附着于肩胛骨前面的成员——分层解剖里它藏在肩胛骨前方，必须「翻到背面」才能看到。",
+   "evidence": [
+    "Gray's Anatomy 42e",
+    "Neumann 4e Ch.5"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.biceps_brachii",
+   "zh": "肱二头肌",
+   "en": "Biceps Brachii",
+   "la": "Musculus biceps brachii",
+   "group": "臂前群",
+   "layer": 30,
+   "region": "arm",
+   "origin": "长头：肩胛骨盂上结节；短头：肩胛骨喙突",
+   "insertion": "桡骨粗隆、肱二头肌腱膜",
+   "innervation": "肌皮神经（C5–C6）",
+   "joints": [
+    "elbow",
+    "shoulder",
+    "radioulnar"
+   ],
+   "actions": [
+    {
+     "joint": "elbow",
+     "motion": "屈",
+     "role": "primary"
+    },
+    {
+     "joint": "radioulnar",
+     "motion": "旋后（前臂旋后位最有力）",
+     "role": "primary"
+    },
+    {
+     "joint": "shoulder",
+     "motion": "屈（长头协助）",
+     "role": "synergist"
+    }
+   ],
+   "momentArms": {
+    "elbow_flexion": 1,
+    "forearm_supination": 1
+   },
+   "synergists": [
+    "muscle.brachialis",
+    "muscle.brachioradialis"
+   ],
+   "antagonists": [
+    "muscle.triceps_brachii"
+   ],
+   "commonIssues": [
+    "引体向上时被误认为主要发力肌（实际背阔肌为主）",
+    "长头腱炎"
+   ],
+   "palpation": "臂前隆起，屈肘旋后抗阻时最明显",
+   "notes": "双关节肌，同时跨肩与肘。旋后是其区别于肱肌的关键功能。",
+   "evidence": [
+    "人卫《运动解剖学》",
+    "Neumann 4e Ch.6"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.brachialis",
+   "zh": "肱肌",
+   "en": "Brachialis",
+   "la": "Musculus brachialis",
+   "group": "臂前群（深层）",
+   "layer": 40,
+   "region": "arm",
+   "origin": "肱骨体前面下 1/2",
+   "insertion": "尺骨粗隆、冠突",
+   "innervation": "肌皮神经（C5–C6），外侧部分由桡神经支配",
+   "joints": [
+    "elbow"
+   ],
+   "actions": [
+    {
+     "joint": "elbow",
+     "motion": "屈（任何前臂位置均有效）",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {
+    "elbow_flexion": 1
+   },
+   "synergists": [
+    "muscle.biceps_brachii",
+    "muscle.brachioradialis"
+   ],
+   "antagonists": [
+    "muscle.triceps_brachii"
+   ],
+   "commonIssues": [
+    "被肱二头肌覆盖，视觉上易被忽略"
+   ],
+   "palpation": "肱二头肌两侧深层，屈肘时可在远端触及",
+   "notes": "纯单关节屈肘肌，被称为「屈肘的主力」，力量大于肱二头肌。",
+   "evidence": [
+    "人卫《运动解剖学》",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.triceps_brachii",
+   "zh": "肱三头肌",
+   "en": "Triceps Brachii",
+   "la": "Musculus triceps brachii",
+   "group": "臂后群",
+   "layer": 30,
+   "region": "arm",
+   "origin": "长头：肩胛骨盂下结节；外侧头与内侧头：肱骨后面",
+   "insertion": "尺骨鹰嘴",
+   "innervation": "桡神经（C6–C8）",
+   "joints": [
+    "elbow",
+    "shoulder"
+   ],
+   "actions": [
+    {
+     "joint": "elbow",
+     "motion": "伸",
+     "role": "primary"
+    },
+    {
+     "joint": "shoulder",
+     "motion": "伸+内收（长头）",
+     "role": "synergist"
+    }
+   ],
+   "momentArms": {
+    "elbow_extension": 1
+   },
+   "synergists": [
+    "muscle.anconeus"
+   ],
+   "antagonists": [
+    "muscle.biceps_brachii",
+    "muscle.brachialis"
+   ],
+   "commonIssues": [
+    "俯卧撑/卧推末端锁定不足",
+    "长头过度紧张限制肩屈"
+   ],
+   "palpation": "臂后侧，伸肘抗阻时明显",
+   "notes": "长头跨肩关节，是肘伸肌中唯一跨双关节的头。",
+   "evidence": [
+    "人卫《运动解剖学》",
+    "Neumann 4e Ch.6"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.tensor_fasciae_latae",
+   "zh": "阔筋膜张肌",
+   "en": "Tensor Fasciae Latae",
+   "la": "Musculus tensor fasciae latae",
+   "group": "髋外侧群",
+   "layer": 30,
+   "region": "hip",
+   "origin": "髂前上棘、髂嵴前部",
+   "insertion": "经髂胫束至胫骨外侧髁（Gerdy 结节）",
+   "innervation": "臀上神经（L4–S1）",
+   "joints": [
+    "hip",
+    "knee"
+   ],
+   "actions": [
+    {
+     "joint": "hip",
+     "motion": "屈、外展、内旋",
+     "role": "primary"
+    },
+    {
+     "joint": "knee",
+     "motion": "经髂胫束协助膝外侧稳定",
+     "role": "synergist"
+    }
+   ],
+   "momentArms": {
+    "hip_abduction": 1,
+    "hip_flexion": 1
+   },
+   "synergists": [
+    "muscle.gluteus_medius",
+    "muscle.gluteus_minimus"
+   ],
+   "antagonists": [
+    "muscle.adductor_magnus"
+   ],
+   "commonIssues": [
+    "髂胫束综合征",
+    "髋内旋肌群紧张",
+    "与臀中肌失衡"
+   ],
+   "palpation": "髂前上棘外下方，髋屈外展抗阻时可触及",
+   "notes": "与臀中肌前部纤维功能相近，是鉴别诊断的关键。",
+   "evidence": [
+    "人卫《运动解剖学》",
+    "Neumann 4e Ch.14"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.diaphragm",
+   "zh": "膈肌",
+   "en": "Diaphragm",
+   "la": "Diaphragma",
+   "group": "胸腹分隔（呼吸肌）",
+   "layer": 50,
+   "region": "trunk",
+   "origin": "剑突、下 6 肋与肋软骨、腰椎（左右膈脚）",
+   "insertion": "中心腱",
+   "innervation": "膈神经（C3–C5）",
+   "joints": [],
+   "actions": [
+    {
+     "joint": "thorax",
+     "motion": "吸气（主要动力）",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [
+    "muscle.intercostals",
+    "muscle.transversus_abdominis"
+   ],
+   "antagonists": [
+    "muscle.rectus_abdominis"
+   ],
+   "commonIssues": [
+    "胸式呼吸代偿",
+    "核心稳定与呼吸的协调不良"
+   ],
+   "palpation": "不可触及（位于胸腔与腹腔之间）",
+   "notes": "既是呼吸肌也是核心稳定的「顶盖」，与腹横肌、盆底肌共同构成「圆柱」模型。",
+   "evidence": [
+    "人卫《系统解剖学》",
+    "Neumann 4e Ch.9"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.quadratus_lumborum",
+   "zh": "腰方肌",
+   "en": "Quadratus Lumborum",
+   "la": "Musculus quadratus lumborum",
+   "group": "腰腹深层",
+   "origin": "髂嵴后部、髂腰韧带",
+   "insertion": "第 12 肋下缘内侧、L1–L4 腰椎横突",
+   "innervation": "腰丛直接分支（T12–L3）",
+   "actions": [
+    {
+     "joint": "spine",
+     "motion": "同侧侧屈",
+     "role": "primary"
+    },
+    {
+     "joint": "spine",
+     "motion": "双侧伸",
+     "role": "synergist"
+    },
+    {
+     "joint": "rib12",
+     "motion": "固定第 12 肋以助吸气",
+     "role": "fixator"
+    }
+   ],
+   "palpation": "侧卧，沿第 12 肋与髂嵴之间、竖脊肌外侧缘向深部触诊；单侧收缩可让骨盆上提",
+   "notes": "临床「侧腰紧」的高频来源。单侧短缩造成骨盆上提与功能性长短腿，与臀中肌无力常并存。",
+   "commonIssues": [
+    "久坐单侧承重导致一侧短缩",
+    "与臀中肌无力并存，行走时骨盆掉胯",
+    "呼吸模式异常时被当作膈肌的替代肌"
+   ],
+   "evidence": [
+    "人卫《运动解剖学》",
+    "Neumann 4e Ch.9"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.masseter",
+   "zh": "咬肌",
+   "en": "Masseter",
+   "la": "Musculus masseter",
+   "group": "咀嚼肌",
+   "origin": "颧弓下缘及内面",
+   "insertion": "下颌支外侧面、下颌角",
+   "innervation": "三叉神经下颌支的咬肌神经",
+   "actions": [
+    {
+     "joint": "tmj",
+     "motion": "上提下颌（闭口）",
+     "role": "primary"
+    },
+    {
+     "joint": "tmj",
+     "motion": "轻度前伸",
+     "role": "synergist"
+    }
+   ],
+   "palpation": "咬牙时在下颌角上方、颧弓下方可扪及明显隆起的肌块",
+   "notes": "全身单位截面积力量最大的肌之一。夜磨牙者常双侧肥大，面部轮廓变方。",
+   "commonIssues": [
+    "单侧咀嚼导致两侧不对称",
+    "紧咬与颞下颌关节紊乱互为因果"
+   ],
+   "evidence": [
+    "人卫《运动解剖学》",
+    "Neumann 4e Ch.11"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.temporalis",
+   "zh": "颞肌",
+   "en": "Temporalis",
+   "la": "Musculus temporalis",
+   "group": "咀嚼肌",
+   "origin": "颞窝（额、顶、颞、蝶骨颞面）及颞筋膜深面",
+   "insertion": "下颌骨冠突及下颌支前缘",
+   "innervation": "三叉神经下颌支的颞深神经",
+   "actions": [
+    {
+     "joint": "tmj",
+     "motion": "上提下颌（闭口）",
+     "role": "primary"
+    },
+    {
+     "joint": "tmj",
+     "motion": "后缩下颌",
+     "role": "primary"
+    }
+   ],
+   "palpation": "咬牙时颞部（太阳穴）可扪及扇形收缩",
+   "notes": "扇形辐射状纤维，前部纤维近乎垂直（提颌），后部纤维近乎水平（后退）。",
+   "commonIssues": [
+    "紧张性头痛常牵涉颞肌",
+    "长期紧咬造成颞部压痛"
+   ],
+   "evidence": [
+    "人卫《运动解剖学》"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.pterygoideus_medialis",
+   "zh": "翼内肌",
+   "en": "Medial Pterygoid",
+   "la": "Musculus pterygoideus medialis",
+   "group": "咀嚼肌",
+   "origin": "翼突窝（蝶骨翼突外侧板内面）",
+   "insertion": "下颌角内侧面、下颌孔后方",
+   "innervation": "三叉神经下颌支的翼内肌神经",
+   "actions": [
+    {
+     "joint": "tmj",
+     "motion": "上提下颌",
+     "role": "primary"
+    },
+    {
+     "joint": "tmj",
+     "motion": "前伸下颌",
+     "role": "synergist"
+    }
+   ],
+   "palpation": "口内触诊：沿下颌支内侧缘向后上可及，体表无法直接触及",
+   "notes": "与咬肌分别位于下颌支内外侧，形成「下颌吊索」，共同承担咬合力。",
+   "commonIssues": [
+    "与咬肌共同痉挛造成张口受限"
+   ],
+   "evidence": [
+    "人卫《运动解剖学》"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.pterygoideus_lateralis",
+   "zh": "翼外肌",
+   "en": "Lateral Pterygoid",
+   "la": "Musculus pterygoideus lateralis",
+   "group": "咀嚼肌",
+   "origin": "蝶骨大翼颞下面、翼突外侧板外面",
+   "insertion": "下颌颈、颞下颌关节囊及关节盘",
+   "innervation": "三叉神经下颌支的翼外肌神经",
+   "actions": [
+    {
+     "joint": "tmj",
+     "motion": "前伸下颌",
+     "role": "primary"
+    },
+    {
+     "joint": "tmj",
+     "motion": "张口（下降下颌）",
+     "role": "primary"
+    },
+    {
+     "joint": "tmj",
+     "motion": "单侧收缩使下颌向对侧移动",
+     "role": "primary"
+    }
+   ],
+   "palpation": "口内触诊：上颌结节后方可及，是唯一能主动拉开关节盘的肌",
+   "notes": "上下两头分别起自蝶骨大翼与翼突外侧板，止点包含关节盘，因此参与盘-髁复合体的运动控制。",
+   "commonIssues": [
+    "翼外肌痉挛是颞下颌关节弹响与开口偏斜的常见原因"
+   ],
+   "evidence": [
+    "人卫《运动解剖学》",
+    "Neumann 4e Ch.11"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.occipitofrontalis,_venter_frontalis",
+   "zh": "枕额肌额腹",
+   "en": "Frontal Belly of Occipitofrontalis",
+   "la": "Musculus occipitofrontalis, venter frontalis",
+   "group": "表情肌",
+   "origin": "帽状腱膜前缘",
+   "insertion": "眉部皮肤与眼轮匝肌",
+   "innervation": "面神经颞支",
+   "actions": [
+    {
+     "joint": "face",
+     "motion": "上提眉毛、形成额纹",
+     "role": "primary"
+    }
+   ],
+   "palpation": "嘱其惊讶抬眉，额部出现横纹",
+   "notes": "与枕腹通过帽状腱膜相连，共同牵拉头皮。",
+   "commonIssues": [
+    "单侧额肌无力是面神经麻痹的早期体征"
+   ],
+   "evidence": [
+    "人卫《运动解剖学》"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.occipitofrontalis,_venter_occipitalis",
+   "zh": "枕额肌枕腹",
+   "en": "Occipital Belly of Occipitofrontalis",
+   "la": "Musculus occipitofrontalis, venter occipitalis",
+   "group": "表情肌",
+   "origin": "枕骨上项线",
+   "insertion": "帽状腱膜后缘",
+   "innervation": "面神经耳后支",
+   "actions": [
+    {
+     "joint": "face",
+     "motion": "后拉帽状腱膜",
+     "role": "primary"
+    }
+   ],
+   "palpation": "体表不易单独触及",
+   "notes": "与额腹成对牵拉帽状腱膜，形成「头皮滑动」机制。",
+   "commonIssues": [],
+   "evidence": [
+    "人卫《运动解剖学》"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.orbicularis_oculi",
+   "zh": "眼轮匝肌",
+   "en": "Orbicularis Oculi",
+   "la": "Musculus orbicularis oculi",
+   "group": "表情肌",
+   "origin": "眶内侧缘、睑内侧韧带及邻近骨面",
+   "insertion": "环绕眶与睑裂的皮肤",
+   "innervation": "面神经颞支与颧支",
+   "actions": [
+    {
+     "joint": "face",
+     "motion": "闭眼（睑部）",
+     "role": "primary"
+    },
+    {
+     "joint": "face",
+     "motion": "用力闭眼并牵拉眉部（眶部）",
+     "role": "primary"
+    },
+    {
+     "joint": "face",
+     "motion": "泪液引流",
+     "role": "synergist"
+    }
+   ],
+   "palpation": "嘱其用力闭眼，眶周可见放射状皱褶",
+   "notes": "睑部纤维负责瞬目，眶部纤维负责用力闭眼；两部可独立激活。",
+   "commonIssues": [
+    "面神经麻痹时闭眼不全、角膜暴露"
+   ],
+   "evidence": [
+    "人卫《运动解剖学》"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.orbicularis_oris",
+   "zh": "口轮匝肌",
+   "en": "Orbicularis Oris",
+   "la": "Musculus orbicularis oris",
+   "group": "表情肌",
+   "origin": "上、下颌骨切牙附近及邻近面肌的纤维交织",
+   "insertion": "口唇皮肤与黏膜",
+   "innervation": "面神经颊支与下颌缘支",
+   "actions": [
+    {
+     "joint": "face",
+     "motion": "闭唇、噘嘴",
+     "role": "primary"
+    },
+    {
+     "joint": "face",
+     "motion": "维持口内压（吹奏、吸吮）",
+     "role": "primary"
+    }
+   ],
+   "palpation": "嘱其噘嘴，唇周可见放射状收缩",
+   "notes": "并非单一括约肌，而是多块面肌纤维在唇部交织成的肌环。",
+   "commonIssues": [
+    "面神经麻痹时漏气、流涎"
+   ],
+   "evidence": [
+    "人卫《运动解剖学》"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.levator_labii_superioris",
+   "zh": "提上唇肌",
+   "en": "Levator Labii Superioris",
+   "la": "Musculus levator labii superioris",
+   "group": "表情肌",
+   "origin": "眶下缘及上颌骨额突",
+   "insertion": "上唇皮肤与口轮匝肌",
+   "innervation": "面神经颧支与颊支",
+   "actions": [
+    {
+     "joint": "face",
+     "motion": "上提上唇（轻蔑表情）",
+     "role": "primary"
+    }
+   ],
+   "palpation": "嘱其只抬上唇不露齿",
+   "notes": "与提上唇鼻翼肌、颧小肌共同构成上唇提肌群。",
+   "commonIssues": [],
+   "evidence": [
+    "人卫《运动解剖学》"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.levator_anguli_oris",
+   "zh": "提口角肌",
+   "en": "Levator Anguli Oris",
+   "la": "Musculus levator anguli oris",
+   "group": "表情肌",
+   "origin": "上颌骨犬齿窝",
+   "insertion": "口角皮肤与口轮匝肌",
+   "innervation": "面神经颊支",
+   "actions": [
+    {
+     "joint": "face",
+     "motion": "上提口角",
+     "role": "primary"
+    }
+   ],
+   "palpation": "体表深在，需在口角外上方向深部触诊",
+   "notes": "起点在犬齿窝，位置深于颧大肌与提上唇肌。",
+   "commonIssues": [],
+   "evidence": [
+    "人卫《运动解剖学》"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.zygomaticus_major",
+   "zh": "颧大肌",
+   "en": "Zygomaticus Major",
+   "la": "Musculus zygomaticus major",
+   "group": "表情肌",
+   "origin": "颧骨颞面",
+   "insertion": "口角皮肤与口轮匝肌",
+   "innervation": "面神经颧支与颊支",
+   "actions": [
+    {
+     "joint": "face",
+     "motion": "上提并外拉口角（笑）",
+     "role": "primary"
+    }
+   ],
+   "palpation": "嘱其微笑，口角外上方可扪及条索",
+   "notes": "「笑肌」的主力，走向决定笑时口角的斜率。",
+   "commonIssues": [
+    "面神经损伤后笑时口角偏向健侧"
+   ],
+   "evidence": [
+    "人卫《运动解剖学》"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.zygomaticus_minor",
+   "zh": "颧小肌",
+   "en": "Zygomaticus Minor",
+   "la": "Musculus zygomaticus minor",
+   "group": "表情肌",
+   "origin": "颧骨颞面（颧大肌起点内侧）",
+   "insertion": "上唇皮肤与口轮匝肌",
+   "innervation": "面神经颧支与颊支",
+   "actions": [
+    {
+     "joint": "face",
+     "motion": "上提上唇",
+     "role": "primary"
+    }
+   ],
+   "palpation": "体表较细，常在颧大肌内侧触到",
+   "notes": "与颧大肌平行但止于上唇而非口角。",
+   "commonIssues": [],
+   "evidence": [
+    "人卫《运动解剖学》"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.risorius",
+   "zh": "笑肌",
+   "en": "Risorius",
+   "la": "Musculus risorius",
+   "group": "表情肌",
+   "origin": "腮腺筋膜与咬肌筋膜",
+   "insertion": "口角皮肤",
+   "innervation": "面神经颊支",
+   "actions": [
+    {
+     "joint": "face",
+     "motion": "外拉口角（假笑）",
+     "role": "primary"
+    }
+   ],
+   "palpation": "体表薄而变异大，部分人缺如",
+   "notes": "个体差异大，是「职业性假笑」的主要执行肌。",
+   "commonIssues": [],
+   "evidence": [
+    "人卫《运动解剖学》"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.depressor_anguli_oris",
+   "zh": "降口角肌",
+   "en": "Depressor Anguli Oris",
+   "la": "Musculus depressor anguli oris",
+   "group": "表情肌",
+   "origin": "下颌骨斜线",
+   "insertion": "口角皮肤与口轮匝肌",
+   "innervation": "面神经下颌缘支",
+   "actions": [
+    {
+     "joint": "face",
+     "motion": "下降口角（悲伤表情）",
+     "role": "primary"
+    }
+   ],
+   "palpation": "嘱其做悲伤表情，口角外下方可及收缩",
+   "notes": "与提口角肌互为拮抗，共同决定静息口角位置。",
+   "commonIssues": [
+    "老年性口角下垂与其张力相对增高有关"
+   ],
+   "evidence": [
+    "人卫《运动解剖学》"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.depressor_labii_inferioris",
+   "zh": "降下唇肌",
+   "en": "Depressor Labii Inferioris",
+   "la": "Musculus depressor labii inferioris",
+   "group": "表情肌",
+   "origin": "下颌骨斜线（颏孔与正中线之间）",
+   "insertion": "下唇皮肤与口轮匝肌",
+   "innervation": "面神经下颌缘支",
+   "actions": [
+    {
+     "joint": "face",
+     "motion": "下降下唇",
+     "role": "primary"
+    }
+   ],
+   "palpation": "嘱其只降下唇露出下牙",
+   "notes": "与颏肌、降口角肌共同构成下唇降肌群。",
+   "commonIssues": [],
+   "evidence": [
+    "人卫《运动解剖学》"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.mentalis",
+   "zh": "颏肌",
+   "en": "Mentalis",
+   "la": "Musculus mentalis",
+   "group": "表情肌",
+   "origin": "下颌骨切牙窝",
+   "insertion": "颏部皮肤",
+   "innervation": "面神经下颌缘支",
+   "actions": [
+    {
+     "joint": "face",
+     "motion": "上提颏部皮肤（噘嘴、皱眉）",
+     "role": "primary"
+    }
+   ],
+   "palpation": "嘱其用力抿嘴，颏部出现「橘皮样」凹陷",
+   "notes": "是唯一止于颏部皮肤的肌，收缩时产生颏部皱褶。",
+   "commonIssues": [],
+   "evidence": [
+    "人卫《运动解剖学》"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.buccinator",
+   "zh": "颊肌",
+   "en": "Buccinator",
+   "la": "Musculus buccinator",
+   "group": "表情肌",
+   "origin": "翼突下颌缝、上颌骨牙槽突与下颌骨牙槽突",
+   "insertion": "口角与口轮匝肌",
+   "innervation": "面神经颊支",
+   "actions": [
+    {
+     "joint": "face",
+     "motion": "将颊部贴向牙列（咀嚼时固定食物）",
+     "role": "primary"
+    },
+    {
+     "joint": "face",
+     "motion": "吹气时对抗口内压",
+     "role": "primary"
+    }
+   ],
+   "palpation": "口内触诊：手指在颊黏膜内、另手在面颊外对捏",
+   "notes": "被颊咽筋膜覆盖，是口内手术与颊脂垫的重要标志。",
+   "commonIssues": [
+    "面神经麻痹时食物堆积于患侧颊沟"
+   ],
+   "evidence": [
+    "人卫《运动解剖学》"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.nasalis",
+   "zh": "鼻肌",
+   "en": "Nasalis",
+   "la": "Musculus nasalis",
+   "group": "表情肌",
+   "origin": "上颌骨鼻切迹附近",
+   "insertion": "鼻翼软骨与鼻背皮肤",
+   "innervation": "面神经颊支",
+   "actions": [
+    {
+     "joint": "face",
+     "motion": "扩大鼻孔（翼部）",
+     "role": "primary"
+    },
+    {
+     "joint": "face",
+     "motion": "缩小鼻孔（横部）",
+     "role": "antagonist"
+    }
+   ],
+   "palpation": "嘱其深吸气，鼻翼可见张开",
+   "notes": "横部与翼部作用相反，是少见的同名肌内拮抗结构。",
+   "commonIssues": [],
+   "evidence": [
+    "人卫《运动解剖学》"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.corrugator_supercilii",
+   "zh": "皱眉肌",
+   "en": "Corrugator Supercilii",
+   "la": "Musculus corrugator supercilii",
+   "group": "表情肌",
+   "origin": "额骨鼻部（眉内侧端深面）",
+   "insertion": "眉中部的皮肤",
+   "innervation": "面神经颞支与颊支",
+   "actions": [
+    {
+     "joint": "face",
+     "motion": "内下拉眉（皱眉、形成眉间竖纹）",
+     "role": "primary"
+    }
+   ],
+   "palpation": "嘱其皱眉，眉间出现「川」字纹",
+   "notes": "与降眉间肌共同形成眉间纵纹，是肉毒注射的常见靶点。",
+   "commonIssues": [],
+   "evidence": [
+    "人卫《运动解剖学》"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.procerus",
+   "zh": "降眉间肌",
+   "en": "Procerus",
+   "la": "Musculus procerus",
+   "group": "表情肌",
+   "origin": "鼻骨与鼻侧软骨上部",
+   "insertion": "眉间皮肤",
+   "innervation": "面神经颞支与颊支",
+   "actions": [
+    {
+     "joint": "face",
+     "motion": "下降眉内侧端、形成鼻根横纹",
+     "role": "primary"
+    }
+   ],
+   "palpation": "嘱其皱鼻，鼻根出现横纹",
+   "notes": "正中单块肌，与两侧皱眉肌共同构成眉间表情。",
+   "commonIssues": [],
+   "evidence": [
+    "人卫《运动解剖学》"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.brachioradialis",
+   "zh": "肱桡肌",
+   "en": "Brachioradialis",
+   "la": "Musculus brachioradialis",
+   "group": "前臂前群（桡侧）",
+   "layer": 30,
+   "region": "forearm",
+   "origin": "肱骨外上髁上嵴（外侧髁上嵴近端 1/2）",
+   "insertion": "桡骨茎突外侧面",
+   "innervation": "桡神经（C5–C7）",
+   "joints": [
+    "elbow"
+   ],
+   "actions": [
+    {
+     "joint": "elbow",
+     "motion": "屈",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "屈肘时前臂取中立位（半旋前）最有力；握拳锤式弯举主要练它。虽属前臂前群，却由桡神经支配。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.palmaris_longus",
+   "zh": "掌长肌",
+   "en": "Palmaris longus",
+   "la": "Musculus palmaris longus",
+   "group": "前臂前群（浅层）",
+   "layer": 30,
+   "region": "forearm",
+   "origin": "肱骨内上髁（共同屈肌腱）",
+   "insertion": "掌腱膜、屈肌支持带",
+   "innervation": "正中神经（C7–C8）",
+   "joints": [
+    "wrist"
+   ],
+   "actions": [
+    {
+     "joint": "wrist",
+     "motion": "屈",
+     "role": "synergist"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "约 15% 的人先天缺如。紧张掌腱膜、协助屈腕；常用作肌腱移植的供体。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.flexor_carpi_radialis",
+   "zh": "桡侧腕屈肌",
+   "en": "Flexor carpi radialis",
+   "la": "Musculus flexor carpi radialis",
+   "group": "前臂前群（浅层）",
+   "layer": 30,
+   "region": "forearm",
+   "origin": "肱骨内上髁（共同屈肌腱）",
+   "insertion": "第 2 掌骨底掌侧（部分至第 3 掌骨底）",
+   "innervation": "正中神经（C6–C7）",
+   "joints": [
+    "wrist"
+   ],
+   "actions": [
+    {
+     "joint": "wrist",
+     "motion": "屈",
+     "role": "primary"
+    },
+    {
+     "joint": "wrist",
+     "motion": "外展（桡偏）",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "屈腕并桡偏；桡动脉在其与肱桡肌之间可触及搏动，是摸脉的解剖标志。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.flexor_carpi_ulnaris",
+   "zh": "尺侧腕屈肌",
+   "en": "Flexor carpi ulnaris",
+   "la": "Musculus flexor carpi ulnaris",
+   "group": "前臂前群（浅层）",
+   "layer": 30,
+   "region": "forearm",
+   "origin": "肱骨内上髁（肱头）、尺骨鹰嘴与后缘（尺头）",
+   "insertion": "豌豆骨、钩骨、第 5 掌骨底",
+   "innervation": "尺神经（C7–T1）",
+   "joints": [
+    "wrist"
+   ],
+   "actions": [
+    {
+     "joint": "wrist",
+     "motion": "屈",
+     "role": "primary"
+    },
+    {
+     "joint": "wrist",
+     "motion": "内收（尺偏）",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "前臂前群中唯一由尺神经支配的肌；尺神经经其两头之间（肱尺头与尺头）进入前臂。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.flexor_digitorum_superficialis",
+   "zh": "指浅屈肌",
+   "en": "Flexor digitorum superficialis",
+   "la": "Musculus flexor digitorum superficialis",
+   "group": "前臂前群（中层）",
+   "layer": 40,
+   "region": "forearm",
+   "origin": "肱骨内上髁、尺骨冠突、桡骨前缘上半",
+   "insertion": "第 2–5 指中节指骨两侧（腱在近节分成两束，屈指深肌腱从中穿过）",
+   "innervation": "正中神经（C7–T1）",
+   "joints": [
+    "finger",
+    "wrist"
+   ],
+   "actions": [
+    {
+     "joint": "finger",
+     "motion": "屈近侧指间关节",
+     "role": "primary"
+    },
+    {
+     "joint": "wrist",
+     "motion": "屈",
+     "role": "synergist"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "屈近侧指间关节（PIP）；单独屈 PIP 而远端伸直即可检验其功能。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.flexor_digitorum_profundus",
+   "zh": "指深屈肌",
+   "en": "Flexor digitorum profundus",
+   "la": "Musculus flexor digitorum profundus",
+   "group": "前臂前群（深层）",
+   "layer": 50,
+   "region": "forearm",
+   "origin": "尺骨前内侧面、骨间膜前侧",
+   "insertion": "第 2–5 指远节指骨底掌侧",
+   "innervation": "正中神经（第 2–3 指，骨间前神经）＋尺神经（第 4–5 指）",
+   "joints": [
+    "finger",
+    "wrist"
+   ],
+   "actions": [
+    {
+     "joint": "finger",
+     "motion": "屈远侧指间关节",
+     "role": "primary"
+    },
+    {
+     "joint": "wrist",
+     "motion": "屈",
+     "role": "synergist"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "唯一能屈远侧指间关节（DIP）的肌；双神经支配是它最常被考的解剖点。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.extensor_carpi_radialis_longus",
+   "zh": "桡侧腕长伸肌",
+   "en": "Extensor carpi radialis longus",
+   "la": "Musculus extensor carpi radialis longus",
+   "group": "前臂后群（浅层）",
+   "layer": 30,
+   "region": "forearm",
+   "origin": "肱骨外上髁上嵴下 1/3、外侧肌间隔",
+   "insertion": "第 2 掌骨底背侧",
+   "innervation": "桡神经（C6–C7）",
+   "joints": [
+    "wrist"
+   ],
+   "actions": [
+    {
+     "joint": "wrist",
+     "motion": "伸",
+     "role": "primary"
+    },
+    {
+     "joint": "wrist",
+     "motion": "外展（桡偏）",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "与桡侧腕短伸肌、尺侧腕伸肌共同稳定腕关节于伸位，握力才能发挥。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.extensor_carpi_radialis_brevis",
+   "zh": "桡侧腕短伸肌",
+   "en": "Extensor carpi radialis brevis",
+   "la": "Musculus extensor carpi radialis brevis",
+   "group": "前臂后群（浅层）",
+   "layer": 30,
+   "region": "forearm",
+   "origin": "肱骨外上髁（共同伸肌腱）",
+   "insertion": "第 3 掌骨底背侧",
+   "innervation": "桡神经深支（C7–C8）",
+   "joints": [
+    "wrist"
+   ],
+   "actions": [
+    {
+     "joint": "wrist",
+     "motion": "伸",
+     "role": "primary"
+    },
+    {
+     "joint": "wrist",
+     "motion": "外展（桡偏）",
+     "role": "synergist"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "网球肘（肱骨外上髁炎）最常累及的肌腱起点之一。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.extensor_carpi_ulnaris",
+   "zh": "尺侧腕伸肌",
+   "en": "Extensor carpi ulnaris",
+   "la": "Musculus extensor carpi ulnaris",
+   "group": "前臂后群（浅层）",
+   "layer": 30,
+   "region": "forearm",
+   "origin": "肱骨外上髁（肱头）、尺骨后缘（尺头）",
+   "insertion": "第 5 掌骨底背侧",
+   "innervation": "桡神经深支（C7–C8）",
+   "joints": [
+    "wrist"
+   ],
+   "actions": [
+    {
+     "joint": "wrist",
+     "motion": "伸",
+     "role": "primary"
+    },
+    {
+     "joint": "wrist",
+     "motion": "内收（尺偏）",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "腕伸并尺偏；在尺骨茎突背侧可触及它的腱。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.extensor_digitorum",
+   "zh": "指伸肌",
+   "en": "Extensor digitorum",
+   "la": "Musculus extensor digitorum",
+   "group": "前臂后群（浅层）",
+   "layer": 30,
+   "region": "forearm",
+   "origin": "肱骨外上髁（共同伸肌腱）",
+   "insertion": "第 2–5 指指背腱膜（经中央束止于中节、侧束止于远节）",
+   "innervation": "桡神经深支（C7–C8）",
+   "joints": [
+    "finger"
+   ],
+   "actions": [
+    {
+     "joint": "finger",
+     "motion": "伸掌指关节",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "主要伸掌指关节；伸指间关节要靠手内在肌（骨间肌、蚓状肌）经指背腱膜牵拉。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.pronator_teres",
+   "zh": "旋前圆肌",
+   "en": "Pronator teres",
+   "la": "Musculus pronator teres",
+   "group": "前臂前群（浅层）",
+   "layer": 30,
+   "region": "forearm",
+   "origin": "肱骨内上髁（肱头）、尺骨冠突（尺头）",
+   "insertion": "桡骨中段外侧面",
+   "innervation": "正中神经（C6–C7）",
+   "joints": [
+    "forearm"
+   ],
+   "actions": [
+    {
+     "joint": "forearm",
+     "motion": "旋前",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "正中神经从它的两头之间穿过进入前臂；旋前圆肌综合征的卡压点。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.supinator",
+   "zh": "旋后肌",
+   "en": "Supinator",
+   "la": "Musculus supinator",
+   "group": "前臂后群（深层）",
+   "layer": 50,
+   "region": "forearm",
+   "origin": "肱骨外上髁、桡骨环状韧带、尺骨旋后肌嵴",
+   "insertion": "桡骨近端 1/3 前外侧面",
+   "innervation": "桡神经深支（C6–C7）",
+   "joints": [
+    "forearm"
+   ],
+   "actions": [
+    {
+     "joint": "forearm",
+     "motion": "旋后",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "桡神经深支穿过其两头之间，即「桡神经管」入口；旋后肌综合征在此卡压。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.anconeus",
+   "zh": "肘肌",
+   "en": "Anconeus",
+   "la": "Musculus anconeus",
+   "group": "前臂后群",
+   "layer": 30,
+   "region": "forearm",
+   "origin": "肱骨外上髁后侧",
+   "insertion": "尺骨鹰嘴外侧面与尺骨近端后侧",
+   "innervation": "桡神经（C6–C8）",
+   "joints": [
+    "elbow"
+   ],
+   "actions": [
+    {
+     "joint": "elbow",
+     "motion": "伸",
+     "role": "synergist"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "小三角形肌，伸肘时稳定尺骨、把滑膜从鹰嘴窝「拉开」，常被视为肱三头肌的一部分。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.teres_minor",
+   "zh": "小圆肌",
+   "en": "Teres minor",
+   "la": "Musculus teres minor",
+   "group": "肩肌（旋肌群）",
+   "layer": 40,
+   "region": "shoulder",
+   "origin": "肩胛骨外侧缘上 2/3",
+   "insertion": "肱骨大结节下压迹",
+   "innervation": "腋神经（C5–C6）",
+   "joints": [
+    "shoulder"
+   ],
+   "actions": [
+    {
+     "joint": "shoulder",
+     "motion": "外旋",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "肩袖四肌之一；与冈下肌共同外旋，并在举臂时把肱骨头压向关节盂。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.pectoralis_minor",
+   "zh": "胸小肌",
+   "en": "Pectoralis minor",
+   "la": "Musculus pectoralis minor",
+   "group": "胸肌（深层）",
+   "layer": 40,
+   "region": "chest",
+   "origin": "第 3–5 肋前面",
+   "insertion": "肩胛骨喙突",
+   "innervation": "胸内侧神经（C8–T1）",
+   "joints": [
+    "scapula"
+   ],
+   "actions": [
+    {
+     "joint": "scapula",
+     "motion": "前伸、下压",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "腋动脉与臂丛从其深面通过；紧张时圆肩、胸廓出口受压。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.levator_scapulae",
+   "zh": "肩胛提肌",
+   "en": "Levator scapulae",
+   "la": "Musculus levator scapulae",
+   "group": "颈后群（浅层）",
+   "layer": 30,
+   "region": "neck",
+   "origin": "C1–C4 横突后结节",
+   "insertion": "肩胛骨内侧缘上角至肩胛冈根部",
+   "innervation": "肩胛背神经（C5）＋ C3–C4 颈神经",
+   "joints": [
+    "scapula"
+   ],
+   "actions": [
+    {
+     "joint": "scapula",
+     "motion": "上提、下回旋",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "长期伏案最易紧张的肌之一，压痛点多在肩胛骨上角附着处。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.scalenus_anterior",
+   "zh": "前斜角肌",
+   "en": "Anterior scalene",
+   "la": "Musculus scalenus anterior",
+   "group": "颈侧群（斜角肌）",
+   "layer": 40,
+   "region": "neck",
+   "origin": "C3–C6 横突前结节",
+   "insertion": "第 1 肋斜角肌结节",
+   "innervation": "颈神经前支（C4–C6）",
+   "joints": [
+    "neck",
+    "rib"
+   ],
+   "actions": [
+    {
+     "joint": "neck",
+     "motion": "侧屈、屈",
+     "role": "primary"
+    },
+    {
+     "joint": "rib",
+     "motion": "提肋吸气",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "臂丛与锁骨下动脉从它与中斜角肌之间穿出（斜角肌间隙），是胸廓出口综合征的关键结构。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.scalenus_medius",
+   "zh": "中斜角肌",
+   "en": "Middle scalene",
+   "la": "Musculus scalenus medius",
+   "group": "颈侧群（斜角肌）",
+   "layer": 40,
+   "region": "neck",
+   "origin": "C2–C7 横突后结节",
+   "insertion": "第 1 肋上面（锁骨下动脉沟后方）",
+   "innervation": "颈神经前支（C3–C8）",
+   "joints": [
+    "neck",
+    "rib"
+   ],
+   "actions": [
+    {
+     "joint": "neck",
+     "motion": "侧屈",
+     "role": "primary"
+    },
+    {
+     "joint": "rib",
+     "motion": "提肋吸气",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "斜角肌间隙的后壁；臂丛神经根贴其前缘下行。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.scalenus_posterior",
+   "zh": "后斜角肌",
+   "en": "Posterior scalene",
+   "la": "Musculus scalenus posterior",
+   "group": "颈侧群（斜角肌）",
+   "layer": 40,
+   "region": "neck",
+   "origin": "C4–C6 横突后结节",
+   "insertion": "第 2 肋外侧面",
+   "innervation": "颈神经前支（C6–C8）",
+   "joints": [
+    "neck",
+    "rib"
+   ],
+   "actions": [
+    {
+     "joint": "neck",
+     "motion": "侧屈",
+     "role": "synergist"
+    },
+    {
+     "joint": "rib",
+     "motion": "提肋吸气",
+     "role": "synergist"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "最小的一条斜角肌；辅助吸气。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.sartorius",
+   "zh": "缝匠肌",
+   "en": "Sartorius",
+   "la": "Musculus sartorius",
+   "group": "大腿前群（浅层）",
+   "layer": 30,
+   "region": "thigh",
+   "origin": "髂前上棘",
+   "insertion": "胫骨上端内侧（鹅足）",
+   "innervation": "股神经（L2–L3）",
+   "joints": [
+    "hip",
+    "knee"
+   ],
+   "actions": [
+    {
+     "joint": "hip",
+     "motion": "屈、外展、外旋",
+     "role": "primary"
+    },
+    {
+     "joint": "knee",
+     "motion": "屈",
+     "role": "synergist"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "人体最长的肌。同时屈髋、外展外旋并屈膝，是「盘腿」动作的主动肌。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.gracilis",
+   "zh": "股薄肌",
+   "en": "Gracilis",
+   "la": "Musculus gracilis",
+   "group": "大腿内侧群（浅层）",
+   "layer": 30,
+   "region": "thigh",
+   "origin": "耻骨体与耻骨下支",
+   "insertion": "胫骨上端内侧（鹅足）",
+   "innervation": "闭孔神经（L2–L3）",
+   "joints": [
+    "hip",
+    "knee"
+   ],
+   "actions": [
+    {
+     "joint": "hip",
+     "motion": "内收",
+     "role": "primary"
+    },
+    {
+     "joint": "knee",
+     "motion": "屈",
+     "role": "synergist"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "内收肌群中唯一跨越膝关节者；也是股薄肌肌瓣移植的供体。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.adductor_longus",
+   "zh": "长收肌",
+   "en": "Adductor longus",
+   "la": "Musculus adductor longus",
+   "group": "大腿内侧群（浅层）",
+   "layer": 30,
+   "region": "thigh",
+   "origin": "耻骨体前面（耻骨结节下方）",
+   "insertion": "股骨粗线中 1/3",
+   "innervation": "闭孔神经（L2–L4）",
+   "joints": [
+    "hip"
+   ],
+   "actions": [
+    {
+     "joint": "hip",
+     "motion": "内收",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "大腿内收肌群中最靠前的一条；足球运动员「腹股沟拉伤」的常见部位。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.adductor_brevis",
+   "zh": "短收肌",
+   "en": "Adductor brevis",
+   "la": "Musculus adductor brevis",
+   "group": "大腿内侧群（中层）",
+   "layer": 40,
+   "region": "thigh",
+   "origin": "耻骨体与耻骨下支",
+   "insertion": "股骨粗线上部（耻骨肌线至粗线）",
+   "innervation": "闭孔神经（L2–L4）",
+   "joints": [
+    "hip"
+   ],
+   "actions": [
+    {
+     "joint": "hip",
+     "motion": "内收",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "位于长收肌深面、大收肌浅面；闭孔神经前支经其前面、后支经其后面。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.adductor_minimus",
+   "zh": "小收肌",
+   "en": "Adductor minimus",
+   "la": "Musculus adductor minimus",
+   "group": "大腿内侧群（深层）",
+   "layer": 50,
+   "region": "thigh",
+   "origin": "耻骨下支、坐骨支",
+   "insertion": "股骨粗线内侧唇上份、耻骨肌线",
+   "innervation": "闭孔神经（L3–L4）",
+   "joints": [
+    "hip"
+   ],
+   "actions": [
+    {
+     "joint": "hip",
+     "motion": "内收",
+     "role": "synergist"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "常被视为大收肌上部的独立肌束，大小与存在率个体差异较大。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.pectineus",
+   "zh": "耻骨肌",
+   "en": "Pectineus",
+   "la": "Musculus pectineus",
+   "group": "大腿内侧群（浅层）",
+   "layer": 30,
+   "region": "thigh",
+   "origin": "耻骨梳（耻骨上支）",
+   "insertion": "股骨耻骨肌线（小转子至粗线之间）",
+   "innervation": "股神经（L2–L3），有时兼受闭孔神经支配",
+   "joints": [
+    "hip"
+   ],
+   "actions": [
+    {
+     "joint": "hip",
+     "motion": "内收",
+     "role": "primary"
+    },
+    {
+     "joint": "hip",
+     "motion": "屈",
+     "role": "synergist"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "内收肌群中位置最高；因受股神经支配，解剖上常归入前群讨论。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.gluteus_minimus",
+   "zh": "臀小肌",
+   "en": "Gluteus minimus",
+   "la": "Musculus gluteus minimus",
+   "group": "髋后群（臀肌群·深层）",
+   "layer": 50,
+   "region": "hip",
+   "origin": "髂骨翼外面（臀前、下臀线之间）",
+   "insertion": "股骨大转子前面",
+   "innervation": "臀上神经（L4–S1）",
+   "joints": [
+    "hip"
+   ],
+   "actions": [
+    {
+     "joint": "hip",
+     "motion": "外展",
+     "role": "primary"
+    },
+    {
+     "joint": "hip",
+     "motion": "内旋",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "与臀中肌同为单腿站立时的骨盆稳定器；Trendelenburg 步态的关键肌。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.piriformis",
+   "zh": "梨状肌",
+   "en": "Piriformis",
+   "la": "Musculus piriformis",
+   "group": "髋深群（外旋肌）",
+   "layer": 50,
+   "region": "hip",
+   "origin": "骶骨前面（S2–S4）经坐骨大孔出盆",
+   "insertion": "股骨大转子尖端上缘",
+   "innervation": "骶丛分支（S1–S2）",
+   "joints": [
+    "hip"
+   ],
+   "actions": [
+    {
+     "joint": "hip",
+     "motion": "外旋",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "坐骨神经多从其下方穿出（约 15% 穿肌），是「梨状肌综合征」的解剖基础。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.obturator_internus",
+   "zh": "闭孔内肌",
+   "en": "Obturator internus",
+   "la": "Musculus obturatorius internus",
+   "group": "髋深群（外旋肌）",
+   "layer": 50,
+   "region": "hip",
+   "origin": "闭孔膜内面、坐骨支盆面",
+   "insertion": "股骨大转子内侧面（转子窝）",
+   "innervation": "闭孔内肌神经（L5–S2）",
+   "joints": [
+    "hip"
+   ],
+   "actions": [
+    {
+     "joint": "hip",
+     "motion": "外旋",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "肌腱经坐骨小孔出盆，转折近 90°，与上、下孖肌共同组成「三头肌」样结构。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.quadratus_femoris",
+   "zh": "股方肌",
+   "en": "Quadratus femoris",
+   "la": "Musculus quadratus femoris",
+   "group": "髋深群（外旋肌）",
+   "layer": 50,
+   "region": "hip",
+   "origin": "坐骨结节外侧面",
+   "insertion": "股骨转子间嵴（大转子与小转子之间）",
+   "innervation": "股方肌神经（L4–S1）",
+   "joints": [
+    "hip"
+   ],
+   "actions": [
+    {
+     "joint": "hip",
+     "motion": "外旋",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "短而厚的长方形肌；其下缘是坐骨神经走行的标志。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.popliteus",
+   "zh": "腘肌",
+   "en": "Popliteus",
+   "la": "Musculus popliteus",
+   "group": "小腿后群（深层）",
+   "layer": 50,
+   "region": "leg",
+   "origin": "股骨外侧髁外侧面（腘肌腱）",
+   "insertion": "胫骨后面腘线以上",
+   "innervation": "胫神经（L4–S1）",
+   "joints": [
+    "knee"
+   ],
+   "actions": [
+    {
+     "joint": "knee",
+     "motion": "屈、解锁（内旋）",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "屈膝起始时使胫骨内旋、解除膝关节「锁扣」，被称为膝关节的钥匙。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.plantaris",
+   "zh": "跖肌",
+   "en": "Plantaris",
+   "la": "Musculus plantaris",
+   "group": "小腿后群（浅层）",
+   "layer": 30,
+   "region": "leg",
+   "origin": "股骨外侧髁上线（腓肠肌外侧头内上方）",
+   "insertion": "跟骨结节（经跟腱内侧）",
+   "innervation": "胫神经（L4–S1）",
+   "joints": [
+    "ankle"
+   ],
+   "actions": [
+    {
+     "joint": "ankle",
+     "motion": "跖屈",
+     "role": "synergist"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "肌腹很小、腱极长，约 7% 的人缺如；网球腿（腓肠肌内侧头撕裂）常同时累及。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.tibialis_posterior",
+   "zh": "胫骨后肌",
+   "en": "Tibialis posterior",
+   "la": "Musculus tibialis posterior",
+   "group": "小腿后群（深层）",
+   "layer": 50,
+   "region": "leg",
+   "origin": "胫骨后面、腓骨后面、骨间膜",
+   "insertion": "舟骨粗隆、楔骨、骰骨底与第 2–4 跖骨底",
+   "innervation": "胫神经（L4–L5）",
+   "joints": [
+    "ankle",
+    "foot"
+   ],
+   "actions": [
+    {
+     "joint": "ankle",
+     "motion": "跖屈",
+     "role": "primary"
+    },
+    {
+     "joint": "foot",
+     "motion": "内翻",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "维持足弓最重要的肌；功能不全导致「获得性扁平足」。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.flexor_digitorum_longus",
+   "zh": "趾长屈肌",
+   "en": "Flexor digitorum longus",
+   "la": "Musculus flexor digitorum longus",
+   "group": "小腿后群（深层）",
+   "layer": 50,
+   "region": "leg",
+   "origin": "胫骨后面中 1/3",
+   "insertion": "第 2–5 趾远节趾骨底",
+   "innervation": "胫神经（L5–S1）",
+   "joints": [
+    "toe",
+    "ankle"
+   ],
+   "actions": [
+    {
+     "joint": "toe",
+     "motion": "屈",
+     "role": "primary"
+    },
+    {
+     "joint": "ankle",
+     "motion": "跖屈",
+     "role": "synergist"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "屈第 2–5 趾；其腱在足底与足底方肌、蚓状肌交织。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.flexor_hallucis_longus",
+   "zh": "拇长屈肌",
+   "en": "Flexor hallucis longus",
+   "la": "Musculus flexor hallucis longus",
+   "group": "小腿后群（深层）",
+   "layer": 50,
+   "region": "leg",
+   "origin": "腓骨后面下 2/3、骨间膜",
+   "insertion": "拇趾远节趾骨底",
+   "innervation": "胫神经（L5–S2）",
+   "joints": [
+    "toe",
+    "ankle"
+   ],
+   "actions": [
+    {
+     "joint": "toe",
+     "motion": "屈拇趾",
+     "role": "primary"
+    },
+    {
+     "joint": "ankle",
+     "motion": "跖屈",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "蹬地、踮脚时的重要动力；芭蕾舞者易患「拇长屈肌腱鞘炎」。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.fibularis_longus",
+   "zh": "腓骨长肌",
+   "en": "Fibularis longus",
+   "la": "Musculus fibularis longus",
+   "group": "小腿外侧群",
+   "layer": 30,
+   "region": "leg",
+   "origin": "腓骨外侧面上 2/3、腓骨头",
+   "insertion": "腓骨长肌腱经腓骨肌滑车转至足底，止于第 1 跖骨底与内侧楔骨",
+   "innervation": "腓浅神经（L5–S1）",
+   "joints": [
+    "foot",
+    "ankle"
+   ],
+   "actions": [
+    {
+     "joint": "foot",
+     "motion": "外翻",
+     "role": "primary"
+    },
+    {
+     "joint": "ankle",
+     "motion": "跖屈",
+     "role": "synergist"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "与胫骨前肌形成「腱膜吊带」托住足弓；踝扭伤后常需重点训练。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.fibularis_brevis",
+   "zh": "腓骨短肌",
+   "en": "Fibularis brevis",
+   "la": "Musculus fibularis brevis",
+   "group": "小腿外侧群",
+   "layer": 30,
+   "region": "leg",
+   "origin": "腓骨外侧面下 2/3",
+   "insertion": "第 5 跖骨底粗隆",
+   "innervation": "腓浅神经（L5–S1）",
+   "joints": [
+    "foot"
+   ],
+   "actions": [
+    {
+     "joint": "foot",
+     "motion": "外翻",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "第 5 跖骨底撕脱骨折（Jones 骨折区）与其腱附着相关。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.fibularis_tertius",
+   "zh": "腓骨第三肌",
+   "en": "Fibularis tertius",
+   "la": "Musculus fibularis tertius",
+   "group": "小腿前群",
+   "layer": 30,
+   "region": "leg",
+   "origin": "腓骨前面下 1/3、骨间膜",
+   "insertion": "第 5 跖骨底背侧",
+   "innervation": "腓深神经（L5–S1）",
+   "joints": [
+    "foot"
+   ],
+   "actions": [
+    {
+     "joint": "foot",
+     "motion": "背屈、外翻",
+     "role": "synergist"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "人类特有（与抓握足退化相关），参与足的外翻与背屈。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.extensor_digitorum_longus",
+   "zh": "趾长伸肌",
+   "en": "Extensor digitorum longus",
+   "la": "Musculus extensor digitorum longus",
+   "group": "小腿前群",
+   "layer": 30,
+   "region": "leg",
+   "origin": "胫骨外侧髁、腓骨前面上 2/3、骨间膜",
+   "insertion": "第 2–5 趾中、远节趾骨背侧（趾背腱膜）",
+   "innervation": "腓深神经（L5–S1）",
+   "joints": [
+    "toe",
+    "ankle"
+   ],
+   "actions": [
+    {
+     "joint": "toe",
+     "motion": "伸",
+     "role": "primary"
+    },
+    {
+     "joint": "ankle",
+     "motion": "背屈",
+     "role": "synergist"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "行走摆动期抬脚趾、防绊倒；足下垂时它最先无力。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.extensor_hallucis_longus",
+   "zh": "拇长伸肌",
+   "en": "Extensor hallucis longus",
+   "la": "Musculus extensor hallucis longus",
+   "group": "小腿前群（深层）",
+   "layer": 40,
+   "region": "leg",
+   "origin": "腓骨前面中 1/3、骨间膜",
+   "insertion": "拇趾远节趾骨底背侧",
+   "innervation": "腓深神经（L5–S1）",
+   "joints": [
+    "toe",
+    "ankle"
+   ],
+   "actions": [
+    {
+     "joint": "toe",
+     "motion": "伸拇趾",
+     "role": "primary"
+    },
+    {
+     "joint": "ankle",
+     "motion": "背屈",
+     "role": "synergist"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "查 L5 神经根功能：抗阻伸拇趾是最敏感的体征。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.flexor_accessorius",
+   "zh": "足底方肌",
+   "en": "Quadratus plantae",
+   "la": "Musculus quadratus plantae",
+   "group": "足底（第二层）",
+   "layer": 40,
+   "region": "foot",
+   "origin": "跟骨内侧、外侧（两头）",
+   "insertion": "趾长屈肌腱后外侧缘",
+   "innervation": "足底外侧神经（S1–S3）",
+   "joints": [
+    "toe"
+   ],
+   "actions": [
+    {
+     "joint": "toe",
+     "motion": "协助屈趾（矫正牵拉方向）",
+     "role": "synergist"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "把趾长屈肌腱的斜向拉力「拉直」，使屈趾更有力。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.sternocleidomastoid",
+   "zh": "胸锁乳突肌",
+   "en": "Sternocleidomastoid",
+   "la": "Musculus sternocleidomastoideus",
+   "group": "颈前群（浅层）",
+   "layer": 30,
+   "region": "neck",
+   "origin": "胸骨头：胸骨柄前面；锁骨头：锁骨内侧 1/3 上面",
+   "insertion": "颞骨乳突外侧面、上项线外侧半",
+   "innervation": "副神经（第 XI 对）＋ C2–C3 本体感觉",
+   "joints": [
+    "neck"
+   ],
+   "actions": [
+    {
+     "joint": "neck",
+     "motion": "同侧侧屈、对侧旋转",
+     "role": "primary"
+    },
+    {
+     "joint": "neck",
+     "motion": "双侧屈颈（协同）",
+     "role": "synergist"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "出生时损伤可致「先天性肌性斜颈」；一侧缩短时头偏向同侧、面转向对侧。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.platysma",
+   "zh": "颈阔肌",
+   "en": "Platysma",
+   "la": "Musculus platysma",
+   "group": "颈浅层（皮肌）",
+   "layer": 10,
+   "region": "neck",
+   "origin": "胸大肌与三角肌表面的深筋膜（锁骨下方）",
+   "insertion": "下颌骨下缘、口角与面下部皮肤",
+   "innervation": "面神经颈支（VII）",
+   "joints": [
+    "jaw"
+   ],
+   "actions": [
+    {
+     "joint": "jaw",
+     "motion": "下拉下颌、紧张颈部皮肤",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "属于表情肌（皮肌），由面神经支配而非颈神经；「龇牙」时颈部条索即它。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.superior_rectus",
+   "zh": "上直肌",
+   "en": "Superior rectus",
+   "la": "Musculus rectus superior",
+   "group": "眼外肌",
+   "layer": 50,
+   "region": "head",
+   "origin": "视神经管周围的总腱环（Zinn 环）",
+   "insertion": "巩膜上表面、角膜缘后约 7.5mm（赤道前方）",
+   "innervation": "动眼神经上支（CN III）",
+   "joints": [
+    "eye"
+   ],
+   "actions": [
+    {
+     "joint": "eye",
+     "motion": "上转",
+     "role": "primary"
+    },
+    {
+     "joint": "eye",
+     "motion": "内转",
+     "role": "synergist"
+    },
+    {
+     "joint": "eye",
+     "motion": "内旋",
+     "role": "synergist"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "由于止点在赤道前方且与视轴成 23° 夹角，单纯收缩不是纯上转：还带内转与内旋。上斜肌麻痹时它会把眼位拉成「上转+内旋」。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.inferior_rectus",
+   "zh": "下直肌",
+   "en": "Inferior rectus",
+   "la": "Musculus rectus inferior",
+   "group": "眼外肌",
+   "layer": 50,
+   "region": "head",
+   "origin": "总腱环（Zinn 环）",
+   "insertion": "巩膜下表面、角膜缘后约 6.5mm",
+   "innervation": "动眼神经下支（CN III）",
+   "joints": [
+    "eye"
+   ],
+   "actions": [
+    {
+     "joint": "eye",
+     "motion": "下转",
+     "role": "primary"
+    },
+    {
+     "joint": "eye",
+     "motion": "内转",
+     "role": "synergist"
+    },
+    {
+     "joint": "eye",
+     "motion": "外旋",
+     "role": "synergist"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "与上直肌镜像：下转 + 内转 + 外旋。上睑提肌与它同属 CN III 支配，所以动眼神经麻痹时上睑下垂合并眼球「下外斜」。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.medial_rectus",
+   "zh": "内直肌",
+   "en": "Medial rectus",
+   "la": "Musculus rectus medialis",
+   "group": "眼外肌",
+   "layer": 50,
+   "region": "head",
+   "origin": "总腱环（Zinn 环）",
+   "insertion": "巩膜内表面、角膜缘后约 5.5mm",
+   "innervation": "动眼神经下支（CN III）",
+   "joints": [
+    "eye"
+   ],
+   "actions": [
+    {
+     "joint": "eye",
+     "motion": "内转",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "唯一纯内转的肌，也是眼外肌中力量最大的一条。集合（看近）时双眼内直肌同时收缩。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.lateral_rectus",
+   "zh": "外直肌",
+   "en": "Lateral rectus",
+   "la": "Musculus rectus lateralis",
+   "group": "眼外肌",
+   "layer": 50,
+   "region": "head",
+   "origin": "总腱环（Zinn 环）",
+   "insertion": "巩膜外表面、角膜缘后约 6.9mm",
+   "innervation": "展神经（CN VI）",
+   "joints": [
+    "eye"
+   ],
+   "actions": [
+    {
+     "joint": "eye",
+     "motion": "外转",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "唯一由展神经支配的眼外肌。展神经麻痹 → 内斜视、外转受限，是最常见的单条眼外肌麻痹。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.superior_oblique",
+   "zh": "上斜肌",
+   "en": "Superior oblique",
+   "la": "Musculus obliquus superior",
+   "group": "眼外肌",
+   "layer": 50,
+   "region": "head",
+   "origin": "蝶骨体（视神经管内上方）",
+   "insertion": "经滑车转折后止于巩膜上外侧、赤道后方",
+   "innervation": "滑车神经（CN IV）",
+   "joints": [
+    "eye"
+   ],
+   "actions": [
+    {
+     "joint": "eye",
+     "motion": "下转（内收位）",
+     "role": "primary"
+    },
+    {
+     "joint": "eye",
+     "motion": "内旋",
+     "role": "primary"
+    },
+    {
+     "joint": "eye",
+     "motion": "外转",
+     "role": "synergist"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "唯一由滑车神经支配。止点在赤道后方，作用被滑车「翻转」：内收位上转时它负责下转，所以下楼梯要它。麻痹时典型主诉是「下楼看不清台阶」。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.inferior_oblique",
+   "zh": "下斜肌",
+   "en": "Inferior oblique",
+   "la": "Musculus obliquus inferior",
+   "group": "眼外肌",
+   "layer": 50,
+   "region": "head",
+   "origin": "眶底前内侧（上颌骨眶面、泪骨后方）",
+   "insertion": "巩膜下外侧、赤道后方",
+   "innervation": "动眼神经下支（CN III）",
+   "joints": [
+    "eye"
+   ],
+   "actions": [
+    {
+     "joint": "eye",
+     "motion": "上转（内收位）",
+     "role": "primary"
+    },
+    {
+     "joint": "eye",
+     "motion": "外旋",
+     "role": "primary"
+    },
+    {
+     "joint": "eye",
+     "motion": "外转",
+     "role": "synergist"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "唯一起点在眶前部的眼外肌，也是唯一不发自总腱环的。它和上斜肌互为拮抗（上转/下转、外旋/内旋）。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.levator_palpebrae_superioris",
+   "zh": "上睑提肌",
+   "en": "Levator palpebrae superioris",
+   "la": "Musculus levator palpebrae superioris",
+   "group": "眼外肌（提睑）",
+   "layer": 40,
+   "region": "head",
+   "origin": "蝶骨小翼、视神经管上方",
+   "insertion": "上睑板前面及睑皮肤（经腱膜）",
+   "innervation": "动眼神经上支（CN III）；上睑平滑肌部分为交感神经",
+   "joints": [
+    "eye"
+   ],
+   "actions": [
+    {
+     "joint": "eye",
+     "motion": "提上睑",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "与上直肌同行同神经。其深面的 Müller 肌（交感）负责「惊恐睁眼」；交感通路受损 → 轻度上睑下垂（Horner 征）。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.cricothyroid",
+   "zh": "环甲肌",
+   "en": "Cricothyroid",
+   "la": "Musculus cricothyroideus",
+   "group": "喉内肌（声门外）",
+   "layer": 50,
+   "region": "neck",
+   "origin": "环状软骨弓前外侧面",
+   "insertion": "甲状软骨下缘与下角",
+   "innervation": "喉上神经外支（CN X）",
+   "joints": [
+    "larynx"
+   ],
+   "actions": [
+    {
+     "joint": "larynx",
+     "motion": "拉长声带、升高音调",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "唯一由喉上神经（而非喉返神经）支配的喉内肌。它前倾甲状软骨、拉长声带，是「唱高音」的主力；喉返神经麻痹时它仍工作，所以声带还能被动拉紧。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.posterior_crico_arytenoid",
+   "zh": "环杓后肌",
+   "en": "Posterior crico-arytenoid",
+   "la": "Musculus crico-arytenoideus posterior",
+   "group": "喉内肌",
+   "layer": 50,
+   "region": "neck",
+   "origin": "环状软骨板后面（两侧凹陷处）",
+   "insertion": "杓状软骨肌突",
+   "innervation": "喉返神经（CN X）",
+   "joints": [
+    "larynx"
+   ],
+   "actions": [
+    {
+     "joint": "larynx",
+     "motion": "开大声门（外展声带）",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "唯一能开大声门的肌 —— 双侧麻痹即刻窒息，是喉返神经损伤最危险的后果。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.lateral_crico_arytenoid",
+   "zh": "环杓侧肌",
+   "en": "Lateral crico-arytenoid",
+   "la": "Musculus crico-arytenoideus lateralis",
+   "group": "喉内肌",
+   "layer": 50,
+   "region": "neck",
+   "origin": "环状软骨弓上缘外侧面",
+   "insertion": "杓状软骨肌突",
+   "innervation": "喉返神经（CN X）",
+   "joints": [
+    "larynx"
+   ],
+   "actions": [
+    {
+     "joint": "larynx",
+     "motion": "闭合声门（内收声带）",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "与环杓后肌在同一个肌突上形成力偶：一个拉向前内（闭合），一个拉向后外（开大）。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.transverse_arytenoid",
+   "zh": "杓横肌",
+   "en": "Transverse arytenoid",
+   "la": "Musculus arytenoideus transversus",
+   "group": "喉内肌",
+   "layer": 50,
+   "region": "neck",
+   "origin": "一侧杓状软骨后面",
+   "insertion": "对侧杓状软骨后面",
+   "innervation": "喉返神经（CN X）",
+   "joints": [
+    "larynx"
+   ],
+   "actions": [
+    {
+     "joint": "larynx",
+     "motion": "靠拢两侧杓状软骨",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "喉内唯一的「不成对」横走肌，负责关闭声门后部（软骨部）。用力发声、屏气时它先收紧。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.oblique_arytenoid",
+   "zh": "杓斜肌",
+   "en": "Oblique arytenoid",
+   "la": "Musculus arytenoideus obliquus",
+   "group": "喉内肌",
+   "layer": 50,
+   "region": "neck",
+   "origin": "一侧杓状软骨肌突",
+   "insertion": "对侧杓状软骨尖",
+   "innervation": "喉返神经（CN X）",
+   "joints": [
+    "larynx"
+   ],
+   "actions": [
+    {
+     "joint": "larynx",
+     "motion": "缩小喉口",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "部分纤维延续到会厌侧缘（杓会厌肌），共同在吞咽时把喉口「收成一个小孔」，防止误吸。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.thyro_arytenoid",
+   "zh": "甲杓肌",
+   "en": "Thyro-arytenoid",
+   "la": "Musculus thyroarytenoideus",
+   "group": "喉内肌",
+   "layer": 50,
+   "region": "neck",
+   "origin": "甲状软骨板内面下部（前连合附近）",
+   "insertion": "杓状软骨外侧面与声带突",
+   "innervation": "喉返神经（CN X）",
+   "joints": [
+    "larynx"
+   ],
+   "actions": [
+    {
+     "joint": "larynx",
+     "motion": "缩短、松弛声带",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "与环甲肌拮抗：环甲肌拉长（升调），甲杓肌缩短（降调、放松）。它也是「屏气用力」时关闭声门的主力之一。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.vocalis",
+   "zh": "声带肌",
+   "en": "Vocalis",
+   "la": "Musculus vocalis",
+   "group": "喉内肌（甲杓肌内侧部）",
+   "layer": 50,
+   "region": "neck",
+   "origin": "甲状软骨前连合内面",
+   "insertion": "杓状软骨声带突及声韧带",
+   "innervation": "喉返神经（CN X）",
+   "joints": [
+    "larynx"
+   ],
+   "actions": [
+    {
+     "joint": "larynx",
+     "motion": "调节声带张力与厚度",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "实际上就是甲杓肌最内侧的肌束，紧贴声韧带。它做「微调」：拉紧局部节段改变振动频率，是嗓音精细控制（颤音、气声）的基础。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.aryepiglotticus",
+   "zh": "杓会厌肌",
+   "en": "Ary-epiglottic",
+   "la": "Musculus aryepiglotticus",
+   "group": "喉内肌",
+   "layer": 50,
+   "region": "neck",
+   "origin": "杓状软骨尖（杓斜肌延续）",
+   "insertion": "会厌侧缘",
+   "innervation": "喉返神经（CN X）",
+   "joints": [
+    "larynx"
+   ],
+   "actions": [
+    {
+     "joint": "larynx",
+     "motion": "关闭喉口",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "构成杓会厌襞的肌性部分。吞咽时会厌被它向下拉、喉口收窄，是气道保护的最后一道肌性闸门。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.constrictor_muscle_of_pharynx",
+   "zh": "咽缩肌",
+   "en": "Pharyngeal constrictor",
+   "la": "Musculus constrictor pharyngis",
+   "group": "咽肌（上/中/下）",
+   "layer": 50,
+   "region": "neck",
+   "origin": "上：翼突下颌缝与下颌骨；中：舌骨大角与茎突舌骨韧带；下：环状软骨与甲状软骨",
+   "insertion": "后正中咽缝（三层依次叠瓦状止于咽后壁）",
+   "innervation": "咽丛（CN X 经迷走神经咽支）",
+   "joints": [
+    "pharynx"
+   ],
+   "actions": [
+    {
+     "joint": "pharynx",
+     "motion": "自上而下收缩推送食团",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "三层像叠瓦一样从上往下依次收缩，形成「蠕动」。下缩肌的下缘就是食管上括约肌（环咽肌），吞咽时它必须松开，不松就是吞咽困难。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.stylopharyngeus",
+   "zh": "茎突咽肌",
+   "en": "Stylopharyngeus",
+   "la": "Musculus stylopharyngeus",
+   "group": "咽肌（纵行）",
+   "layer": 50,
+   "region": "neck",
+   "origin": "颞骨茎突根部",
+   "insertion": "咽侧壁（甲状软骨后缘）",
+   "innervation": "舌咽神经（CN IX）",
+   "joints": [
+    "pharynx"
+   ],
+   "actions": [
+    {
+     "joint": "pharynx",
+     "motion": "上提咽与喉",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "唯一由舌咽神经支配的肌。它把咽「提起来」迎接食团，是吞第一口时的关键；CN IX 损伤会出现吞咽启动困难。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.salpingopharyngeus",
+   "zh": "咽鼓管咽肌",
+   "en": "Salpingopharyngeus",
+   "la": "Musculus salpingopharyngeus",
+   "group": "咽肌（纵行）",
+   "layer": 50,
+   "region": "neck",
+   "origin": "咽鼓管软骨内侧端",
+   "insertion": "咽侧壁（与腭咽肌融合）",
+   "innervation": "咽丛（CN X）",
+   "joints": [
+    "pharynx"
+   ],
+   "actions": [
+    {
+     "joint": "pharynx",
+     "motion": "开放咽鼓管",
+     "role": "synergist"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "吞咽或打哈欠时把咽鼓管口拉开、平衡中耳压力 —— 坐飞机耳鸣时「吞口水」就是靠它。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.palatopharyngeus",
+   "zh": "腭咽肌",
+   "en": "Palatopharyngeus",
+   "la": "Musculus palatopharyngeus",
+   "group": "腭肌",
+   "layer": 50,
+   "region": "neck",
+   "origin": "硬腭后缘与腭腱膜",
+   "insertion": "咽侧壁、甲状软骨后缘",
+   "innervation": "咽丛（CN X）",
+   "joints": [
+    "pharynx"
+   ],
+   "actions": [
+    {
+     "joint": "pharynx",
+     "motion": "缩小咽峡、上提咽",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "构成腭咽弓。它和腭帆提肌一起把鼻咽「关掉」，否则吞咽时食物会从鼻子返流。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.levator_veli_palatini",
+   "zh": "腭帆提肌",
+   "en": "Levator veli palatini",
+   "la": "Musculus levator veli palatini",
+   "group": "腭肌",
+   "layer": 50,
+   "region": "neck",
+   "origin": "颞骨岩部尖端、咽鼓管软骨部",
+   "insertion": "软腭腱膜（中线交叉）",
+   "innervation": "咽丛（CN X，经咽支）",
+   "joints": [
+    "palate"
+   ],
+   "actions": [
+    {
+     "joint": "palate",
+     "motion": "上提软腭",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "发声时抬高软腭封闭鼻咽，是「说话不带鼻音」的肌肉；它力量不足（腭裂术后）就是开放性鼻音。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.tensor_veli_palatini",
+   "zh": "腭帆张肌",
+   "en": "Tensor veli palatini",
+   "la": "Musculus tensor veli palatini",
+   "group": "腭肌",
+   "layer": 50,
+   "region": "neck",
+   "origin": "蝶骨翼突舟状窝、咽鼓管软骨",
+   "insertion": "绕翼突钩转折后止于腭腱膜",
+   "innervation": "下颌神经（CN V3）",
+   "joints": [
+    "palate"
+   ],
+   "actions": [
+    {
+     "joint": "palate",
+     "motion": "紧张软腭、开放咽鼓管",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "唯一由三叉神经支配的腭肌（其余都是咽丛）。它绕过翼突钩像「滑轮」，收缩时把软腭拉平，同时拉开咽鼓管。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.uvular_muscle",
+   "zh": "悬雍垂肌",
+   "en": "Uvular muscle",
+   "la": "Musculus uvulae",
+   "group": "腭肌",
+   "layer": 50,
+   "region": "neck",
+   "origin": "硬腭后鼻棘、腭腱膜",
+   "insertion": "悬雍垂黏膜下",
+   "innervation": "咽丛（CN X）",
+   "joints": [
+    "palate"
+   ],
+   "actions": [
+    {
+     "joint": "palate",
+     "motion": "缩短悬雍垂",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "成对的小肌，收缩时把悬雍垂变短变粗，帮助封闭鼻咽。它缺如或短小是打鼾的解剖因素之一。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.digastric",
+   "zh": "二腹肌",
+   "en": "Digastric",
+   "la": "Musculus digastricus",
+   "group": "舌骨上肌群",
+   "layer": 30,
+   "region": "neck",
+   "origin": "前腹：下颌骨二腹肌窝；后腹：颞骨乳突切迹",
+   "insertion": "中间腱（经筋膜环系于舌骨体侧方）",
+   "innervation": "前腹：下颌舌骨肌神经（CN V3）；后腹：面神经（CN VII）",
+   "joints": [
+    "jaw",
+    "hyoid"
+   ],
+   "actions": [
+    {
+     "joint": "jaw",
+     "motion": "下降下颌（张口）",
+     "role": "primary"
+    },
+    {
+     "joint": "hyoid",
+     "motion": "上提舌骨",
+     "role": "synergist"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "同一条肌由两根不同的脑神经支配（前腹 V3、后腹 VII）是胚胎发生留下的证据：前腹来自第一鳃弓，后腹来自第二鳃弓。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.mylohyoid",
+   "zh": "下颌舌骨肌",
+   "en": "Mylohyoid",
+   "la": "Musculus mylohyoideus",
+   "group": "舌骨上肌群（口底）",
+   "layer": 40,
+   "region": "neck",
+   "origin": "下颌骨内面下颌舌骨线",
+   "insertion": "舌骨体与正中缝",
+   "innervation": "下颌舌骨肌神经（CN V3）",
+   "joints": [
+    "jaw",
+    "hyoid"
+   ],
+   "actions": [
+    {
+     "joint": "jaw",
+     "motion": "下降下颌",
+     "role": "synergist"
+    },
+    {
+     "joint": "hyoid",
+     "motion": "上提舌骨与口底",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "构成口腔底的「地板」。吞咽时它先收缩把口底抬起、把食团推向咽部 —— 这一下是吞咽反射的起点。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.geniohyoid",
+   "zh": "颏舌骨肌",
+   "en": "Geniohyoid",
+   "la": "Musculus geniohyoideus",
+   "group": "舌骨上肌群",
+   "layer": 40,
+   "region": "neck",
+   "origin": "下颌骨颏棘（下颌联合后面）",
+   "insertion": "舌骨体上缘",
+   "innervation": "C1 经舌下神经（CN XII）",
+   "joints": [
+    "hyoid",
+    "jaw"
+   ],
+   "actions": [
+    {
+     "joint": "hyoid",
+     "motion": "前移、上提舌骨",
+     "role": "primary"
+    },
+    {
+     "joint": "jaw",
+     "motion": "下降下颌",
+     "role": "synergist"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "它把舌骨向前拉，从而为气道「开门」—— 睡眠呼吸暂停患者这条肌张力下降时舌根后坠、气道塌陷。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.stylohyoid",
+   "zh": "茎突舌骨肌",
+   "en": "Stylohyoid",
+   "la": "Musculus stylohyoideus",
+   "group": "舌骨上肌群",
+   "layer": 40,
+   "region": "neck",
+   "origin": "颞骨茎突中段",
+   "insertion": "舌骨体与舌骨大角交界处（跨过二腹肌中间腱）",
+   "innervation": "面神经（CN VII）",
+   "joints": [
+    "hyoid"
+   ],
+   "actions": [
+    {
+     "joint": "hyoid",
+     "motion": "后拉、上提舌骨",
+     "role": "synergist"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "与二腹肌后腹伴行，同属第二鳃弓、同由面神经支配。它把舌骨向后上方拉，稳定吞咽时的舌骨位置。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.sternohyoid",
+   "zh": "胸骨舌骨肌",
+   "en": "Sternohyoid",
+   "la": "Musculus sternohyoideus",
+   "group": "舌骨下肌群（带状肌）",
+   "layer": 30,
+   "region": "neck",
+   "origin": "胸骨柄后面、锁骨内侧端",
+   "insertion": "舌骨体下缘",
+   "innervation": "颈袢（C1–C3，经舌下神经降支）",
+   "joints": [
+    "hyoid"
+   ],
+   "actions": [
+    {
+     "joint": "hyoid",
+     "motion": "下降舌骨",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "舌骨下肌群像「锚链」把舌骨固定在胸骨上，发声与吞咽时提供稳定支点。它表面就是颈白线，气管切开的入路。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.omohyoid",
+   "zh": "肩胛舌骨肌",
+   "en": "Omohyoid",
+   "la": "Musculus omohyoideus",
+   "group": "舌骨下肌群（带状肌）",
+   "layer": 30,
+   "region": "neck",
+   "origin": "肩胛骨上缘与肩胛上横韧带",
+   "insertion": "舌骨体下缘（经中间腱转折）",
+   "innervation": "颈袢（C1–C3）",
+   "joints": [
+    "hyoid"
+   ],
+   "actions": [
+    {
+     "joint": "hyoid",
+     "motion": "下降舌骨",
+     "role": "synergist"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "颈部的「解剖地标」：它斜跨颈侧，把颈部分成颈前三角与颈后三角 —— 也是颈清扫分区的边界。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.sternothyroid",
+   "zh": "胸骨甲状肌",
+   "en": "Sternothyroid",
+   "la": "Musculus sternothyroideus",
+   "group": "舌骨下肌群（带状肌）",
+   "layer": 40,
+   "region": "neck",
+   "origin": "胸骨柄后面、第 1 肋软骨",
+   "insertion": "甲状软骨斜线",
+   "innervation": "颈袢（C1–C3）",
+   "joints": [
+    "larynx"
+   ],
+   "actions": [
+    {
+     "joint": "larynx",
+     "motion": "下降喉",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "它把喉整体向下拉，是发声时「稳住喉位」的肌。甲状腺手术时它被牵开，术后声音低沉常与它和喉上神经外支受损有关。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.thyrohyoid",
+   "zh": "甲状舌骨肌",
+   "en": "Thyrohyoid",
+   "la": "Musculus thyrohyoideus",
+   "group": "舌骨下肌群（带状肌）",
+   "layer": 40,
+   "region": "neck",
+   "origin": "甲状软骨斜线",
+   "insertion": "舌骨大角下缘",
+   "innervation": "C1 经舌下神经（CN XII）",
+   "joints": [
+    "hyoid",
+    "larynx"
+   ],
+   "actions": [
+    {
+     "joint": "hyoid",
+     "motion": "下降舌骨",
+     "role": "primary"
+    },
+    {
+     "joint": "larynx",
+     "motion": "上提喉",
+     "role": "synergist"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "看上去是舌骨下肌，神经却是 C1 经舌下神经（不是颈袢）—— 因为它与颏舌骨肌同源，属于「舌骨上」的胚胎群。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.genioglossus",
+   "zh": "颏舌肌",
+   "en": "Genioglossus",
+   "la": "Musculus genioglossus",
+   "group": "舌内/外肌",
+   "layer": 50,
+   "region": "head",
+   "origin": "下颌骨颏棘上部",
+   "insertion": "舌背与舌骨体（呈扇形散开）",
+   "innervation": "舌下神经（CN XII）",
+   "joints": [
+    "tongue"
+   ],
+   "actions": [
+    {
+     "joint": "tongue",
+     "motion": "前伸（双侧）、推向对侧（单侧）",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "维持气道开放的关键肌 —— 睡眠时它张力下降，舌根后坠就是打鼾与阻塞性呼吸暂停的主因。「伸舌偏患侧」是舌下神经麻痹的体征。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.hyoglossus",
+   "zh": "舌骨舌肌",
+   "en": "Hyoglossus",
+   "la": "Musculus hyoglossus",
+   "group": "舌内/外肌",
+   "layer": 50,
+   "region": "head",
+   "origin": "舌骨大角与舌骨体",
+   "insertion": "舌侧缘后部",
+   "innervation": "舌下神经（CN XII）",
+   "joints": [
+    "tongue"
+   ],
+   "actions": [
+    {
+     "joint": "tongue",
+     "motion": "下降、后缩舌",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "舌外肌里唯一「主要往下拉」的。它与颏舌肌在矢状面上互为拮抗，共同决定舌的上下位置。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.longus_capitis",
+   "zh": "头长肌",
+   "en": "Longus capitis",
+   "la": "Musculus longus capitis",
+   "group": "椎前肌（颈深屈肌）",
+   "layer": 50,
+   "region": "neck",
+   "origin": "C3–C6 横突前结节",
+   "insertion": "枕骨基底部下面",
+   "innervation": "颈神经前支（C1–C3）",
+   "joints": [
+    "neck"
+   ],
+   "actions": [
+    {
+     "joint": "neck",
+     "motion": "屈头颈",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "和颈长肌一起构成「颈深屈肌群」。它们把颈椎前凸「拉直」，是头前伸姿势（手机颈）最先变弱的一组肌。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.longus_colli",
+   "zh": "颈长肌",
+   "en": "Longus colli",
+   "la": "Musculus longus colli",
+   "group": "椎前肌（颈深屈肌）",
+   "layer": 50,
+   "region": "neck",
+   "origin": "T1–T3 椎体前面、C5–C7 横突前结节",
+   "insertion": "C1 前弓、C2–C4 椎体前面",
+   "innervation": "颈神经前支（C2–C6）",
+   "joints": [
+    "neck"
+   ],
+   "actions": [
+    {
+     "joint": "neck",
+     "motion": "屈颈、稳定颈椎",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "分垂直、上斜、下斜三部分，紧贴颈椎前面。颈椎过伸损伤时它容易被拉伤，也是颈前路手术的解剖标志（椎前筋膜深面）。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.rectus_capitis_anterior",
+   "zh": "头前直肌",
+   "en": "Rectus capitis anterior",
+   "la": "Musculus rectus capitis anterior",
+   "group": "枕下肌（前组）",
+   "layer": 50,
+   "region": "neck",
+   "origin": "C1 横突前面与后弓",
+   "insertion": "枕骨基底部下面",
+   "innervation": "C1–C2 神经前支",
+   "joints": [
+    "neck"
+   ],
+   "actions": [
+    {
+     "joint": "neck",
+     "motion": "屈寰枕关节（点头）",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "极短的一块肌，专管「点头」这个动作（寰枕关节）。长期低头后它常缩短，是颈源性头痛的源头之一。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.rectus_capitis_lateralis",
+   "zh": "头外侧直肌",
+   "en": "Rectus capitis lateralis",
+   "la": "Musculus rectus capitis lateralis",
+   "group": "枕下肌（前组）",
+   "layer": 50,
+   "region": "neck",
+   "origin": "C1 横突上面",
+   "insertion": "枕骨颈静脉突",
+   "innervation": "C1–C2 神经前支",
+   "joints": [
+    "neck"
+   ],
+   "actions": [
+    {
+     "joint": "neck",
+     "motion": "侧屈头（寰枕关节）",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "位于寰枕关节外侧，紧邻椎动脉与颈静脉孔。它的位置比功能更重要 —— 是判断枕下三角边界的标志。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.rectus_capitis_posterior_major",
+   "zh": "头后大直肌",
+   "en": "Rectus capitis posterior major",
+   "la": "Musculus rectus capitis posterior major",
+   "group": "枕下肌（后组）",
+   "layer": 50,
+   "region": "neck",
+   "origin": "C2 棘突",
+   "insertion": "枕骨下项线外侧部",
+   "innervation": "枕下神经（C1 后支）",
+   "joints": [
+    "neck"
+   ],
+   "actions": [
+    {
+     "joint": "neck",
+     "motion": "伸头、同侧旋转",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "与头下斜肌、头上斜肌围成「枕下三角」，三角内有椎动脉与枕下神经。它富含本体感受器，是颈椎位置觉的主力。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.rectus_capitis_posterior_minor",
+   "zh": "头后小直肌",
+   "en": "Rectus capitis posterior minor",
+   "la": "Musculus rectus capitis posterior minor",
+   "group": "枕下肌（后组）",
+   "layer": 50,
+   "region": "neck",
+   "origin": "C1 后结节",
+   "insertion": "枕骨下项线内侧部",
+   "innervation": "枕下神经（C1 后支）",
+   "joints": [
+    "neck"
+   ],
+   "actions": [
+    {
+     "joint": "neck",
+     "motion": "伸头",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "有一束纤维穿过硬脑膜连到脊髓被膜（myodural bridge），参与调节脑脊液压力 —— 这是头痛与颈痛相关的一个解剖基础。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.obliquus_capitis_superior",
+   "zh": "头上斜肌",
+   "en": "Obliquus capitis superior",
+   "la": "Musculus obliquus capitis superior",
+   "group": "枕下肌（后组）",
+   "layer": 50,
+   "region": "neck",
+   "origin": "C1 横突上面",
+   "insertion": "枕骨上、下项线之间",
+   "innervation": "枕下神经（C1 后支）",
+   "joints": [
+    "neck"
+   ],
+   "actions": [
+    {
+     "joint": "neck",
+     "motion": "伸头、同侧侧屈",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "枕下三角的后外侧边。它与头下斜肌在 C1 横突上形成力偶，让寰枕关节做小幅度的「点头-仰头」微调。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.obliquus_capitis_inferior",
+   "zh": "头下斜肌",
+   "en": "Obliquus capitis inferior",
+   "la": "Musculus obliquus capitis inferior",
+   "group": "枕下肌（后组）",
+   "layer": 50,
+   "region": "neck",
+   "origin": "C2 棘突",
+   "insertion": "C1 横突下面",
+   "innervation": "枕下神经（C1 后支）",
+   "joints": [
+    "neck"
+   ],
+   "actions": [
+    {
+     "joint": "neck",
+     "motion": "同侧旋转寰椎（转头）",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "唯一不连到枕骨的枕下肌，专管寰枢关节旋转 —— 人「转头看侧面」时 50% 的旋转由它带动。也是最粗壮的枕下肌。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.splenius_capitis",
+   "zh": "头夹肌",
+   "en": "Splenius capitis",
+   "la": "Musculus splenius capitis",
+   "group": "颈后群（浅层）",
+   "layer": 40,
+   "region": "neck",
+   "origin": "C7–T3 棘突与项韧带下半",
+   "insertion": "颞骨乳突、枕骨上项线外侧",
+   "innervation": "颈神经后支（C3–C4）",
+   "joints": [
+    "neck"
+   ],
+   "actions": [
+    {
+     "joint": "neck",
+     "motion": "伸颈、同侧旋转与侧屈",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "与对侧胸锁乳突肌组成「斜颈」的力偶对。单侧紧张时头转向同侧并侧屈 —— 落枕的典型姿势。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.splenius_cervicis",
+   "zh": "颈夹肌",
+   "en": "Splenius cervicis",
+   "la": "Musculus splenius cervicis",
+   "group": "颈后群（浅层）",
+   "layer": 40,
+   "region": "neck",
+   "origin": "T3–T6 棘突",
+   "insertion": "C1–C3 横突后结节",
+   "innervation": "颈神经后支（C5–C6）",
+   "joints": [
+    "neck"
+   ],
+   "actions": [
+    {
+     "joint": "neck",
+     "motion": "伸颈、同侧旋转",
+     "role": "synergist"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "在头夹肌深面、与之平行。它止在下颈椎横突，所以更多是「稳住下颈段」，而不是像头夹肌那样直接动头。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.external_intercostal",
+   "zh": "肋间外肌",
+   "en": "External intercostal",
+   "la": "Musculi intercostales externi",
+   "group": "胸壁肌（肋间）",
+   "layer": 30,
+   "region": "chest",
+   "origin": "上位肋下缘（肋结节至肋软骨交界）",
+   "insertion": "下位肋上缘",
+   "innervation": "肋间神经（T1–T11）",
+   "joints": [
+    "rib"
+   ],
+   "actions": [
+    {
+     "joint": "rib",
+     "motion": "提肋（吸气）",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "纤维方向「从前上到后下」（手插口袋方向）。平静吸气主要靠膈肌，它在用力吸气时才明显参与。肋软骨段缺如，由肋间内膜替代。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.internal_intercostal",
+   "zh": "肋间内肌",
+   "en": "Internal intercostal",
+   "la": "Musculi intercostales interni",
+   "group": "胸壁肌（肋间）",
+   "layer": 40,
+   "region": "chest",
+   "origin": "上位肋肋沟下缘、肋间嵴",
+   "insertion": "下位肋上缘",
+   "innervation": "肋间神经（T1–T11）",
+   "joints": [
+    "rib"
+   ],
+   "actions": [
+    {
+     "joint": "rib",
+     "motion": "降肋（用力呼气）",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "纤维与肋间外肌垂直（「手插后裤袋」方向）。用力呼气（咳嗽、吹气）时才主导，平静呼气靠弹性回缩。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.innermost_intercostal",
+   "zh": "肋间最内肌",
+   "en": "Innermost intercostal",
+   "la": "Musculi intercostales intimi",
+   "group": "胸壁肌（肋间）",
+   "layer": 50,
+   "region": "chest",
+   "origin": "上位肋肋沟内侧",
+   "insertion": "下位肋上缘",
+   "innervation": "肋间神经（T1–T11）",
+   "joints": [
+    "rib"
+   ],
+   "actions": [
+    {
+     "joint": "rib",
+     "motion": "降肋（呼气）",
+     "role": "synergist"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "第四层肋间肌（前三层是外、内、最内）。它与肋间内肌纤维方向相同但被肋间血管神经束隔开 —— 胸穿时「贴着下位肋上缘」就是为了避开这一束。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.levatores_costarum_breves",
+   "zh": "提肋短肌",
+   "en": "Levatores costarum breves",
+   "la": "Musculi levatores costarum breves",
+   "group": "胸壁肌（提肋）",
+   "layer": 50,
+   "region": "chest",
+   "origin": "T1–T11 横突",
+   "insertion": "下一位肋外面（肋角附近）",
+   "innervation": "肋间神经（T1–T11）",
+   "joints": [
+    "rib"
+   ],
+   "actions": [
+    {
+     "joint": "rib",
+     "motion": "提肋（吸气）",
+     "role": "synergist"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "每根胸椎横突都伸出一束到下一根肋。它们同时有「侧屈脊柱」的作用，是肋间肌与椎旁肌之间的过渡结构。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.levatores_costarum_longi",
+   "zh": "提肋长肌",
+   "en": "Levatores costarum longi",
+   "la": "Musculi levatores costarum longi",
+   "group": "胸壁肌（提肋）",
+   "layer": 50,
+   "region": "chest",
+   "origin": "T1–T11 横突",
+   "insertion": "下二位肋外面（跨过一根肋）",
+   "innervation": "肋间神经（T1–T11）",
+   "joints": [
+    "rib"
+   ],
+   "actions": [
+    {
+     "joint": "rib",
+     "motion": "提肋（吸气）",
+     "role": "synergist"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "只在下胸段存在（跨两根肋）。解剖变异较多，有时被并入肋间外肌。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.transversus_thoracis",
+   "zh": "胸横肌",
+   "en": "Transversus thoracis",
+   "la": "Musculus transversus thoracis",
+   "group": "胸壁肌（前壁深层）",
+   "layer": 50,
+   "region": "chest",
+   "origin": "胸骨体与剑突后面",
+   "insertion": "第 2–6 肋软骨内面",
+   "innervation": "肋间神经（T2–T6）",
+   "joints": [
+    "rib"
+   ],
+   "actions": [
+    {
+     "joint": "rib",
+     "motion": "降肋（用力呼气）",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "贴在胸骨后面呈扇形散开。它与腹横肌、腹直肌后鞘在同一层，是「呼气肌」在胸壁的代表。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.subclavius",
+   "zh": "锁骨下肌",
+   "en": "Subclavius",
+   "la": "Musculus subclavius",
+   "group": "胸壁肌（锁骨下）",
+   "layer": 40,
+   "region": "shoulder",
+   "origin": "第 1 肋软骨与第 1 肋",
+   "insertion": "锁骨中 1/3 下面（锁骨下肌沟）",
+   "innervation": "锁骨下肌神经（C5–C6，臂丛上干分支）",
+   "joints": [
+    "shoulder"
+   ],
+   "actions": [
+    {
+     "joint": "shoulder",
+     "motion": "下降锁骨、稳定胸锁关节",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "一块「垫子」：它缓冲锁骨对臂丛与锁骨下血管的压迫。它和胸小肌一起把肩带向下向内拉，是圆肩姿势的参与者。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.serratus_posterior_superior",
+   "zh": "上后锯肌",
+   "en": "Serratus posterior superior",
+   "la": "Musculus serratus posterior superior",
+   "group": "背部肌（第二层）",
+   "layer": 40,
+   "region": "back",
+   "origin": "C7–T3 棘突与项韧带",
+   "insertion": "第 2–5 肋外面（肋角外侧）",
+   "innervation": "肋间神经（T1–T4）",
+   "joints": [
+    "rib"
+   ],
+   "actions": [
+    {
+     "joint": "rib",
+     "motion": "提肋（吸气）",
+     "role": "synergist"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "纤维方向与肋间外肌一致（向前下），属「吸气肌」。曾被归为「背部」肌，其实功能上是胸壁肌 —— 神经支配（肋间神经）说明了它的身份。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.serratus_posterior_inferior",
+   "zh": "下后锯肌",
+   "en": "Serratus posterior inferior",
+   "la": "Musculus serratus posterior inferior",
+   "group": "背部肌（第二层）",
+   "layer": 40,
+   "region": "back",
+   "origin": "T11–L2 棘突与胸腰筋膜",
+   "insertion": "第 9–12 肋外面",
+   "innervation": "肋间神经（T9–T12）",
+   "joints": [
+    "rib"
+   ],
+   "actions": [
+    {
+     "joint": "rib",
+     "motion": "降肋（呼气）",
+     "role": "synergist"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "与上后锯肌方向相反（向前上），属呼气肌。它与胸腰筋膜相连，腰椎旋转时会被牵拉 —— 是下背痛常被忽略的一块。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.abductor_digiti_minimi_of_hand",
+   "zh": "小指展肌",
+   "en": "Abductor digiti minimi of hand",
+   "la": "Musculus abductor digiti minimi manus",
+   "group": "手肌（小鱼际）",
+   "layer": 40,
+   "region": "hand",
+   "origin": "豌豆骨、屈肌支持带",
+   "insertion": "小指近节指骨底尺侧",
+   "innervation": "尺神经深支（C8–T1）",
+   "joints": [
+    "finger"
+   ],
+   "actions": [
+    {
+     "joint": "finger",
+     "motion": "外展小指",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "小鱼际最表浅的一块。尺神经在 Guyon 管受压时它最先萎缩 —— 小指外侧塌陷是早期体征。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.flexor_digiti_minimi_brevis_of_hand",
+   "zh": "小指短屈肌",
+   "en": "Flexor digiti minimi brevis of hand",
+   "la": "Musculus flexor digiti minimi brevis manus",
+   "group": "手肌（小鱼际）",
+   "layer": 40,
+   "region": "hand",
+   "origin": "钩骨钩、屈肌支持带",
+   "insertion": "小指近节指骨底",
+   "innervation": "尺神经深支（C8–T1）",
+   "joints": [
+    "finger"
+   ],
+   "actions": [
+    {
+     "joint": "finger",
+     "motion": "屈小指掌指关节",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "常与小指展肌有纤维融合。它只屈掌指关节，指间关节由指深屈肌负责。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.opponens_digiti_minimi_of_hand",
+   "zh": "小指对掌肌",
+   "en": "Opponens digiti minimi of hand",
+   "la": "Musculus opponens digiti minimi manus",
+   "group": "手肌（小鱼际）",
+   "layer": 50,
+   "region": "hand",
+   "origin": "钩骨钩、屈肌支持带",
+   "insertion": "第 5 掌骨尺侧缘",
+   "innervation": "尺神经深支（C8–T1）",
+   "joints": [
+    "finger"
+   ],
+   "actions": [
+    {
+     "joint": "finger",
+     "motion": "小指对掌（旋前并靠向拇指）",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "把第 5 掌骨向前旋，让手掌「窝起来」。它和拇对掌肌一起构成握杯、握球的手弓。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.extensor_digiti_minimi",
+   "zh": "小指伸肌",
+   "en": "Extensor digiti minimi",
+   "la": "Musculus extensor digiti minimi",
+   "group": "前臂后群（浅层）",
+   "layer": 30,
+   "region": "forearm",
+   "origin": "肱骨外上髁（共同伸肌腱）",
+   "insertion": "小指伸肌腱膜（经第 5 伸肌间室）",
+   "innervation": "桡神经深支（骨间后神经，C7–C8）",
+   "joints": [
+    "finger"
+   ],
+   "actions": [
+    {
+     "joint": "finger",
+     "motion": "伸小指掌指关节",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "单独走第 5 伸肌间室，所以它有自己的腱鞘 —— 是「狭窄性腱鞘炎」在小指侧的表现位置。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.extensor_indicis",
+   "zh": "示指伸肌",
+   "en": "Extensor indicis",
+   "la": "Musculus extensor indicis",
+   "group": "前臂后群（深层）",
+   "layer": 40,
+   "region": "forearm",
+   "origin": "尺骨背面远端、骨间膜",
+   "insertion": "示指伸肌腱膜（与指总伸肌腱合并）",
+   "innervation": "桡神经深支（骨间后神经，C7–C8）",
+   "joints": [
+    "finger"
+   ],
+   "actions": [
+    {
+     "joint": "finger",
+     "motion": "伸示指（独立于其他指）",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "能「只伸食指」靠它。临床上常用它的肌腱转位重建拇指对掌（示指伸肌转位术）。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.abductor_pollicis_brevis",
+   "zh": "拇短展肌",
+   "en": "Abductor pollicis brevis",
+   "la": "Musculus abductor pollicis brevis",
+   "group": "手肌（鱼际·浅层）",
+   "layer": 40,
+   "region": "hand",
+   "origin": "舟骨结节、屈肌支持带",
+   "insertion": "拇指近节指骨底桡侧（含籽骨）",
+   "innervation": "正中神经返支（C8–T1）",
+   "joints": [
+    "thumb"
+   ],
+   "actions": [
+    {
+     "joint": "thumb",
+     "motion": "外展拇指（掌侧外展）",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "鱼际肌里最表浅也最常受累的一块 —— 腕管综合征时它最先萎缩，表现为「拇指根塌下去」（猿手）。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.flexor_pollicis_brevis",
+   "zh": "拇短屈肌",
+   "en": "Flexor pollicis brevis",
+   "la": "Musculus flexor pollicis brevis",
+   "group": "手肌（鱼际·浅层）",
+   "layer": 40,
+   "region": "hand",
+   "origin": "浅头：屈肌支持带；深头：小多角骨、头状骨",
+   "insertion": "拇指近节指骨底（含籽骨）",
+   "innervation": "浅头：正中神经返支；深头：尺神经深支",
+   "joints": [
+    "thumb"
+   ],
+   "actions": [
+    {
+     "joint": "thumb",
+     "motion": "屈拇指掌指关节",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "双重神经支配的经典例子（浅头正中、深头尺神经）。正中神经损伤时浅头瘫痪但深头仍工作，屈拇指不会完全丧失。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.opponens_pollicis",
+   "zh": "拇对掌肌",
+   "en": "Opponens pollicis",
+   "la": "Musculus opponens pollicis",
+   "group": "手肌（鱼际·深层）",
+   "layer": 50,
+   "region": "hand",
+   "origin": "大多角骨结节、屈肌支持带",
+   "insertion": "第 1 掌骨桡侧缘全长",
+   "innervation": "正中神经返支（C8–T1）",
+   "joints": [
+    "thumb"
+   ],
+   "actions": [
+    {
+     "joint": "thumb",
+     "motion": "拇指对掌",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "让拇指能与其余四指「指尖相对」—— 人类对掌功能的核心。它把第 1 掌骨旋前并拉向手掌，形成对掌弧。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.abductor_pollicis_longus",
+   "zh": "拇长展肌",
+   "en": "Abductor pollicis longus",
+   "la": "Musculus abductor pollicis longus",
+   "group": "前臂后群（深层）",
+   "layer": 40,
+   "region": "forearm",
+   "origin": "尺骨与桡骨背面、骨间膜",
+   "insertion": "第 1 掌骨底桡侧",
+   "innervation": "桡神经深支（骨间后神经，C7–C8）",
+   "joints": [
+    "thumb",
+    "wrist"
+   ],
+   "actions": [
+    {
+     "joint": "thumb",
+     "motion": "外展拇指",
+     "role": "primary"
+    },
+    {
+     "joint": "wrist",
+     "motion": "桡偏",
+     "role": "synergist"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "与拇短伸肌同走第 1 伸肌间室 —— 这就是「德奎尔万腱鞘炎」（妈妈手）的位置：反复抓握时两条肌腱在狭窄间室里摩擦。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.extensor_pollicis_longus",
+   "zh": "拇长伸肌",
+   "en": "Extensor pollicis longus",
+   "la": "Musculus extensor pollicis longus",
+   "group": "前臂后群（深层）",
+   "layer": 40,
+   "region": "forearm",
+   "origin": "尺骨背面中段、骨间膜",
+   "insertion": "拇指远节指骨底",
+   "innervation": "桡神经深支（骨间后神经，C7–C8）",
+   "joints": [
+    "thumb"
+   ],
+   "actions": [
+    {
+     "joint": "thumb",
+     "motion": "伸拇指指间关节",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "走第 3 伸肌间室并绕过 Lister 结节。桡骨远端骨折（Colles）后它容易在结节处磨损断裂 —— 表现为「突然不能翘大拇指」。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.extensor_pollicis_brevis",
+   "zh": "拇短伸肌",
+   "en": "Extensor pollicis brevis",
+   "la": "Musculus extensor pollicis brevis",
+   "group": "前臂后群（深层）",
+   "layer": 40,
+   "region": "forearm",
+   "origin": "桡骨背面远端、骨间膜",
+   "insertion": "拇指近节指骨底",
+   "innervation": "桡神经深支（骨间后神经，C7–C8）",
+   "joints": [
+    "thumb"
+   ],
+   "actions": [
+    {
+     "joint": "thumb",
+     "motion": "伸拇指掌指关节",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "与拇长展肌同在第 1 伸肌间室。它止在近节，所以只伸掌指关节；指间关节要靠拇长伸肌。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.adductor_pollicis",
+   "zh": "拇收肌（手）",
+   "en": "Adductor pollicis",
+   "la": "Musculus adductor pollicis",
+   "group": "手肌（鱼际·深层）",
+   "layer": 50,
+   "region": "hand",
+   "origin": "斜头：头状骨、第 2–3 掌骨底；横头：第 3 掌骨掌面",
+   "insertion": "拇指近节指骨底尺侧（含籽骨）",
+   "innervation": "尺神经深支（C8–T1）",
+   "joints": [
+    "thumb"
+   ],
+   "actions": [
+    {
+     "joint": "thumb",
+     "motion": "内收拇指",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "唯一由尺神经支配的鱼际肌。捏、夹（如拧钥匙、写字握笔）时它把拇指拉向手掌。尺神经麻痹 → Froment 征（用拇指指间关节代偿夹纸）。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.lumbrical_of_hand",
+   "zh": "手蚓状肌",
+   "en": "Lumbrical of hand",
+   "la": "Musculi lumbricales manus",
+   "group": "手肌（中间群）",
+   "layer": 50,
+   "region": "hand",
+   "origin": "第 1、2 蚓状肌：指深屈肌腱桡侧；第 3、4：指深屈肌腱相邻侧",
+   "insertion": "第 2–5 指背腱膜（伸肌腱扩张部）",
+   "innervation": "第 1、2：正中神经；第 3、4：尺神经",
+   "joints": [
+    "finger"
+   ],
+   "actions": [
+    {
+     "joint": "finger",
+     "motion": "屈掌指关节、伸指间关节",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "四条「小虫样」肌，是手指精细动作的核心：它们让掌指关节屈的同时指间关节伸（比如弹钢琴、捏笔）。1-2 正中、3-4 尺神经的双重支配是临床定位的关键。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.flexor_pollicis_longus",
+   "zh": "拇长屈肌",
+   "en": "Flexor pollicis longus",
+   "la": "Musculus flexor pollicis longus",
+   "group": "前臂前群（深层）",
+   "layer": 40,
+   "region": "forearm",
+   "origin": "桡骨前面中段、骨间膜",
+   "insertion": "拇指远节指骨底",
+   "innervation": "正中神经骨间前支（C8–T1）",
+   "joints": [
+    "thumb"
+   ],
+   "actions": [
+    {
+     "joint": "thumb",
+     "motion": "屈拇指指间关节",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "唯一能屈拇指指间关节的肌 —— 没有它，拇指「捏」的动作就失去末端屈曲。它走腕管最深处，腕管综合征时也受累。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.pronator_quadratus",
+   "zh": "旋前方肌",
+   "en": "Pronator quadratus",
+   "la": "Musculus pronator quadratus",
+   "group": "前臂前群（深层）",
+   "layer": 50,
+   "region": "forearm",
+   "origin": "尺骨远端前面",
+   "insertion": "桡骨远端前面",
+   "innervation": "正中神经骨间前支（C8–T1）",
+   "joints": [
+    "forearm"
+   ],
+   "actions": [
+    {
+     "joint": "forearm",
+     "motion": "旋前",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "一块方形的「贴片」，横跨尺桡骨远端。它是旋前的主力（旋前圆肌只在起始阶段发力），也稳定下尺桡关节。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.abductor_digiti_minimi_of_foot",
+   "zh": "小趾展肌",
+   "en": "Abductor digiti minimi of foot",
+   "la": "Musculus abductor digiti minimi pedis",
+   "group": "足肌（外侧群）",
+   "layer": 40,
+   "region": "foot",
+   "origin": "跟骨结节内侧、跖腱膜",
+   "insertion": "小趾近节趾骨底外侧",
+   "innervation": "足底外侧神经（S1–S2）",
+   "joints": [
+    "toe"
+   ],
+   "actions": [
+    {
+     "joint": "toe",
+     "motion": "外展小趾",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "足底外侧群唯一的一块。它和跖腱膜一起维持足外侧纵弓，长期穿窄鞋会萎缩。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.flexor_digiti_minimi_brevis_of_foot",
+   "zh": "小趾短屈肌",
+   "en": "Flexor digiti minimi brevis of foot",
+   "la": "Musculus flexor digiti minimi brevis pedis",
+   "group": "足肌（外侧群）",
+   "layer": 50,
+   "region": "foot",
+   "origin": "跖腱膜、第 5 跖骨底",
+   "insertion": "小趾近节趾骨底",
+   "innervation": "足底外侧神经（S1–S2）",
+   "joints": [
+    "toe"
+   ],
+   "actions": [
+    {
+     "joint": "toe",
+     "motion": "屈小趾跖趾关节",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "位于小趾展肌深面。第 5 跖骨基底部骨折（Jones 骨折）时它会被牵拉移位。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.opponens_digiti_minimi_of_foot",
+   "zh": "小趾对掌肌（足）",
+   "en": "Opponens digiti minimi of foot",
+   "la": "Musculus opponens digiti minimi pedis",
+   "group": "足肌（外侧群）",
+   "layer": 50,
+   "region": "foot",
+   "origin": "跖腱膜、第 5 跖骨底",
+   "insertion": "第 5 跖骨外侧缘",
+   "innervation": "足底外侧神经（S1–S2）",
+   "joints": [
+    "toe"
+   ],
+   "actions": [
+    {
+     "joint": "toe",
+     "motion": "小趾对掌（抬起足外侧缘）",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "人类已退化的小肌（猿类用于抓握）。它参与「足弓抬起」的细微调节，约 20% 的人缺如。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.flexor_digitorum_brevis",
+   "zh": "趾短屈肌",
+   "en": "Flexor digitorum brevis",
+   "la": "Musculus flexor digitorum brevis",
+   "group": "足肌（中央群·浅层）",
+   "layer": 30,
+   "region": "foot",
+   "origin": "跟骨结节内侧、跖腱膜",
+   "insertion": "第 2–5 趾中节趾骨两侧（腱被趾长屈肌腱穿过）",
+   "innervation": "足底内侧神经（S1–S2）",
+   "joints": [
+    "toe"
+   ],
+   "actions": [
+    {
+     "joint": "toe",
+     "motion": "屈第 2–5 趾近侧趾间关节",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "足底最表浅的肌，就在跖腱膜深面。它和跖腱膜一起构成足底「绞盘机制」，蹬地时把足弓拉紧。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.abductor_hallucis",
+   "zh": "拇展肌",
+   "en": "Abductor hallucis",
+   "la": "Musculus abductor hallucis",
+   "group": "足肌（内侧群·浅层）",
+   "layer": 30,
+   "region": "foot",
+   "origin": "跟骨结节内侧、屈肌支持带、跖腱膜",
+   "insertion": "拇趾近节趾骨底内侧（含籽骨）",
+   "innervation": "足底内侧神经（S1–S2）",
+   "joints": [
+    "toe"
+   ],
+   "actions": [
+    {
+     "joint": "toe",
+     "motion": "外展拇趾",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "足内侧纵弓的「动态弓弦」。拇外翻时它被拉长、力臂变差，是畸形进展的关键因素。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.extensor_hallucis_brevis",
+   "zh": "拇短伸肌",
+   "en": "Extensor hallucis brevis",
+   "la": "Musculus extensor hallucis brevis",
+   "group": "足背肌",
+   "layer": 30,
+   "region": "foot",
+   "origin": "跟骨前部上面、伸肌下支持带",
+   "insertion": "拇趾近节趾骨底背面",
+   "innervation": "腓深神经（L5–S1）",
+   "joints": [
+    "toe"
+   ],
+   "actions": [
+    {
+     "joint": "toe",
+     "motion": "伸拇趾跖趾关节",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "常与趾短伸肌合称「足背短伸肌」。它止在近节，所以只伸跖趾关节 —— 翘大脚趾时趾间关节要靠拇长伸肌。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.flexor_hallucis_brevis",
+   "zh": "拇短屈肌",
+   "en": "Flexor hallucis brevis",
+   "la": "Musculus flexor hallucis brevis",
+   "group": "足肌（内侧群·深层）",
+   "layer": 50,
+   "region": "foot",
+   "origin": "内侧头：胫骨后肌腱；外侧头：跖腱膜、骰骨",
+   "insertion": "拇趾近节趾骨底（内外侧籽骨）",
+   "innervation": "内侧头：足底内侧神经；外侧头：足底外侧神经",
+   "joints": [
+    "toe"
+   ],
+   "actions": [
+    {
+     "joint": "toe",
+     "motion": "屈拇趾跖趾关节",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "它的两条肌腱里各含一枚籽骨（胫侧/腓侧籽骨），是拇趾跖趾关节的「滑车」。籽骨炎（草皮趾）就是这里。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.adductor_hallucis",
+   "zh": "拇收肌（足）",
+   "en": "Adductor hallucis",
+   "la": "Musculus adductor hallucis",
+   "group": "足肌（中央群·深层）",
+   "layer": 50,
+   "region": "foot",
+   "origin": "斜头：跖腱膜、骰骨；横头：第 3–5 跖趾关节囊与韧带",
+   "insertion": "拇趾近节趾骨底外侧（腓侧籽骨）",
+   "innervation": "足底外侧神经（S1–S2）",
+   "joints": [
+    "toe"
+   ],
+   "actions": [
+    {
+     "joint": "toe",
+     "motion": "内收拇趾",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "横头横跨跖骨头之间，是拇外翻时最紧张的一条 —— 它把拇趾持续拉向外侧，手术常需切断它（McBride 术）。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.lumbrical_of_foot",
+   "zh": "足蚓状肌",
+   "en": "Lumbrical of foot",
+   "la": "Musculi lumbricales pedis",
+   "group": "足肌（中央群）",
+   "layer": 50,
+   "region": "foot",
+   "origin": "趾长屈肌腱（第 1 条在内侧，其余在相邻腱之间）",
+   "insertion": "第 2–5 趾背腱膜",
+   "innervation": "第 1：足底内侧神经；第 2–4：足底外侧神经",
+   "joints": [
+    "toe"
+   ],
+   "actions": [
+    {
+     "joint": "toe",
+     "motion": "屈跖趾关节、伸趾间关节",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "与手蚓状肌同源同功能，但在足上主要负责「蹬地时把趾尖压住」。站立时它们持续低强度工作以维持平衡。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.plantar_interosseous_of_foot",
+   "zh": "骨间足底侧肌",
+   "en": "Plantar interosseous of foot",
+   "la": "Musculi interossei plantares",
+   "group": "足肌（中央群·最深）",
+   "layer": 50,
+   "region": "foot",
+   "origin": "第 3–5 跖骨内侧半",
+   "insertion": "第 3–5 趾近节趾骨底内侧",
+   "innervation": "足底外侧神经（S1–S2）",
+   "joints": [
+    "toe"
+   ],
+   "actions": [
+    {
+     "joint": "toe",
+     "motion": "内收第 3–5 趾",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "足底只有 3 条跖侧骨间肌（背侧有 4 条），且方向与手相反：跖侧的是「内收」，以第 2 趾为中轴。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.coccygeus",
+   "zh": "尾骨肌",
+   "en": "Coccygeus",
+   "la": "Musculus coccygeus",
+   "group": "盆底肌（后部）",
+   "layer": 50,
+   "region": "pelvis",
+   "origin": "坐骨棘、骶棘韧带",
+   "insertion": "骶骨下部与尾骨外侧缘",
+   "innervation": "骶丛（S4–S5）",
+   "joints": [
+    "pelvis"
+   ],
+   "actions": [
+    {
+     "joint": "pelvis",
+     "motion": "支持盆腔脏器、屈尾骨",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "人类退化的「尾动肌」，与肛提肌一起封住盆底后部。它形成坐骨直肠窝的后界。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.iliococcygeus",
+   "zh": "髂尾肌",
+   "en": "Iliococcygeus",
+   "la": "Musculus iliococcygeus",
+   "group": "肛提肌（髂尾肌部）",
+   "layer": 50,
+   "region": "pelvis",
+   "origin": "肛提肌腱弓（闭孔筋膜增厚处）",
+   "insertion": "尾骨与肛尾韧带",
+   "innervation": "骶丛（S3–S5）",
+   "joints": [
+    "pelvis"
+   ],
+   "actions": [
+    {
+     "joint": "pelvis",
+     "motion": "上提盆底、抵抗腹压",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "肛提肌的「底板」，几乎水平的一块「吊床」。咳嗽、提重物时它反射性收紧，防止脏器下移。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.pubococcygeus",
+   "zh": "耻尾肌",
+   "en": "Pubococcygeus",
+   "la": "Musculus pubococcygeus",
+   "group": "肛提肌（耻尾肌部）",
+   "layer": 50,
+   "region": "pelvis",
+   "origin": "耻骨后面（耻骨联合两侧）",
+   "insertion": "尾骨、肛尾韧带（内侧纤维形成耻骨前列腺/耻骨阴道肌）",
+   "innervation": "骶丛（S3–S5）",
+   "joints": [
+    "pelvis"
+   ],
+   "actions": [
+    {
+     "joint": "pelvis",
+     "motion": "上提盆底、协助控尿控便",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "凯格尔运动练的就是它。分娩损伤是女性压力性尿失禁最主要的机制。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.puborectalis",
+   "zh": "耻骨直肠肌",
+   "en": "Puborectalis",
+   "la": "Musculus puborectalis",
+   "group": "肛提肌（耻骨直肠肌部）",
+   "layer": 50,
+   "region": "pelvis",
+   "origin": "耻骨后面（耻骨联合下缘）",
+   "insertion": "绕过直肠侧后方形成「U 形吊带」（不附着）",
+   "innervation": "骶丛（S3–S4）",
+   "joints": [
+    "pelvis"
+   ],
+   "actions": [
+    {
+     "joint": "pelvis",
+     "motion": "维持肛直肠角、控制排便",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "它把直肠向前拉出一个「肛直肠角」（约 90°），这是排便自制的核心机制。排便时它必须松开 —— 不松就是盆底失弛缓型便秘。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.superficial_perineal_muscle",
+   "zh": "会阴浅层肌",
+   "en": "Superficial perineal muscle",
+   "la": "Musculi perinei superficiales",
+   "group": "会阴肌（浅层）",
+   "layer": 40,
+   "region": "pelvis",
+   "origin": "耻骨下支、坐骨结节（会阴膜浅面）",
+   "insertion": "会阴中心腱、阴道/阴茎脚",
+   "innervation": "会阴神经（S2–S4）",
+   "joints": [
+    "pelvis"
+   ],
+   "actions": [
+    {
+     "joint": "pelvis",
+     "motion": "支持会阴、协助括约功能",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "包括球海绵体肌、坐骨海绵体肌、会阴浅横肌。会阴中心腱是它们的共同附着点 —— 也是分娩时会阴撕裂的集中部位。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.gemellus_superior",
+   "zh": "上孖肌",
+   "en": "Gemellus superior",
+   "la": "Musculus gemellus superior",
+   "group": "髋深部外旋肌群",
+   "layer": 50,
+   "region": "hip",
+   "origin": "坐骨棘",
+   "insertion": "股骨大转子内侧面（与闭孔内肌腱合并）",
+   "innervation": "骶丛（L5–S2）",
+   "joints": [
+    "hip"
+   ],
+   "actions": [
+    {
+     "joint": "hip",
+     "motion": "外旋髋",
+     "role": "synergist"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "与下孖肌像「双胞胎」一样夹住闭孔内肌腱，所以得名 gemellus（孪生）。它们的作用是稳定股骨头在髋臼内。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.gemellus_inferior",
+   "zh": "下孖肌",
+   "en": "Gemellus inferior",
+   "la": "Musculus gemellus inferior",
+   "group": "髋深部外旋肌群",
+   "layer": 50,
+   "region": "hip",
+   "origin": "坐骨结节上缘",
+   "insertion": "股骨大转子内侧面（与闭孔内肌腱合并）",
+   "innervation": "骶丛（L4–S2）",
+   "joints": [
+    "hip"
+   ],
+   "actions": [
+    {
+     "joint": "hip",
+     "motion": "外旋髋",
+     "role": "synergist"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "与上孖肌之间夹着闭孔内肌腱。髋关节后脱位时这一组外旋肌常被撕裂，是判断脱位方向的解剖依据。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  },
+  {
+   "id": "muscle.obturator_externus",
+   "zh": "闭孔外肌",
+   "en": "Obturator externus",
+   "la": "Musculus obturatorius externus",
+   "group": "髋深部外旋肌群",
+   "layer": 50,
+   "region": "hip",
+   "origin": "闭孔膜外面及其周围骨面",
+   "insertion": "股骨大转子转子窝",
+   "innervation": "闭孔神经（L3–L4）",
+   "joints": [
+    "hip"
+   ],
+   "actions": [
+    {
+     "joint": "hip",
+     "motion": "外旋髋",
+     "role": "primary"
+    }
+   ],
+   "momentArms": {},
+   "synergists": [],
+   "antagonists": [],
+   "commonIssues": [],
+   "palpation": "",
+   "notes": "唯一由闭孔神经支配的髋外旋肌（其余多为骶丛分支）。它横在髋关节前下方，是髋关节前入路要避开的标志。",
+   "evidence": [
+    "人卫《系统解剖学》第 9 版",
+    "Gray's Anatomy 42e"
+   ],
+   "review": "draft"
+  }
+ ]
+}

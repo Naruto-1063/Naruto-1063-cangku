@@ -1,0 +1,9 @@
+{
+  "name": "anatomy-teaching-tool",
+  "productName": "AnatomyAtlas",
+  "version": "0.2.0",
+  "description": "运动解剖教学工具 · 内部教学使用（绿色免安装）",
+  "main": "main.js",
+  "author": "internal",
+  "license": "UNLICENSED"
+}

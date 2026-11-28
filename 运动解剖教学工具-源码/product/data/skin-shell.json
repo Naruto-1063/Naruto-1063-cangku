@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "source": "BodyParts3D FJ2810.obj (CC Attribution-Share Alike 2.1 Japan)",
+ "note": "头部皮肤壳（颈部切口已封断面；眼球/耳廓由 head-organs 提供）",
+ "sliceY": 1380,
+ "weldTol": 0.01,
+ "minComp": 12,
+ "capped": true,
+ "file": "skin-shell.bin",
+ "vertexCount": 12786,
+ "indexCount": 75636,
+ "skinVertexCount": 12786,
+ "skinIndexCount": 75636,
+ "offsets": {
+  "position": 0,
+  "normal": 153432,
+  "index": 306864,
+  "color": 609408
+ },
+ "bone": 4,
+ "boneId": "head",
+ "bbox": [
+  -107,
+  104.3,
+  1380.1,
+  1641.4,
+  -24.7,
+  205.2
+ ]
+}

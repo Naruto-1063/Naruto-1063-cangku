@@ -1,0 +1,3409 @@
+{
+ "version": 1,
+ "updated": "2026-11-23 15:37:43",
+ "source": "BodyParts3D 4.0 isa_BP3D_4.0_obj_99 / isa_element_parts.txt",
+ "note": "结构分类器的显式映射表。fj 为 BodyParts3D 的 FJ 网格 id，proc:true 表示该肌在源数据里没有网格、需程序化生成。layer 与 product/data/muscles.json 的 layers 对齐：30 浅层 / 40 中层 / 50 深层。",
+ "layers": {
+  "skin": 0,
+  "hypodermis": 10,
+  "fascia": 20,
+  "muscle_superficial": 30,
+  "muscle_mid": 40,
+  "muscle_deep": 50,
+  "organ": 55,
+  "bone": 60,
+  "nerve": 70
+ },
+ "entries": [
+  {
+   "id": "muscle.levator_palpebrae_superioris",
+   "en": "levator palpebrae superioris",
+   "zh": "上睑提肌",
+   "kind": "muscle",
+   "layer": 30,
+   "region": "head",
+   "group": "眼外肌",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1306",
+    "FJ1357"
+   ]
+  },
+  {
+   "id": "muscle.superior_rectus",
+   "en": "superior rectus",
+   "zh": "上直肌",
+   "kind": "muscle",
+   "layer": 40,
+   "region": "head",
+   "group": "眼外肌",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1323",
+    "FJ1374"
+   ]
+  },
+  {
+   "id": "muscle.inferior_rectus",
+   "en": "inferior rectus",
+   "zh": "下直肌",
+   "kind": "muscle",
+   "layer": 40,
+   "region": "head",
+   "group": "眼外肌",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1295",
+    "FJ1346"
+   ]
+  },
+  {
+   "id": "muscle.medial_rectus",
+   "en": "medial rectus",
+   "zh": "内直肌",
+   "kind": "muscle",
+   "layer": 40,
+   "region": "head",
+   "group": "眼外肌",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1308",
+    "FJ1359"
+   ]
+  },
+  {
+   "id": "muscle.lateral_rectus",
+   "en": "lateral rectus",
+   "zh": "外直肌",
+   "kind": "muscle",
+   "layer": 40,
+   "region": "head",
+   "group": "眼外肌",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1304",
+    "FJ1355"
+   ]
+  },
+  {
+   "id": "muscle.superior_oblique",
+   "en": "superior oblique",
+   "zh": "上斜肌",
+   "kind": "muscle",
+   "layer": 40,
+   "region": "head",
+   "group": "眼外肌",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1322",
+    "FJ1373"
+   ]
+  },
+  {
+   "id": "muscle.inferior_oblique",
+   "en": "inferior oblique",
+   "zh": "下斜肌",
+   "kind": "muscle",
+   "layer": 40,
+   "region": "head",
+   "group": "眼外肌",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1294",
+    "FJ1345"
+   ]
+  },
+  {
+   "id": "muscle.masseter",
+   "en": "masseter",
+   "zh": "咬肌",
+   "kind": "muscle",
+   "layer": 30,
+   "region": "head",
+   "group": "咀嚼肌",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [],
+   "proc": true
+  },
+  {
+   "id": "muscle.temporalis",
+   "en": "temporalis",
+   "zh": "颞肌",
+   "kind": "muscle",
+   "layer": 30,
+   "region": "head",
+   "group": "咀嚼肌",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [],
+   "proc": true
+  },
+  {
+   "id": "muscle.lateral_pterygoid",
+   "en": "lateral pterygoid",
+   "zh": "翼外肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "head",
+   "group": "咀嚼肌",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [],
+   "proc": true
+  },
+  {
+   "id": "muscle.medial_pterygoid",
+   "en": "medial pterygoid",
+   "zh": "翼内肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "head",
+   "group": "咀嚼肌",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [],
+   "proc": true
+  },
+  {
+   "id": "muscle.platysma",
+   "en": "platysma",
+   "zh": "颈阔肌",
+   "kind": "muscle",
+   "layer": 30,
+   "region": "neck",
+   "group": "表情肌",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1558",
+    "FJ1587"
+   ]
+  },
+  {
+   "id": "muscle.occipitofrontalis",
+   "en": "occipitofrontalis",
+   "zh": "枕额肌",
+   "kind": "muscle",
+   "layer": 30,
+   "region": "head",
+   "group": "表情肌",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [],
+   "proc": true
+  },
+  {
+   "id": "muscle.orbicularis_oculi",
+   "en": "orbicularis oculi",
+   "zh": "眼轮匝肌",
+   "kind": "muscle",
+   "layer": 30,
+   "region": "head",
+   "group": "表情肌",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [],
+   "proc": true
+  },
+  {
+   "id": "muscle.corrugator_supercilii",
+   "en": "corrugator supercilii",
+   "zh": "皱眉肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "head",
+   "group": "表情肌",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [],
+   "proc": true
+  },
+  {
+   "id": "muscle.procerus",
+   "en": "procerus",
+   "zh": "降眉间肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "head",
+   "group": "表情肌",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [],
+   "proc": true
+  },
+  {
+   "id": "muscle.nasalis",
+   "en": "nasalis",
+   "zh": "鼻肌",
+   "kind": "muscle",
+   "layer": 30,
+   "region": "head",
+   "group": "表情肌",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [],
+   "proc": true
+  },
+  {
+   "id": "muscle.levator_labii_superioris",
+   "en": "levator labii superioris",
+   "zh": "提上唇肌",
+   "kind": "muscle",
+   "layer": 30,
+   "region": "head",
+   "group": "表情肌",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [],
+   "proc": true
+  },
+  {
+   "id": "muscle.levator_labii_superioris_alaeque_nasi",
+   "en": "levator labii superioris alaeque nasi",
+   "zh": "提上唇鼻翼肌",
+   "kind": "muscle",
+   "layer": 30,
+   "region": "head",
+   "group": "表情肌",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [],
+   "proc": true
+  },
+  {
+   "id": "muscle.zygomaticus_major",
+   "en": "zygomaticus major",
+   "zh": "颧大肌",
+   "kind": "muscle",
+   "layer": 30,
+   "region": "head",
+   "group": "表情肌",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [],
+   "proc": true
+  },
+  {
+   "id": "muscle.zygomaticus_minor",
+   "en": "zygomaticus minor",
+   "zh": "颧小肌",
+   "kind": "muscle",
+   "layer": 40,
+   "region": "head",
+   "group": "表情肌",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [],
+   "proc": true
+  },
+  {
+   "id": "muscle.risorius",
+   "en": "risorius",
+   "zh": "笑肌",
+   "kind": "muscle",
+   "layer": 30,
+   "region": "head",
+   "group": "表情肌",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [],
+   "proc": true
+  },
+  {
+   "id": "muscle.levator_anguli_oris",
+   "en": "levator anguli oris",
+   "zh": "提口角肌",
+   "kind": "muscle",
+   "layer": 40,
+   "region": "head",
+   "group": "表情肌",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [],
+   "proc": true
+  },
+  {
+   "id": "muscle.depressor_anguli_oris",
+   "en": "depressor anguli oris",
+   "zh": "降口角肌",
+   "kind": "muscle",
+   "layer": 30,
+   "region": "head",
+   "group": "表情肌",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [],
+   "proc": true
+  },
+  {
+   "id": "muscle.depressor_labii_inferioris",
+   "en": "depressor labii inferioris",
+   "zh": "降下唇肌",
+   "kind": "muscle",
+   "layer": 30,
+   "region": "head",
+   "group": "表情肌",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [],
+   "proc": true
+  },
+  {
+   "id": "muscle.mentalis",
+   "en": "mentalis",
+   "zh": "颏肌",
+   "kind": "muscle",
+   "layer": 40,
+   "region": "head",
+   "group": "表情肌",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [],
+   "proc": true
+  },
+  {
+   "id": "muscle.buccinator",
+   "en": "buccinator",
+   "zh": "颊肌",
+   "kind": "muscle",
+   "layer": 40,
+   "region": "head",
+   "group": "表情肌",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [],
+   "proc": true
+  },
+  {
+   "id": "muscle.orbicularis_oris",
+   "en": "orbicularis oris",
+   "zh": "口轮匝肌",
+   "kind": "muscle",
+   "layer": 30,
+   "region": "head",
+   "group": "表情肌",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [],
+   "proc": true
+  },
+  {
+   "id": "muscle.genioglossus",
+   "en": "genioglossus",
+   "zh": "颏舌肌",
+   "kind": "muscle",
+   "layer": 40,
+   "region": "head",
+   "group": "舌肌",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ2738",
+    "FJ2750"
+   ]
+  },
+  {
+   "id": "muscle.hyoglossus",
+   "en": "hyoglossus",
+   "zh": "舌骨舌肌",
+   "kind": "muscle",
+   "layer": 40,
+   "region": "head",
+   "group": "舌肌",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ2739",
+    "FJ2751"
+   ]
+  },
+  {
+   "id": "muscle.styloglossus",
+   "en": "styloglossus",
+   "zh": "茎突舌肌",
+   "kind": "muscle",
+   "layer": 40,
+   "region": "head",
+   "group": "舌肌",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [],
+   "proc": true
+  },
+  {
+   "id": "muscle.palatoglossus",
+   "en": "palatoglossus",
+   "zh": "腭舌肌",
+   "kind": "muscle",
+   "layer": 40,
+   "region": "head",
+   "group": "舌肌",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [],
+   "proc": true
+  },
+  {
+   "id": "muscle.tensor_veli_palatini",
+   "en": "tensor veli palatini",
+   "zh": "腭帆张肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "head",
+   "group": "腭肌",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ2748",
+    "FJ2760"
+   ]
+  },
+  {
+   "id": "muscle.levator_veli_palatini",
+   "en": "levator veli palatini",
+   "zh": "腭帆提肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "head",
+   "group": "腭肌",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ2741",
+    "FJ2753"
+   ]
+  },
+  {
+   "id": "muscle.constrictor_muscle_of_pharynx",
+   "en": "constrictor muscle of pharynx",
+   "zh": "咽缩肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "neck",
+   "group": "咽肌",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ2740",
+    "FJ2742",
+    "FJ2747",
+    "FJ2752",
+    "FJ2754",
+    "FJ2759"
+   ]
+  },
+  {
+   "id": "muscle.stylopharyngeus",
+   "en": "stylopharyngeus",
+   "zh": "茎突咽肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "neck",
+   "group": "咽肌",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ2746",
+    "FJ2758"
+   ]
+  },
+  {
+   "id": "muscle.salpingopharyngeus",
+   "en": "salpingopharyngeus",
+   "zh": "咽鼓管咽肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "neck",
+   "group": "咽肌",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ2745",
+    "FJ2757"
+   ]
+  },
+  {
+   "id": "muscle.palatopharyngeus",
+   "en": "palatopharyngeus",
+   "zh": "腭咽肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "neck",
+   "group": "咽肌",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ2743",
+    "FJ2755"
+   ]
+  },
+  {
+   "id": "muscle.cricothyroid",
+   "en": "cricothyroid",
+   "zh": "环甲肌",
+   "kind": "muscle",
+   "layer": 40,
+   "region": "neck",
+   "group": "喉肌",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ2781",
+    "FJ2783",
+    "FJ2799",
+    "FJ2801"
+   ]
+  },
+  {
+   "id": "muscle.thyro_arytenoid",
+   "en": "thyro-arytenoid",
+   "zh": "甲杓肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "neck",
+   "group": "喉肌",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ2784",
+    "FJ2785",
+    "FJ2802",
+    "FJ2803"
+   ]
+  },
+  {
+   "id": "muscle.vocalis",
+   "en": "vocalis",
+   "zh": "声带肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "neck",
+   "group": "喉肌",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ2788",
+    "FJ2806"
+   ]
+  },
+  {
+   "id": "muscle.lateral_crico_arytenoid",
+   "en": "lateral crico-arytenoid",
+   "zh": "环杓侧肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "neck",
+   "group": "喉肌",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ2778",
+    "FJ2796"
+   ]
+  },
+  {
+   "id": "muscle.posterior_crico_arytenoid",
+   "en": "posterior crico-arytenoid",
+   "zh": "环杓后肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "neck",
+   "group": "喉肌",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ2782",
+    "FJ2800"
+   ]
+  },
+  {
+   "id": "muscle.oblique_arytenoid",
+   "en": "oblique arytenoid",
+   "zh": "杓斜肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "neck",
+   "group": "喉肌",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ2774",
+    "FJ2780",
+    "FJ2791",
+    "FJ2798"
+   ]
+  },
+  {
+   "id": "muscle.transverse_arytenoid",
+   "en": "transverse arytenoid",
+   "zh": "杓横肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "neck",
+   "group": "喉肌",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ2809"
+   ]
+  },
+  {
+   "id": "muscle.aryepiglotticus",
+   "en": "aryepiglotticus",
+   "zh": "杓会厌肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "neck",
+   "group": "喉肌",
+   "kb": null,
+   "sub": null,
+   "aliases": [
+    "aryepiglottic"
+   ],
+   "fj": [
+    "FJ2774",
+    "FJ2791"
+   ]
+  },
+  {
+   "id": "muscle.sternocleidomastoid",
+   "en": "sternocleidomastoid",
+   "zh": "胸锁乳突肌",
+   "kind": "muscle",
+   "layer": 30,
+   "region": "neck",
+   "group": "颈浅层",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1573",
+    "FJ1595"
+   ]
+  },
+  {
+   "id": "muscle.digastric",
+   "en": "digastric",
+   "zh": "二腹肌",
+   "kind": "muscle",
+   "layer": 30,
+   "region": "neck",
+   "group": "舌骨上肌群",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1555",
+    "FJ1556",
+    "FJ1560",
+    "FJ1578",
+    "FJ1579"
+   ]
+  },
+  {
+   "id": "muscle.mylohyoid",
+   "en": "mylohyoid",
+   "zh": "下颌舌骨肌",
+   "kind": "muscle",
+   "layer": 40,
+   "region": "neck",
+   "group": "舌骨上肌群",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1562",
+    "FJ1583"
+   ]
+  },
+  {
+   "id": "muscle.geniohyoid",
+   "en": "geniohyoid",
+   "zh": "颏舌骨肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "neck",
+   "group": "舌骨上肌群",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1559",
+    "FJ1580"
+   ]
+  },
+  {
+   "id": "muscle.stylohyoid",
+   "en": "stylohyoid",
+   "zh": "茎突舌骨肌",
+   "kind": "muscle",
+   "layer": 40,
+   "region": "neck",
+   "group": "舌骨上肌群",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1576",
+    "FJ1598"
+   ]
+  },
+  {
+   "id": "muscle.sternohyoid",
+   "en": "sternohyoid",
+   "zh": "胸骨舌骨肌",
+   "kind": "muscle",
+   "layer": 30,
+   "region": "neck",
+   "group": "舌骨下肌群",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1574",
+    "FJ1596"
+   ]
+  },
+  {
+   "id": "muscle.sternothyroid",
+   "en": "sternothyroid",
+   "zh": "胸骨甲状肌",
+   "kind": "muscle",
+   "layer": 40,
+   "region": "neck",
+   "group": "舌骨下肌群",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1575",
+    "FJ1597"
+   ]
+  },
+  {
+   "id": "muscle.thyrohyoid",
+   "en": "thyrohyoid",
+   "zh": "甲状舌骨肌",
+   "kind": "muscle",
+   "layer": 40,
+   "region": "neck",
+   "group": "舌骨下肌群",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1577",
+    "FJ1599"
+   ]
+  },
+  {
+   "id": "muscle.omohyoid",
+   "en": "omohyoid",
+   "zh": "肩胛舌骨肌",
+   "kind": "muscle",
+   "layer": 30,
+   "region": "neck",
+   "group": "舌骨下肌群",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1565",
+    "FJ1586"
+   ]
+  },
+  {
+   "id": "muscle.scalenus_anterior",
+   "en": "scalenus anterior",
+   "zh": "前斜角肌",
+   "kind": "muscle",
+   "layer": 40,
+   "region": "neck",
+   "group": "斜角肌群",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1570",
+    "FJ1592"
+   ]
+  },
+  {
+   "id": "muscle.scalenus_medius",
+   "en": "scalenus medius",
+   "zh": "中斜角肌",
+   "kind": "muscle",
+   "layer": 40,
+   "region": "neck",
+   "group": "斜角肌群",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1571",
+    "FJ1593"
+   ]
+  },
+  {
+   "id": "muscle.scalenus_posterior",
+   "en": "scalenus posterior",
+   "zh": "后斜角肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "neck",
+   "group": "斜角肌群",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1572",
+    "FJ1594"
+   ]
+  },
+  {
+   "id": "muscle.longus_capitis",
+   "en": "longus capitis",
+   "zh": "头长肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "neck",
+   "group": "椎前肌群",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1561",
+    "FJ1582"
+   ]
+  },
+  {
+   "id": "muscle.longus_colli",
+   "en": "longus colli",
+   "zh": "颈长肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "neck",
+   "group": "椎前肌群",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1557",
+    "FJ1600",
+    "FJ1601"
+   ]
+  },
+  {
+   "id": "muscle.rectus_capitis_anterior",
+   "en": "rectus capitis anterior",
+   "zh": "头前直肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "neck",
+   "group": "椎前肌群",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1566",
+    "FJ1588"
+   ]
+  },
+  {
+   "id": "muscle.rectus_capitis_lateralis",
+   "en": "rectus capitis lateralis",
+   "zh": "头外侧直肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "neck",
+   "group": "椎前肌群",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1569",
+    "FJ1591"
+   ]
+  },
+  {
+   "id": "muscle.rectus_capitis_posterior_major",
+   "en": "rectus capitis posterior major",
+   "zh": "头后大直肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "neck",
+   "group": "枕下肌群",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1567",
+    "FJ1589"
+   ]
+  },
+  {
+   "id": "muscle.rectus_capitis_posterior_minor",
+   "en": "rectus capitis posterior minor",
+   "zh": "头后小直肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "neck",
+   "group": "枕下肌群",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1568",
+    "FJ1590"
+   ]
+  },
+  {
+   "id": "muscle.obliquus_capitis_superior",
+   "en": "obliquus capitis superior",
+   "zh": "头上斜肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "neck",
+   "group": "枕下肌群",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1564",
+    "FJ1585"
+   ]
+  },
+  {
+   "id": "muscle.obliquus_capitis_inferior",
+   "en": "obliquus capitis inferior",
+   "zh": "头下斜肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "neck",
+   "group": "枕下肌群",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1563",
+    "FJ1584"
+   ]
+  },
+  {
+   "id": "muscle.splenius_capitis",
+   "en": "splenius capitis",
+   "zh": "头夹肌",
+   "kind": "muscle",
+   "layer": 40,
+   "region": "neck",
+   "group": "夹肌群",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1545",
+    "FJ1545M"
+   ]
+  },
+  {
+   "id": "muscle.splenius_cervicis",
+   "en": "splenius cervicis",
+   "zh": "颈夹肌",
+   "kind": "muscle",
+   "layer": 40,
+   "region": "neck",
+   "group": "夹肌群",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1546",
+    "FJ1546M"
+   ]
+  },
+  {
+   "id": "muscle.trapezius",
+   "en": "trapezius",
+   "zh": "斜方肌",
+   "kind": "muscle",
+   "layer": 30,
+   "region": "back",
+   "group": "背浅层",
+   "kb": "muscle.trapezius",
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1520",
+    "FJ1520M",
+    "FJ1521",
+    "FJ1521M",
+    "FJ1554",
+    "FJ1554M"
+   ]
+  },
+  {
+   "id": "muscle.latissimus_dorsi",
+   "en": "latissimus dorsi",
+   "zh": "背阔肌",
+   "kind": "muscle",
+   "layer": 30,
+   "region": "back",
+   "group": "背浅层",
+   "kb": "muscle.latissimus_dorsi",
+   "sub": null,
+   "aliases": [],
+   "fj": [],
+   "proc": true
+  },
+  {
+   "id": "muscle.rhomboid",
+   "en": "rhomboid major",
+   "zh": "大菱形肌",
+   "kind": "muscle",
+   "layer": 40,
+   "region": "back",
+   "group": "背浅层",
+   "kb": "muscle.rhomboid",
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1536",
+    "FJ1536M"
+   ]
+  },
+  {
+   "id": "muscle.rhomboid",
+   "en": "rhomboid minor",
+   "zh": "小菱形肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "back",
+   "group": "背浅层",
+   "kb": "muscle.rhomboid",
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1537",
+    "FJ1537M"
+   ]
+  },
+  {
+   "id": "muscle.levator_scapulae",
+   "en": "levator scapulae",
+   "zh": "肩胛提肌",
+   "kind": "muscle",
+   "layer": 40,
+   "region": "back",
+   "group": "背浅层",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1532",
+    "FJ1532M"
+   ]
+  },
+  {
+   "id": "muscle.serratus_posterior_superior",
+   "en": "serratus posterior superior",
+   "zh": "上后锯肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "back",
+   "group": "后锯肌",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1542",
+    "FJ1542M"
+   ]
+  },
+  {
+   "id": "muscle.serratus_posterior_inferior",
+   "en": "serratus posterior inferior",
+   "zh": "下后锯肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "back",
+   "group": "后锯肌",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1541",
+    "FJ1541M"
+   ]
+  },
+  {
+   "id": "muscle.erector_spinae",
+   "en": "iliocostalis lumborum",
+   "zh": "腰髂肋肌",
+   "kind": "muscle",
+   "layer": 40,
+   "region": "back",
+   "group": "竖脊肌",
+   "kb": "muscle.erector_spinae",
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1527",
+    "FJ1527M"
+   ]
+  },
+  {
+   "id": "muscle.erector_spinae",
+   "en": "iliocostalis thoracis",
+   "zh": "胸髂肋肌",
+   "kind": "muscle",
+   "layer": 40,
+   "region": "back",
+   "group": "竖脊肌",
+   "kb": "muscle.erector_spinae",
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1528",
+    "FJ1528M"
+   ]
+  },
+  {
+   "id": "muscle.erector_spinae",
+   "en": "iliocostalis cervicis",
+   "zh": "颈髂肋肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "back",
+   "group": "竖脊肌",
+   "kb": "muscle.erector_spinae",
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1526",
+    "FJ1526M"
+   ]
+  },
+  {
+   "id": "muscle.erector_spinae",
+   "en": "longissimus thoracis",
+   "zh": "胸最长肌",
+   "kind": "muscle",
+   "layer": 40,
+   "region": "back",
+   "group": "竖脊肌",
+   "kb": "muscle.erector_spinae",
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1535",
+    "FJ1535M"
+   ]
+  },
+  {
+   "id": "muscle.erector_spinae",
+   "en": "longissimus cervicis",
+   "zh": "颈最长肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "back",
+   "group": "竖脊肌",
+   "kb": "muscle.erector_spinae",
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1534",
+    "FJ1534M"
+   ]
+  },
+  {
+   "id": "muscle.erector_spinae",
+   "en": "longissimus capitis",
+   "zh": "头最长肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "back",
+   "group": "竖脊肌",
+   "kb": "muscle.erector_spinae",
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1533",
+    "FJ1533M"
+   ]
+  },
+  {
+   "id": "muscle.erector_spinae",
+   "en": "spinalis thoracis",
+   "zh": "胸棘肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "back",
+   "group": "竖脊肌",
+   "kb": "muscle.erector_spinae",
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1544",
+    "FJ1544M"
+   ]
+  },
+  {
+   "id": "muscle.erector_spinae",
+   "en": "spinalis",
+   "zh": "棘肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "back",
+   "group": "竖脊肌",
+   "kb": "muscle.erector_spinae",
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1543",
+    "FJ1543M",
+    "FJ1544",
+    "FJ1544M"
+   ]
+  },
+  {
+   "id": "muscle.erector_spinae",
+   "en": "semispinalis thoracis",
+   "zh": "胸半棘肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "back",
+   "group": "横突棘肌",
+   "kb": "muscle.erector_spinae",
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1540",
+    "FJ1540M"
+   ]
+  },
+  {
+   "id": "muscle.erector_spinae",
+   "en": "semispinalis cervicis",
+   "zh": "颈半棘肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "back",
+   "group": "横突棘肌",
+   "kb": "muscle.erector_spinae",
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1539",
+    "FJ1539M"
+   ]
+  },
+  {
+   "id": "muscle.erector_spinae",
+   "en": "semispinalis capitis",
+   "zh": "头半棘肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "back",
+   "group": "横突棘肌",
+   "kb": "muscle.erector_spinae",
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1538",
+    "FJ1538M"
+   ]
+  },
+  {
+   "id": "muscle.multifidus",
+   "en": "multifidus",
+   "zh": "多裂肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "back",
+   "group": "横突棘肌",
+   "kb": "muscle.multifidus",
+   "sub": null,
+   "aliases": [],
+   "fj": [],
+   "proc": true
+  },
+  {
+   "id": "muscle.erector_spinae",
+   "en": "cervical rotator",
+   "zh": "颈回旋肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "back",
+   "group": "横突棘肌",
+   "kb": "muscle.erector_spinae",
+   "sub": null,
+   "aliases": [
+    "rotator"
+   ],
+   "fj": [
+    "FJ1522",
+    "FJ1522M",
+    "FJ1524",
+    "FJ1524M",
+    "FJ1525",
+    "FJ1525M"
+   ]
+  },
+  {
+   "id": "muscle.erector_spinae",
+   "en": "thoracic rotator",
+   "zh": "胸回旋肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "back",
+   "group": "横突棘肌",
+   "kb": "muscle.erector_spinae",
+   "sub": null,
+   "aliases": [
+    "rotator"
+   ],
+   "fj": [
+    "FJ1522",
+    "FJ1522M",
+    "FJ1524",
+    "FJ1524M",
+    "FJ1525",
+    "FJ1525M"
+   ]
+  },
+  {
+   "id": "muscle.erector_spinae",
+   "en": "lumbar rotator",
+   "zh": "腰回旋肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "back",
+   "group": "横突棘肌",
+   "kb": "muscle.erector_spinae",
+   "sub": null,
+   "aliases": [
+    "rotator"
+   ],
+   "fj": [
+    "FJ1522",
+    "FJ1522M",
+    "FJ1524",
+    "FJ1524M",
+    "FJ1525",
+    "FJ1525M"
+   ]
+  },
+  {
+   "id": "muscle.erector_spinae",
+   "en": "interspinalis",
+   "zh": "棘间肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "back",
+   "group": "棘间肌",
+   "kb": "muscle.erector_spinae",
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1551",
+    "FJ1551M"
+   ]
+  },
+  {
+   "id": "muscle.erector_spinae",
+   "en": "interspinalis thoracis",
+   "zh": "胸棘间肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "back",
+   "group": "棘间肌",
+   "kb": "muscle.erector_spinae",
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1551",
+    "FJ1551M"
+   ]
+  },
+  {
+   "id": "muscle.erector_spinae",
+   "en": "lumbar intertransversarius",
+   "zh": "腰横突间肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "back",
+   "group": "横突间肌",
+   "kb": "muscle.erector_spinae",
+   "sub": null,
+   "aliases": [
+    "intertransversarius"
+   ],
+   "fj": [
+    "FJ1547",
+    "FJ1547M",
+    "FJ1548",
+    "FJ1548M"
+   ]
+  },
+  {
+   "id": "muscle.erector_spinae",
+   "en": "medial lumbar intertransversarius",
+   "zh": "腰内侧横突间肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "back",
+   "group": "横突间肌",
+   "kb": "muscle.erector_spinae",
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1548",
+    "FJ1548M"
+   ]
+  },
+  {
+   "id": "muscle.erector_spinae",
+   "en": "lateral lumbar intertransversarius",
+   "zh": "腰外侧横突间肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "back",
+   "group": "横突间肌",
+   "kb": "muscle.erector_spinae",
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1547",
+    "FJ1547M"
+   ]
+  },
+  {
+   "id": "muscle.levatores_costarum_breves",
+   "en": "levatores costarum breves",
+   "zh": "提肋短肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "back",
+   "group": "提肋肌",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1462",
+    "FJ1462M"
+   ]
+  },
+  {
+   "id": "muscle.levatores_costarum_longi",
+   "en": "levatores costarum longi",
+   "zh": "提肋长肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "back",
+   "group": "提肋肌",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1463",
+    "FJ1463M"
+   ]
+  },
+  {
+   "id": "muscle.pectoralis_major",
+   "en": "pectoralis major",
+   "zh": "胸大肌",
+   "kind": "muscle",
+   "layer": 30,
+   "region": "chest",
+   "group": "胸上肢肌",
+   "kb": "muscle.pectoralis_major",
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1446",
+    "FJ1446M",
+    "FJ1447",
+    "FJ1447M",
+    "FJ1464",
+    "FJ1464M"
+   ]
+  },
+  {
+   "id": "muscle.pectoralis_minor",
+   "en": "pectoralis minor",
+   "zh": "胸小肌",
+   "kind": "muscle",
+   "layer": 40,
+   "region": "chest",
+   "group": "胸上肢肌",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1456",
+    "FJ1456M"
+   ]
+  },
+  {
+   "id": "muscle.subclavius",
+   "en": "subclavius",
+   "zh": "锁骨下肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "chest",
+   "group": "胸上肢肌",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1460",
+    "FJ1460M"
+   ]
+  },
+  {
+   "id": "muscle.serratus_anterior",
+   "en": "serratus anterior",
+   "zh": "前锯肌",
+   "kind": "muscle",
+   "layer": 30,
+   "region": "chest",
+   "group": "胸上肢肌",
+   "kb": "muscle.serratus_anterior",
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1459",
+    "FJ1459M"
+   ]
+  },
+  {
+   "id": "muscle.external_intercostal",
+   "en": "external intercostal",
+   "zh": "肋间外肌",
+   "kind": "muscle",
+   "layer": 40,
+   "region": "trunk",
+   "group": "肋间肌",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1451",
+    "FJ1451M"
+   ]
+  },
+  {
+   "id": "muscle.internal_intercostal",
+   "en": "internal intercostal",
+   "zh": "肋间内肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "trunk",
+   "group": "肋间肌",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1455",
+    "FJ1455M"
+   ]
+  },
+  {
+   "id": "muscle.innermost_intercostal",
+   "en": "innermost intercostal",
+   "zh": "肋间最内肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "trunk",
+   "group": "肋间肌",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1454",
+    "FJ1454M"
+   ]
+  },
+  {
+   "id": "muscle.subcostalis",
+   "en": "subcostalis",
+   "zh": "肋下肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "trunk",
+   "group": "肋间肌",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [],
+   "proc": true
+  },
+  {
+   "id": "muscle.transversus_thoracis",
+   "en": "transversus thoracis",
+   "zh": "胸横肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "trunk",
+   "group": "胸壁深层",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1461",
+    "FJ1461M"
+   ]
+  },
+  {
+   "id": "muscle.diaphragm",
+   "en": "diaphragm",
+   "zh": "膈肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "trunk",
+   "group": "呼吸肌",
+   "kb": "muscle.diaphragm",
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ3131"
+   ]
+  },
+  {
+   "id": "muscle.rectus_abdominis",
+   "en": "rectus abdominis",
+   "zh": "腹直肌",
+   "kind": "muscle",
+   "layer": 30,
+   "region": "trunk",
+   "group": "腹前外侧群",
+   "kb": "muscle.rectus_abdominis",
+   "sub": null,
+   "aliases": [],
+   "fj": [],
+   "proc": true
+  },
+  {
+   "id": "muscle.external_oblique",
+   "en": "external oblique",
+   "zh": "腹外斜肌",
+   "kind": "muscle",
+   "layer": 30,
+   "region": "trunk",
+   "group": "腹前外侧群",
+   "kb": "muscle.external_oblique",
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1452",
+    "FJ1452M"
+   ]
+  },
+  {
+   "id": "muscle.internal_oblique",
+   "en": "internal oblique",
+   "zh": "腹内斜肌",
+   "kind": "muscle",
+   "layer": 40,
+   "region": "trunk",
+   "group": "腹前外侧群",
+   "kb": "muscle.internal_oblique",
+   "sub": null,
+   "aliases": [],
+   "fj": [],
+   "proc": true
+  },
+  {
+   "id": "muscle.transversus_abdominis",
+   "en": "transversus abdominis",
+   "zh": "腹横肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "trunk",
+   "group": "腹前外侧群",
+   "kb": "muscle.transversus_abdominis",
+   "sub": null,
+   "aliases": [],
+   "fj": [],
+   "proc": true
+  },
+  {
+   "id": "muscle.quadratus_lumborum",
+   "en": "quadratus lumborum",
+   "zh": "腰方肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "trunk",
+   "group": "腹后壁",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [],
+   "proc": true
+  },
+  {
+   "id": "muscle.deltoid",
+   "en": "deltoid",
+   "zh": "三角肌",
+   "kind": "muscle",
+   "layer": 30,
+   "region": "shoulder",
+   "group": "肩带肌",
+   "kb": "muscle.deltoid",
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1467",
+    "FJ1467M",
+    "FJ1468",
+    "FJ1468M",
+    "FJ1513",
+    "FJ1513M"
+   ]
+  },
+  {
+   "id": "muscle.infraspinatus",
+   "en": "supraspinatus",
+   "zh": "冈上肌",
+   "kind": "muscle",
+   "layer": 40,
+   "region": "shoulder",
+   "group": "肩袖",
+   "kb": "muscle.infraspinatus",
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1506",
+    "FJ1506M"
+   ]
+  },
+  {
+   "id": "muscle.infraspinatus",
+   "en": "infraspinatus",
+   "zh": "冈下肌",
+   "kind": "muscle",
+   "layer": 40,
+   "region": "shoulder",
+   "group": "肩袖",
+   "kb": "muscle.infraspinatus",
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1500",
+    "FJ1500M"
+   ]
+  },
+  {
+   "id": "muscle.teres_minor",
+   "en": "teres minor",
+   "zh": "小圆肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "shoulder",
+   "group": "肩袖",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1508",
+    "FJ1508M"
+   ]
+  },
+  {
+   "id": "muscle.subscapularis",
+   "en": "subscapularis",
+   "zh": "肩胛下肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "shoulder",
+   "group": "肩袖",
+   "kb": "muscle.subscapularis",
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1504",
+    "FJ1504M"
+   ]
+  },
+  {
+   "id": "muscle.teres_major",
+   "en": "teres major",
+   "zh": "大圆肌",
+   "kind": "muscle",
+   "layer": 40,
+   "region": "shoulder",
+   "group": "肩胛下肌群",
+   "kb": "muscle.teres_major",
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1507",
+    "FJ1507M"
+   ]
+  },
+  {
+   "id": "muscle.biceps_brachii",
+   "en": "biceps brachii",
+   "zh": "肱二头肌",
+   "kind": "muscle",
+   "layer": 30,
+   "region": "arm",
+   "group": "臂前群",
+   "kb": "muscle.biceps_brachii",
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1478",
+    "FJ1478M",
+    "FJ1512",
+    "FJ1512M"
+   ]
+  },
+  {
+   "id": "muscle.brachialis",
+   "en": "brachialis",
+   "zh": "肱肌",
+   "kind": "muscle",
+   "layer": 40,
+   "region": "arm",
+   "group": "臂前群",
+   "kb": "muscle.brachialis",
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1486",
+    "FJ1486M"
+   ]
+  },
+  {
+   "id": "muscle.brachialis",
+   "en": "coracobrachialis",
+   "zh": "喙肱肌",
+   "kind": "muscle",
+   "layer": 40,
+   "region": "arm",
+   "group": "臂前群",
+   "kb": "muscle.brachialis",
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1488",
+    "FJ1488M"
+   ]
+  },
+  {
+   "id": "muscle.triceps_brachii",
+   "en": "triceps brachii",
+   "zh": "肱三头肌",
+   "kind": "muscle",
+   "layer": 30,
+   "region": "arm",
+   "group": "臂后群",
+   "kb": "muscle.triceps_brachii",
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1477",
+    "FJ1477M",
+    "FJ1479",
+    "FJ1479M",
+    "FJ1480",
+    "FJ1480M"
+   ]
+  },
+  {
+   "id": "muscle.anconeus",
+   "en": "anconeus",
+   "zh": "肘肌",
+   "kind": "muscle",
+   "layer": 40,
+   "region": "arm",
+   "group": "臂后群",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1485",
+    "FJ1485M"
+   ]
+  },
+  {
+   "id": "muscle.brachioradialis",
+   "en": "brachioradialis",
+   "zh": "肱桡肌",
+   "kind": "muscle",
+   "layer": 30,
+   "region": "forearm",
+   "group": "前臂前群·浅层",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1487",
+    "FJ1487M"
+   ]
+  },
+  {
+   "id": "muscle.pronator_teres",
+   "en": "pronator teres",
+   "zh": "旋前圆肌",
+   "kind": "muscle",
+   "layer": 30,
+   "region": "forearm",
+   "group": "前臂前群·浅层",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1474",
+    "FJ1474M",
+    "FJ1516",
+    "FJ1516M"
+   ]
+  },
+  {
+   "id": "muscle.flexor_carpi_radialis",
+   "en": "flexor carpi radialis",
+   "zh": "桡侧腕屈肌",
+   "kind": "muscle",
+   "layer": 30,
+   "region": "forearm",
+   "group": "前臂前群·浅层",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1496",
+    "FJ1496M"
+   ]
+  },
+  {
+   "id": "muscle.palmaris_longus",
+   "en": "palmaris longus",
+   "zh": "掌长肌",
+   "kind": "muscle",
+   "layer": 30,
+   "region": "forearm",
+   "group": "前臂前群·浅层",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1502",
+    "FJ1502M"
+   ]
+  },
+  {
+   "id": "muscle.flexor_carpi_ulnaris",
+   "en": "flexor carpi ulnaris",
+   "zh": "尺侧腕屈肌",
+   "kind": "muscle",
+   "layer": 30,
+   "region": "forearm",
+   "group": "前臂前群·浅层",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1473",
+    "FJ1473M",
+    "FJ1518",
+    "FJ1518M"
+   ]
+  },
+  {
+   "id": "muscle.flexor_digitorum_superficialis",
+   "en": "flexor digitorum superficialis",
+   "zh": "指浅屈肌",
+   "kind": "muscle",
+   "layer": 40,
+   "region": "forearm",
+   "group": "前臂前群·浅层",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1475",
+    "FJ1475M",
+    "FJ1499",
+    "FJ1499M"
+   ]
+  },
+  {
+   "id": "muscle.flexor_digitorum_profundus",
+   "en": "flexor digitorum profundus",
+   "zh": "指深屈肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "forearm",
+   "group": "前臂前群·深层",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1497",
+    "FJ1497M"
+   ]
+  },
+  {
+   "id": "muscle.flexor_pollicis_longus",
+   "en": "flexor pollicis longus",
+   "zh": "拇长屈肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "forearm",
+   "group": "前臂前群·深层",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1498",
+    "FJ1498M"
+   ]
+  },
+  {
+   "id": "muscle.pronator_quadratus",
+   "en": "pronator quadratus",
+   "zh": "旋前方肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "forearm",
+   "group": "前臂前群·深层",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1503",
+    "FJ1503M"
+   ]
+  },
+  {
+   "id": "muscle.extensor_carpi_radialis_longus",
+   "en": "extensor carpi radialis longus",
+   "zh": "桡侧腕长伸肌",
+   "kind": "muscle",
+   "layer": 30,
+   "region": "forearm",
+   "group": "前臂后群·浅层",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1490",
+    "FJ1490M"
+   ]
+  },
+  {
+   "id": "muscle.extensor_carpi_radialis_brevis",
+   "en": "extensor carpi radialis brevis",
+   "zh": "桡侧腕短伸肌",
+   "kind": "muscle",
+   "layer": 30,
+   "region": "forearm",
+   "group": "前臂后群·浅层",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1489",
+    "FJ1489M"
+   ]
+  },
+  {
+   "id": "muscle.extensor_digitorum",
+   "en": "extensor digitorum",
+   "zh": "指伸肌",
+   "kind": "muscle",
+   "layer": 30,
+   "region": "forearm",
+   "group": "前臂后群·浅层",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1492",
+    "FJ1492M"
+   ]
+  },
+  {
+   "id": "muscle.extensor_digiti_minimi",
+   "en": "extensor digiti minimi",
+   "zh": "小指伸肌",
+   "kind": "muscle",
+   "layer": 30,
+   "region": "forearm",
+   "group": "前臂后群·浅层",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1491",
+    "FJ1491M"
+   ]
+  },
+  {
+   "id": "muscle.extensor_carpi_ulnaris",
+   "en": "extensor carpi ulnaris",
+   "zh": "尺侧腕伸肌",
+   "kind": "muscle",
+   "layer": 30,
+   "region": "forearm",
+   "group": "前臂后群·浅层",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1472",
+    "FJ1472M",
+    "FJ1517",
+    "FJ1517M"
+   ]
+  },
+  {
+   "id": "muscle.supinator",
+   "en": "supinator",
+   "zh": "旋后肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "forearm",
+   "group": "前臂后群·深层",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1505",
+    "FJ1505M"
+   ]
+  },
+  {
+   "id": "muscle.abductor_pollicis_longus",
+   "en": "abductor pollicis longus",
+   "zh": "拇长展肌",
+   "kind": "muscle",
+   "layer": 40,
+   "region": "forearm",
+   "group": "前臂后群·深层",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1484",
+    "FJ1484M"
+   ]
+  },
+  {
+   "id": "muscle.extensor_pollicis_longus",
+   "en": "extensor pollicis longus",
+   "zh": "拇长伸肌",
+   "kind": "muscle",
+   "layer": 40,
+   "region": "forearm",
+   "group": "前臂后群·深层",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1495",
+    "FJ1495M"
+   ]
+  },
+  {
+   "id": "muscle.extensor_pollicis_brevis",
+   "en": "extensor pollicis brevis",
+   "zh": "拇短伸肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "forearm",
+   "group": "前臂后群·深层",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1494",
+    "FJ1494M"
+   ]
+  },
+  {
+   "id": "muscle.extensor_indicis",
+   "en": "extensor indicis",
+   "zh": "示指伸肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "forearm",
+   "group": "前臂后群·深层",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1493",
+    "FJ1493M"
+   ]
+  },
+  {
+   "id": "muscle.abductor_pollicis_brevis",
+   "en": "abductor pollicis brevis",
+   "zh": "拇短展肌",
+   "kind": "muscle",
+   "layer": 30,
+   "region": "hand",
+   "group": "鱼际",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1483",
+    "FJ1483M"
+   ]
+  },
+  {
+   "id": "muscle.flexor_pollicis_brevis",
+   "en": "flexor pollicis brevis",
+   "zh": "拇短屈肌",
+   "kind": "muscle",
+   "layer": 30,
+   "region": "hand",
+   "group": "鱼际",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1469",
+    "FJ1469M",
+    "FJ1514",
+    "FJ1514M"
+   ]
+  },
+  {
+   "id": "muscle.opponens_pollicis",
+   "en": "opponens pollicis",
+   "zh": "拇对掌肌",
+   "kind": "muscle",
+   "layer": 40,
+   "region": "hand",
+   "group": "鱼际",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1501",
+    "FJ1501M"
+   ]
+  },
+  {
+   "id": "muscle.adductor_pollicis",
+   "en": "adductor pollicis",
+   "zh": "拇收肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "hand",
+   "group": "鱼际",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1481",
+    "FJ1481M",
+    "FJ1515",
+    "FJ1515M"
+   ]
+  },
+  {
+   "id": "muscle.abductor_digiti_minimi_of_hand",
+   "en": "abductor digiti minimi of hand",
+   "zh": "小指展肌",
+   "kind": "muscle",
+   "layer": 30,
+   "region": "hand",
+   "group": "小鱼际",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1466",
+    "FJ1466M"
+   ]
+  },
+  {
+   "id": "muscle.flexor_digiti_minimi_brevis_of_hand",
+   "en": "flexor digiti minimi brevis of hand",
+   "zh": "小指短屈肌",
+   "kind": "muscle",
+   "layer": 30,
+   "region": "hand",
+   "group": "小鱼际",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1470",
+    "FJ1470M"
+   ]
+  },
+  {
+   "id": "muscle.opponens_digiti_minimi_of_hand",
+   "en": "opponens digiti minimi of hand",
+   "zh": "小指对掌肌",
+   "kind": "muscle",
+   "layer": 40,
+   "region": "hand",
+   "group": "小鱼际",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1482",
+    "FJ1482M"
+   ]
+  },
+  {
+   "id": "muscle.lumbrical_of_hand",
+   "en": "lumbrical of hand",
+   "zh": "手蚓状肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "hand",
+   "group": "中肌群",
+   "kb": null,
+   "sub": null,
+   "aliases": [
+    "lumbricals of hand",
+    "lumbrical"
+   ],
+   "fj": [
+    "FJ1510",
+    "FJ1510M"
+   ]
+  },
+  {
+   "id": "muscle.dorsal_interosseous_of_hand",
+   "en": "dorsal interosseous of hand",
+   "zh": "骨间背侧肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "hand",
+   "group": "中肌群",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [],
+   "proc": true
+  },
+  {
+   "id": "muscle.palmar_interosseous_of_hand",
+   "en": "palmar interosseous of hand",
+   "zh": "骨间掌侧肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "hand",
+   "group": "中肌群",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [],
+   "proc": true
+  },
+  {
+   "id": "muscle.gluteus_maximus",
+   "en": "gluteus maximus",
+   "zh": "臀大肌",
+   "kind": "muscle",
+   "layer": 30,
+   "region": "hip",
+   "group": "臀肌群·浅层",
+   "kb": "muscle.gluteus_maximus",
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1418",
+    "FJ1418M"
+   ]
+  },
+  {
+   "id": "muscle.gluteus_medius",
+   "en": "gluteus medius",
+   "zh": "臀中肌",
+   "kind": "muscle",
+   "layer": 40,
+   "region": "hip",
+   "group": "臀肌群·中层",
+   "kb": "muscle.gluteus_medius",
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1419",
+    "FJ1419M"
+   ]
+  },
+  {
+   "id": "muscle.gluteus_minimus",
+   "en": "gluteus minimus",
+   "zh": "臀小肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "hip",
+   "group": "臀肌群·深层",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1420",
+    "FJ1420M"
+   ]
+  },
+  {
+   "id": "muscle.tensor_fasciae_latae",
+   "en": "tensor fasciae latae",
+   "zh": "阔筋膜张肌",
+   "kind": "muscle",
+   "layer": 30,
+   "region": "hip",
+   "group": "髋外侧群",
+   "kb": "muscle.tensor_fasciae_latae",
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1438",
+    "FJ1438M"
+   ]
+  },
+  {
+   "id": "muscle.piriformis",
+   "en": "piriformis",
+   "zh": "梨状肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "hip",
+   "group": "髋短旋肌群",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1428",
+    "FJ1428M"
+   ]
+  },
+  {
+   "id": "muscle.obturator_internus",
+   "en": "obturator internus",
+   "zh": "闭孔内肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "hip",
+   "group": "髋短旋肌群",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1426",
+    "FJ1426M"
+   ]
+  },
+  {
+   "id": "muscle.obturator_externus",
+   "en": "obturator externus",
+   "zh": "闭孔外肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "hip",
+   "group": "髋短旋肌群",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1425",
+    "FJ1425M"
+   ]
+  },
+  {
+   "id": "muscle.gemellus_superior",
+   "en": "gemellus superior",
+   "zh": "上孖肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "hip",
+   "group": "髋短旋肌群",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1417",
+    "FJ1417M"
+   ]
+  },
+  {
+   "id": "muscle.gemellus_inferior",
+   "en": "gemellus inferior",
+   "zh": "下孖肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "hip",
+   "group": "髋短旋肌群",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1416",
+    "FJ1416M"
+   ]
+  },
+  {
+   "id": "muscle.quadratus_femoris",
+   "en": "quadratus femoris",
+   "zh": "股方肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "hip",
+   "group": "髋短旋肌群",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1432",
+    "FJ1432M"
+   ]
+  },
+  {
+   "id": "muscle.iliopsoas",
+   "en": "psoas major",
+   "zh": "腰大肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "hip",
+   "group": "髂腰肌",
+   "kb": "muscle.iliopsoas",
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1431",
+    "FJ1431M"
+   ]
+  },
+  {
+   "id": "muscle.iliopsoas",
+   "en": "iliacus",
+   "zh": "髂肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "hip",
+   "group": "髂腰肌",
+   "kb": "muscle.iliopsoas",
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1422",
+    "FJ1422M"
+   ]
+  },
+  {
+   "id": "muscle.sartorius",
+   "en": "sartorius",
+   "zh": "缝匠肌",
+   "kind": "muscle",
+   "layer": 30,
+   "region": "thigh",
+   "group": "股前群",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1434",
+    "FJ1434M"
+   ]
+  },
+  {
+   "id": "muscle.rectus_femoris",
+   "en": "rectus femoris",
+   "zh": "股直肌",
+   "kind": "muscle",
+   "layer": 30,
+   "region": "thigh",
+   "group": "股四头肌",
+   "kb": "muscle.rectus_femoris",
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1433",
+    "FJ1433M"
+   ]
+  },
+  {
+   "id": "muscle.vastus_lateralis",
+   "en": "vastus lateralis",
+   "zh": "股外侧肌",
+   "kind": "muscle",
+   "layer": 30,
+   "region": "thigh",
+   "group": "股四头肌",
+   "kb": "muscle.vastus_lateralis",
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1442",
+    "FJ1442M"
+   ]
+  },
+  {
+   "id": "muscle.vastus_medialis",
+   "en": "vastus medialis",
+   "zh": "股内侧肌",
+   "kind": "muscle",
+   "layer": 30,
+   "region": "thigh",
+   "group": "股四头肌",
+   "kb": "muscle.vastus_medialis",
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1443",
+    "FJ1443M"
+   ]
+  },
+  {
+   "id": "muscle.vastus_intermedius",
+   "en": "vastus intermedius",
+   "zh": "股中间肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "thigh",
+   "group": "股四头肌",
+   "kb": "muscle.vastus_intermedius",
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1441",
+    "FJ1441M"
+   ]
+  },
+  {
+   "id": "muscle.pectineus",
+   "en": "pectineus",
+   "zh": "耻骨肌",
+   "kind": "muscle",
+   "layer": 40,
+   "region": "thigh",
+   "group": "股内侧群",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1427",
+    "FJ1427M"
+   ]
+  },
+  {
+   "id": "muscle.adductor_longus",
+   "en": "adductor longus",
+   "zh": "长收肌",
+   "kind": "muscle",
+   "layer": 40,
+   "region": "thigh",
+   "group": "股内侧群",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1402",
+    "FJ1402M"
+   ]
+  },
+  {
+   "id": "muscle.adductor_brevis",
+   "en": "adductor brevis",
+   "zh": "短收肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "thigh",
+   "group": "股内侧群",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1401",
+    "FJ1401M"
+   ]
+  },
+  {
+   "id": "muscle.adductor_magnus",
+   "en": "adductor magnus",
+   "zh": "大收肌",
+   "kind": "muscle",
+   "layer": 40,
+   "region": "thigh",
+   "group": "股内侧群",
+   "kb": "muscle.adductor_magnus",
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1403",
+    "FJ1403M"
+   ]
+  },
+  {
+   "id": "muscle.adductor_minimus",
+   "en": "adductor minimus",
+   "zh": "小收肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "thigh",
+   "group": "股内侧群",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1404",
+    "FJ1404M"
+   ]
+  },
+  {
+   "id": "muscle.gracilis",
+   "en": "gracilis",
+   "zh": "股薄肌",
+   "kind": "muscle",
+   "layer": 30,
+   "region": "thigh",
+   "group": "股内侧群",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1421",
+    "FJ1421M"
+   ]
+  },
+  {
+   "id": "muscle.hamstrings.biceps_femoris",
+   "en": "biceps femoris",
+   "zh": "股二头肌",
+   "kind": "muscle",
+   "layer": 30,
+   "region": "thigh",
+   "group": "腘绳肌",
+   "kb": "muscle.hamstrings.biceps_femoris",
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1395",
+    "FJ1395M",
+    "FJ1444",
+    "FJ1444M"
+   ]
+  },
+  {
+   "id": "muscle.hamstrings.semitendinosus",
+   "en": "semitendinosus",
+   "zh": "半腱肌",
+   "kind": "muscle",
+   "layer": 30,
+   "region": "thigh",
+   "group": "腘绳肌",
+   "kb": "muscle.hamstrings.semitendinosus",
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1436",
+    "FJ1436M"
+   ]
+  },
+  {
+   "id": "muscle.hamstrings.semimembranosus",
+   "en": "semimembranosus",
+   "zh": "半膜肌",
+   "kind": "muscle",
+   "layer": 40,
+   "region": "thigh",
+   "group": "腘绳肌",
+   "kb": "muscle.hamstrings.semimembranosus",
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1435",
+    "FJ1435M"
+   ]
+  },
+  {
+   "id": "muscle.tibialis_anterior",
+   "en": "tibialis anterior",
+   "zh": "胫骨前肌",
+   "kind": "muscle",
+   "layer": 30,
+   "region": "leg",
+   "group": "小腿前群",
+   "kb": "muscle.tibialis_anterior",
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1439",
+    "FJ1439M"
+   ]
+  },
+  {
+   "id": "muscle.extensor_digitorum_longus",
+   "en": "extensor digitorum longus",
+   "zh": "趾长伸肌",
+   "kind": "muscle",
+   "layer": 30,
+   "region": "leg",
+   "group": "小腿前群",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1406",
+    "FJ1406M"
+   ]
+  },
+  {
+   "id": "muscle.extensor_hallucis_longus",
+   "en": "extensor hallucis longus",
+   "zh": "拇长伸肌",
+   "kind": "muscle",
+   "layer": 40,
+   "region": "leg",
+   "group": "小腿前群",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1408",
+    "FJ1408M"
+   ]
+  },
+  {
+   "id": "muscle.fibularis_tertius",
+   "en": "fibularis tertius",
+   "zh": "腓骨第三肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "leg",
+   "group": "小腿前群",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1411",
+    "FJ1411M"
+   ]
+  },
+  {
+   "id": "muscle.fibularis_longus",
+   "en": "fibularis longus",
+   "zh": "腓骨长肌",
+   "kind": "muscle",
+   "layer": 30,
+   "region": "leg",
+   "group": "小腿外侧群",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1410",
+    "FJ1410M"
+   ]
+  },
+  {
+   "id": "muscle.fibularis_brevis",
+   "en": "fibularis brevis",
+   "zh": "腓骨短肌",
+   "kind": "muscle",
+   "layer": 40,
+   "region": "leg",
+   "group": "小腿外侧群",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1409",
+    "FJ1409M"
+   ]
+  },
+  {
+   "id": "muscle.gastrocnemius",
+   "en": "gastrocnemius",
+   "zh": "腓肠肌",
+   "kind": "muscle",
+   "layer": 30,
+   "region": "leg",
+   "group": "小腿三头肌",
+   "kb": "muscle.gastrocnemius",
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1394",
+    "FJ1394M",
+    "FJ1397",
+    "FJ1397M"
+   ]
+  },
+  {
+   "id": "muscle.soleus",
+   "en": "soleus",
+   "zh": "比目鱼肌",
+   "kind": "muscle",
+   "layer": 40,
+   "region": "leg",
+   "group": "小腿三头肌",
+   "kb": "muscle.soleus",
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1437",
+    "FJ1437M"
+   ]
+  },
+  {
+   "id": "muscle.plantaris",
+   "en": "plantaris",
+   "zh": "跖肌",
+   "kind": "muscle",
+   "layer": 40,
+   "region": "leg",
+   "group": "小腿后群·浅层",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1429",
+    "FJ1429M"
+   ]
+  },
+  {
+   "id": "muscle.popliteus",
+   "en": "popliteus",
+   "zh": "腘肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "leg",
+   "group": "小腿后群·深层",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1430",
+    "FJ1430M"
+   ]
+  },
+  {
+   "id": "muscle.tibialis_posterior",
+   "en": "tibialis posterior",
+   "zh": "胫骨后肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "leg",
+   "group": "小腿后群·深层",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1440",
+    "FJ1440M"
+   ]
+  },
+  {
+   "id": "muscle.flexor_digitorum_longus",
+   "en": "flexor digitorum longus",
+   "zh": "趾长屈肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "leg",
+   "group": "小腿后群·深层",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1414",
+    "FJ1414M"
+   ]
+  },
+  {
+   "id": "muscle.flexor_hallucis_longus",
+   "en": "flexor hallucis longus",
+   "zh": "拇长屈肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "leg",
+   "group": "小腿后群·深层",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1415",
+    "FJ1415M"
+   ]
+  },
+  {
+   "id": "muscle.abductor_hallucis",
+   "en": "abductor hallucis",
+   "zh": "拇展肌",
+   "kind": "muscle",
+   "layer": 30,
+   "region": "foot",
+   "group": "足底内侧",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1400",
+    "FJ1400M"
+   ]
+  },
+  {
+   "id": "muscle.flexor_digitorum_brevis",
+   "en": "flexor digitorum brevis",
+   "zh": "趾短屈肌",
+   "kind": "muscle",
+   "layer": 30,
+   "region": "foot",
+   "group": "足底内侧",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1413",
+    "FJ1413M"
+   ]
+  },
+  {
+   "id": "muscle.flexor_hallucis_brevis",
+   "en": "flexor hallucis brevis",
+   "zh": "拇短屈肌",
+   "kind": "muscle",
+   "layer": 40,
+   "region": "foot",
+   "group": "足底内侧",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1393",
+    "FJ1393M",
+    "FJ1396",
+    "FJ1396M"
+   ]
+  },
+  {
+   "id": "muscle.abductor_digiti_minimi_of_foot",
+   "en": "abductor digiti minimi of foot",
+   "zh": "小趾展肌",
+   "kind": "muscle",
+   "layer": 30,
+   "region": "foot",
+   "group": "足底外侧",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1390",
+    "FJ1390M"
+   ]
+  },
+  {
+   "id": "muscle.flexor_digiti_minimi_brevis_of_foot",
+   "en": "flexor digiti minimi brevis of foot",
+   "zh": "小趾短屈肌",
+   "kind": "muscle",
+   "layer": 40,
+   "region": "foot",
+   "group": "足底外侧",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1391",
+    "FJ1391M"
+   ]
+  },
+  {
+   "id": "muscle.adductor_hallucis",
+   "en": "adductor hallucis",
+   "zh": "拇收肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "foot",
+   "group": "足底中间",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1398",
+    "FJ1398M",
+    "FJ1445",
+    "FJ1445M"
+   ]
+  },
+  {
+   "id": "muscle.flexor_accessorius",
+   "en": "flexor accessorius",
+   "zh": "足底方肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "foot",
+   "group": "足底中间",
+   "kb": null,
+   "sub": null,
+   "aliases": [
+    "quadratus plantae"
+   ],
+   "fj": [
+    "FJ1412",
+    "FJ1412M"
+   ]
+  },
+  {
+   "id": "muscle.opponens_digiti_minimi_of_foot",
+   "en": "opponens digiti minimi of foot",
+   "zh": "小趾对掌肌（足）",
+   "kind": "muscle",
+   "layer": 40,
+   "region": "foot",
+   "group": "足底外侧",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1399",
+    "FJ1399M"
+   ]
+  },
+  {
+   "id": "muscle.lumbrical_of_foot",
+   "en": "lumbrical of foot",
+   "zh": "足蚓状肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "foot",
+   "group": "足底中间",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1383",
+    "FJ1383M",
+    "FJ1385",
+    "FJ1385M",
+    "FJ1387",
+    "FJ1387M",
+    "FJ1389",
+    "FJ1389M"
+   ]
+  },
+  {
+   "id": "muscle.plantar_interosseous_of_foot",
+   "en": "plantar interosseous of foot",
+   "zh": "骨间足底侧肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "foot",
+   "group": "足底中间",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1384",
+    "FJ1384M",
+    "FJ1386",
+    "FJ1386M",
+    "FJ1388",
+    "FJ1388M"
+   ]
+  },
+  {
+   "id": "muscle.dorsal_interosseous_of_foot",
+   "en": "dorsal interosseous of foot",
+   "zh": "骨间背侧肌（足）",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "foot",
+   "group": "足背",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [],
+   "proc": true
+  },
+  {
+   "id": "muscle.extensor_digitorum_brevis",
+   "en": "extensor digitorum brevis",
+   "zh": "趾短伸肌",
+   "kind": "muscle",
+   "layer": 40,
+   "region": "foot",
+   "group": "足背",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [],
+   "proc": true
+  },
+  {
+   "id": "muscle.extensor_hallucis_brevis",
+   "en": "extensor hallucis brevis",
+   "zh": "拇短伸肌",
+   "kind": "muscle",
+   "layer": 40,
+   "region": "foot",
+   "group": "足背",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1407",
+    "FJ1407M"
+   ]
+  },
+  {
+   "id": "muscle.pubococcygeus",
+   "en": "pubococcygeus",
+   "zh": "耻尾肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "pelvis",
+   "group": "盆底肌",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1457M",
+    "FJ2545",
+    "FJ2550"
+   ]
+  },
+  {
+   "id": "muscle.puborectalis",
+   "en": "puborectalis",
+   "zh": "耻骨直肠肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "pelvis",
+   "group": "盆底肌",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1458M",
+    "FJ2546",
+    "FJ2551"
+   ]
+  },
+  {
+   "id": "muscle.superficial_perineal_muscle",
+   "en": "superficial perineal muscle",
+   "zh": "会阴浅层肌",
+   "kind": "muscle",
+   "layer": 40,
+   "region": "pelvis",
+   "group": "会阴肌",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1450",
+    "FJ1450M",
+    "FJ2543",
+    "FJ2548"
+   ]
+  },
+  {
+   "id": "muscle.uvular_muscle",
+   "en": "uvular muscle",
+   "zh": "悬雍垂肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "head",
+   "group": "腭肌",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ2762"
+   ]
+  },
+  {
+   "id": "muscle.iliococcygeus",
+   "en": "iliococcygeus",
+   "zh": "髂尾肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "pelvis",
+   "group": "盆底肌",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1453M",
+    "FJ2544",
+    "FJ2549"
+   ]
+  },
+  {
+   "id": "muscle.coccygeus",
+   "en": "coccygeus",
+   "zh": "尾骨肌",
+   "kind": "muscle",
+   "layer": 50,
+   "region": "pelvis",
+   "group": "盆底肌",
+   "kb": null,
+   "sub": null,
+   "aliases": [],
+   "fj": [
+    "FJ1449M",
+    "FJ2542",
+    "FJ2547"
+   ]
+  }
+ ]
+}

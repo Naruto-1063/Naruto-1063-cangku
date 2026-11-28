@@ -1,0 +1,30 @@
+# ---------------------------------------------------------------- 依赖
+node_modules/
+
+# ---------------------------------------------------------------- 构建产物
+# app/renderer 由 tools/build.mjs 从 product/ 生成（bundle.js + 数据副本 + MediaPipe）
+app/renderer/
+# tools/pack.mjs 的输出
+dist/
+# 本地验收用的打包运行时
+AnatomyAtlas-win32-x64/
+
+# ---------------------------------------------------------------- 原始资产
+# 626 MB 的 BodyParts3D OBJ + Z-Anatomy glTF，见 README「数据准备」
+assets/_raw/
+
+# ---------------------------------------------------------------- 临时与备份
+backup/
+_release/
+tools/.tmp/
+tools/.cache/
+tools/out/
+*.log
+*.tmp
+
+# ---------------------------------------------------------------- 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+__pycache__/

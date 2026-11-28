@@ -1,0 +1,314 @@
+{
+ "version": 1,
+ "source": "derived from BodyParts3D 4.0 mesh (CC BY-SA 2.1 JP)",
+ "generatedAt": "2026-11-26T04:28:53.042Z",
+ "units": "mm",
+ "axes": {
+  "x": "right-negative",
+  "y": "up",
+  "z": "forward"
+ },
+ "restPose": "anatomical",
+ "jointCount": 25,
+ "boneCount": 19,
+ "joints": {
+  "hipR": [
+   -77.8,
+   847.1,
+   72.1
+  ],
+  "kneeR": [
+   -70.7,
+   390.1,
+   75.1
+  ],
+  "ankleR": [
+   -69.9,
+   3,
+   77.8
+  ],
+  "toeR": [
+   -68.5,
+   -75,
+   189.8
+  ],
+  "shoulderR": [
+   -164.9,
+   1305.3,
+   77.1
+  ],
+  "elbowR": [
+   -209.9,
+   1042.3,
+   66.5
+  ],
+  "wristR": [
+   -263,
+   813.8,
+   115.2
+  ],
+  "hipL": [
+   77.1,
+   847.1,
+   72.5
+  ],
+  "kneeL": [
+   73,
+   389.8,
+   75.8
+  ],
+  "ankleL": [
+   71.9,
+   3.4,
+   77
+  ],
+  "toeL": [
+   70.5,
+   -74.6,
+   189
+  ],
+  "shoulderL": [
+   164.9,
+   1305.6,
+   76.4
+  ],
+  "elbowL": [
+   210.8,
+   1042,
+   66.8
+  ],
+  "wristL": [
+   261.4,
+   813.9,
+   114.7
+  ],
+  "nose": [
+   0.1,
+   1523.5,
+   178
+  ],
+  "hipCenter": [
+   -0.4,
+   847.1,
+   72.3
+  ],
+  "chestUp": [
+   0,
+   1305.5,
+   76.7
+  ],
+  "neckUp": [
+   0.1,
+   1433.5,
+   78
+  ],
+  "headTop": [
+   0.4,
+   1628.9,
+   146.2
+  ],
+  "spineLow": [
+   -0.3,
+   883.8,
+   72.7
+  ],
+  "spineMid": [
+   -0.2,
+   1030.4,
+   74.1
+  ],
+  "clavL": [
+   49.4,
+   1305.5,
+   76.6
+  ],
+  "handTipL": [
+   282.5,
+   718.3,
+   134.8
+  ],
+  "clavR": [
+   -49.5,
+   1305.4,
+   76.8
+  ],
+  "handTipR": [
+   -285.1,
+   718.4,
+   135.5
+  ]
+ },
+ "bones": [
+  {
+   "i": 0,
+   "id": "pelvis",
+   "label": "骨盆",
+   "head": "hipCenter",
+   "tail": "spineLow",
+   "parent": null,
+   "parentIndex": -1
+  },
+  {
+   "i": 1,
+   "id": "spine",
+   "label": "腰椎",
+   "head": "spineLow",
+   "tail": "spineMid",
+   "parent": "pelvis",
+   "parentIndex": 0
+  },
+  {
+   "i": 2,
+   "id": "chest",
+   "label": "胸椎",
+   "head": "spineMid",
+   "tail": "chestUp",
+   "parent": "spine",
+   "parentIndex": 1
+  },
+  {
+   "i": 3,
+   "id": "neck",
+   "label": "颈",
+   "head": "chestUp",
+   "tail": "neckUp",
+   "parent": "chest",
+   "parentIndex": 2
+  },
+  {
+   "i": 4,
+   "id": "head",
+   "label": "头",
+   "head": "neckUp",
+   "tail": "headTop",
+   "parent": "neck",
+   "parentIndex": 3
+  },
+  {
+   "i": 5,
+   "id": "clavL",
+   "label": "左锁骨",
+   "head": "clavL",
+   "tail": "shoulderL",
+   "parent": "chest",
+   "parentIndex": 2
+  },
+  {
+   "i": 6,
+   "id": "upperarmL",
+   "label": "左上臂",
+   "head": "shoulderL",
+   "tail": "elbowL",
+   "parent": "clavL",
+   "parentIndex": 5
+  },
+  {
+   "i": 7,
+   "id": "forearmL",
+   "label": "左前臂",
+   "head": "elbowL",
+   "tail": "wristL",
+   "parent": "upperarmL",
+   "parentIndex": 6
+  },
+  {
+   "i": 8,
+   "id": "handL",
+   "label": "左手",
+   "head": "wristL",
+   "tail": "handTipL",
+   "parent": "forearmL",
+   "parentIndex": 7
+  },
+  {
+   "i": 9,
+   "id": "clavR",
+   "label": "右锁骨",
+   "head": "clavR",
+   "tail": "shoulderR",
+   "parent": "chest",
+   "parentIndex": 2
+  },
+  {
+   "i": 10,
+   "id": "upperarmR",
+   "label": "右上臂",
+   "head": "shoulderR",
+   "tail": "elbowR",
+   "parent": "clavR",
+   "parentIndex": 9
+  },
+  {
+   "i": 11,
+   "id": "forearmR",
+   "label": "右前臂",
+   "head": "elbowR",
+   "tail": "wristR",
+   "parent": "upperarmR",
+   "parentIndex": 10
+  },
+  {
+   "i": 12,
+   "id": "handR",
+   "label": "右手",
+   "head": "wristR",
+   "tail": "handTipR",
+   "parent": "forearmR",
+   "parentIndex": 11
+  },
+  {
+   "i": 13,
+   "id": "thighL",
+   "label": "左大腿",
+   "head": "hipL",
+   "tail": "kneeL",
+   "parent": "pelvis",
+   "parentIndex": 0
+  },
+  {
+   "i": 14,
+   "id": "shinL",
+   "label": "左小腿",
+   "head": "kneeL",
+   "tail": "ankleL",
+   "parent": "thighL",
+   "parentIndex": 13
+  },
+  {
+   "i": 15,
+   "id": "footL",
+   "label": "左足",
+   "head": "ankleL",
+   "tail": "toeL",
+   "parent": "shinL",
+   "parentIndex": 14
+  },
+  {
+   "i": 16,
+   "id": "thighR",
+   "label": "右大腿",
+   "head": "hipR",
+   "tail": "kneeR",
+   "parent": "pelvis",
+   "parentIndex": 0
+  },
+  {
+   "i": 17,
+   "id": "shinR",
+   "label": "右小腿",
+   "head": "kneeR",
+   "tail": "ankleR",
+   "parent": "thighR",
+   "parentIndex": 16
+  },
+  {
+   "i": 18,
+   "id": "footR",
+   "label": "右足",
+   "head": "ankleR",
+   "tail": "toeR",
+   "parent": "shinR",
+   "parentIndex": 17
+  }
+ ]
+}
