@@ -1,0 +1,26 @@
+{
+  "description": "解压超解压 - 微信小游戏双端一体工程",
+  "compileType": "game",
+  "libVersion": "3.3.5",
+  "appid": "touristappid",
+  "projectname": "jieya-super",
+  "setting": {
+    "urlCheck": false,
+    "es6": true,
+    "enhance": true,
+    "postcss": false,
+    "minified": true,
+    "uglifyFileName": false,
+    "coverView": true
+  },
+  "packOptions": {
+    "ignore": [
+      { "type": "file", "value": "index.html" },
+      { "type": "file", "value": "README_WECHAT.md" },
+      { "type": "folder", "value": "css" },
+      { "type": "folder", "value": "tools" },
+      { "type": "folder", "value": "assets/raw_levels" }
+    ]
+  },
+  "condition": {}
+}
